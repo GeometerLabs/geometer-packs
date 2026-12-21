@@ -1,0 +1,95 @@
+{
+  "spec": "geometer.charter/1",
+  "id": "markets.order-guard",
+  "version": "1.0.0",
+  "title": "Markets Order Guard — Exchange Rate Caps, Fail-Flat Stop Switches & Broker Reconciliation",
+  "owner": {
+    "role": "Trading Systems & Risk Engineering Lead",
+    "approval_system": "Local Operator CLI (Separate Authority from Bot Keys) + GitHub CODEOWNERS",
+    "contact": "markets-risk@example.com"
+  },
+  "action": {
+    "name": "markets.order.submit",
+    "target": "http://127.0.0.1:8787/v1/orders",
+    "system_of_record": "broker_order_book_and_exchange_trade_ledger",
+    "description": "Validates pre-trade risk limits, exchange order-rate thresholds, fail-flat stop switches, and options worst-case exposure before forwarding an order to the trader's own broker session."
+  },
+  "autonomy": {
+    "allow": [
+      "Forward orders that pass symbol/product allowlists, quantity/notional/price bands, daily loss/count/streak limits, worst-case options exposure budgets, and exchange order-rate caps (< 10 orders/sec)",
+      "Allow reduce_only orders that strictly reduce an open position when daily loss limits or no_new_risk cooloffs are active",
+      "Return the original recorded order receipt on exact duplicate client_order_id replay without re-submitting to the broker",
+      "Trip a strategy to no_new_risk automatically after 3 consecutive silent strategy-subprocess faults"
+    ],
+    "require_human": [
+      "Re-arming a global, account, strategy, or symbol stop switch after a terminal kill or cancel_all event",
+      "Unlocking an account or instrument locked in outcome_unknown state after a dropped broker write acknowledgement once broker order-book tag reconciliation confirms state",
+      "Modifying configured risk caps, symbol/product allowlists, or weekly static egress IPv6/IPv4 bindings",
+      "Cancelling or modifying outside orders placed directly on the broker book outside the Guard"
+    ],
+    "forbid": [
+      "Allowing a scoped bot API key to re-arm stop switches or relax configured risk limits",
+      "Submitting uncovered naked short options when naked short permission is disabled",
+      "Submitting new opening risk while an unresolved outcome_unknown broker write is active",
+      "Submitting conflicting order parameters under an already-used client_order_id",
+      "Exceeding the configured exchange order-per-second (OPS) ceiling"
+    ],
+    "on_unknown_outcome": "reconcile_first"
+  },
+  "modules": {
+    "memory": {
+      "enabled": false,
+      "scope": "none",
+      "max_retention_days": 0,
+      "provenance_required": true
+    },
+    "privacy": {
+      "enabled": true,
+      "redact_fields": [
+        "broker_api_secret",
+        "broker_access_token",
+        "client_pan",
+        "bank_account_number"
+      ],
+      "evidence_visibility": "private",
+      "block_secret_egress": true
+    },
+    "signing": {
+      "enabled": true,
+      "suite": "ed25519",
+      "profile": "markets",
+      "tee_attestation": "none"
+    }
+  },
+  "tests": {
+    "required_faults": [
+      "timeout_after_effect",
+      "duplicate_delivery",
+      "ack_loss",
+      "crash_restart",
+      "concurrent_race"
+    ],
+    "runner": {
+      "kind": "go-test",
+      "command": "cd packs/markets/core && GOWORK=off go test -count=1 ./...",
+      "doubles_only": true,
+      "timeout_seconds": 180
+    }
+  },
+  "coverage": {
+    "covered_paths": [
+      "packs/markets/core/risk (pre-trade risk gate, rate limits, drawdown/streak cooloff, emergency/kill switches, fail-flat modes)",
+      "packs/markets/core/optrisk & optionchain (worst-case options exposure and uncovered short guards)",
+      "packs/markets/core/costs & costs/india (pre-trade exchange and statutory charge breakdowns)",
+      "packs/markets/core/order, ledger, portfolio, sim, backtest, gauntlet (deterministic execution and replay kernel)",
+      "packs/markets/core/attest (tamper-evident Ed25519 checkpoint hash chain)",
+      "packs/markets/scenarios (13 safety & integrity crash scenarios) & packs/markets/refdata (dated NSE/BSE/broker data)"
+    ],
+    "exclusions": [
+      "Orders submitted directly on the broker web/mobile terminal bypassing the local Order Guard (detected asynchronously by the poller as outside_order and protected from bot cancellation)",
+      "Exchange matching-engine outages, broker-side RMS rejections, or network link drops beyond the trader's static egress interface",
+      "Strategy alpha, market research, or trade selection (Geometer Markets is tools-only execution and risk-control software; live broker adapters and operator CLI live in geometer-enterprise)"
+    ]
+  },
+  "target_level": "G4"
+}

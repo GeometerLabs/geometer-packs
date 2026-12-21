@@ -1,0 +1,300 @@
+{
+  "venue": "nse",
+  "currency": "INR",
+  "schedules": [
+    {
+      "version": "nse-2026-04-01",
+      "currency": "INR",
+      "effective_from": "2026-04-01",
+      "exercise_stt_rate": "0.0015",
+      "sources": [
+        {
+          "id": "nse-fatax-73524",
+          "title": "NSE/FATAX/73524 dated 2026-03-31 (Finance Act 2026 STT rates w.e.f. 2026-04-01)",
+          "url": "https://nsearchives.nseindia.com/content/circulars/FATAX73524.pdf",
+          "retrieved_at": "2026-09-28",
+          "note": "Sale of option 0.15% of premium; sale of futures 0.05%; exercise of ITM option 0.15% of intrinsic value (buyer)."
+        },
+        {
+          "id": "nse-fa-73061",
+          "title": "NSE/FA/73061 dated 2026-02-27 (NSE F&O transaction charges including IPFT w.e.f. 2026-03-01)",
+          "url": "https://nsearchives.nseindia.com/content/circulars/FA73061.pdf",
+          "retrieved_at": "2026-09-28",
+          "note": "Combined exchange transaction + IPFT outflow per crore each side: INR 3,553 (0.03553%) for equity options premium and INR 183 (0.00183%) for equity futures, matching fairstake rate_card.json."
+        },
+        {
+          "id": "nse-fa-64134",
+          "title": "NSE/FA/64134 (NSE Capital Market true-to-label flat transaction charges and IPFT)",
+          "url": "https://nsearchives.nseindia.com/content/circulars/FA64134.pdf",
+          "retrieved_at": "2026-12-05",
+          "note": "Capital Market (NSE_EQ) flat exchange transaction charge 0.00297% (INR 297/crore) plus NSE IPFT 0.0001% (INR 10/crore) each side."
+        },
+        {
+          "id": "nse-stamp-duty",
+          "title": "NSE statutory stamp duty and cash-market STT schedule",
+          "url": "https://www.nseindia.com/static/invest/first-time-investor-stamp-duty-charges-taxes",
+          "retrieved_at": "2026-09-28",
+          "note": "Uniform stamp duty w.e.f. 2020-07-01 (buyer only): equity delivery 0.015%, equity intraday 0.003%, options 0.003%, futures 0.002%. Cash equity STT: delivery 0.1% both sides, intraday 0.025% sell side."
+        },
+        {
+          "id": "sebi-turnover-fee",
+          "title": "SEBI Stock Brokers Regulations turnover fee schedule",
+          "url": "https://www.sebi.gov.in/legal/regulations/oct-2023/securities-and-exchange-board-of-india-stock-brokers-regulations-1992-last-amended-on-october-23-2023-_78596.html",
+          "retrieved_at": "2026-12-05",
+          "note": "SEBI turnover charges INR 10 per crore (0.0001%) on both sides across NSE_EQ and NSE_FO."
+        },
+        {
+          "id": "zerodha-charges",
+          "title": "Zerodha brokerage and statutory charges schedule (cross-check)",
+          "url": "https://zerodha.com/charges",
+          "retrieved_at": "2026-09-28",
+          "note": "Cross-check for 18% GST on brokerage + exchange transaction charges + SEBI turnover fee + IPFT and all statutory rates above."
+        }
+      ],
+      "lines": [
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "premium",
+          "side": "sell",
+          "segment": "NSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.0015",
+          "source": "nse-fatax-73524"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "premium",
+          "side": "both",
+          "segment": "NSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.0003553",
+          "taxable": true,
+          "source": "nse-fa-73061"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "premium",
+          "side": "both",
+          "segment": "NSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "premium",
+          "side": "buy",
+          "segment": "NSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.00003",
+          "source": "nse-stamp-duty"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "NSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.18",
+          "source": "zerodha-charges"
+        },
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "turnover",
+          "side": "sell",
+          "segment": "NSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.0005",
+          "source": "nse-fatax-73524"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.0000183",
+          "taxable": true,
+          "source": "nse-fa-73061"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "turnover",
+          "side": "buy",
+          "segment": "NSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.00002",
+          "source": "nse-stamp-duty"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "NSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.18",
+          "source": "zerodha-charges"
+        },
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "turnover",
+          "side": "sell",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.00025",
+          "source": "nse-stamp-duty"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.0000297",
+          "taxable": true,
+          "source": "nse-fa-64134"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "ipft",
+          "name": "NSE Investor Protection Fund Trust",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "nse-fa-64134"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "turnover",
+          "side": "buy",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.00003",
+          "source": "nse-stamp-duty"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.18",
+          "source": "zerodha-charges"
+        },
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.001",
+          "source": "nse-stamp-duty"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.0000297",
+          "taxable": true,
+          "source": "nse-fa-64134"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "ipft",
+          "name": "NSE Investor Protection Fund Trust",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "nse-fa-64134"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "turnover",
+          "side": "buy",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.00015",
+          "source": "nse-stamp-duty"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "NSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.18",
+          "source": "zerodha-charges"
+        }
+      ]
+    }
+  ]
+}

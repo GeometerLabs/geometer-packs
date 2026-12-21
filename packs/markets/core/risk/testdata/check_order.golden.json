@@ -1,0 +1,207 @@
+[
+  {
+    "code": "kill_no_new_risk",
+    "layer": "kill_switch",
+    "limit": "kill_switch.mode",
+    "detail": "no_new_risk",
+    "message": "the kill switch is no_new_risk: only risk-reducing orders are approved"
+  },
+  {
+    "code": "reduce_only_violation",
+    "layer": "order",
+    "limit": "order.reduce_only",
+    "detail": "the strategy is flat in this instrument",
+    "message": "order c1 is reduce-only but the strategy is flat in this instrument"
+  },
+  {
+    "code": "disconnected",
+    "layer": "state",
+    "limit": "state.connection",
+    "detail": "disconnected",
+    "message": "the venue connection is disconnected; new risk stops until it is back"
+  },
+  {
+    "code": "reconciliation_break",
+    "layer": "state",
+    "limit": "state.reconciliation",
+    "detail": "broken",
+    "message": "the book does not reconcile with the venue (broken); new risk stops until the break is resolved"
+  },
+  {
+    "code": "data_stale",
+    "layer": "state",
+    "limit": "state.max_data_age",
+    "op": "at_most",
+    "threshold": "5000",
+    "observed": "60000",
+    "unit": "ms",
+    "message": "market data is 1m0s old, the limit is 5s"
+  },
+  {
+    "code": "clock_skew",
+    "layer": "state",
+    "limit": "state.max_clock_skew",
+    "op": "at_most",
+    "threshold": "250",
+    "observed": "1000",
+    "unit": "ms",
+    "message": "the clock is off by 1s, the limit is 250ms"
+  },
+  {
+    "code": "regime_crisis",
+    "layer": "state",
+    "limit": "state.regime",
+    "detail": "crisis",
+    "message": "the regime is crisis; new risk stops"
+  },
+  {
+    "code": "order_notional_cap",
+    "layer": "order",
+    "limit": "order.max_notional",
+    "op": "at_most",
+    "threshold": "50000",
+    "observed": "710000",
+    "unit": "reporting",
+    "message": "order notional 710000 USD is above the cap 50000"
+  },
+  {
+    "code": "price_collar",
+    "layer": "order",
+    "limit": "order.price_collar_bps",
+    "op": "at_most",
+    "threshold": "50",
+    "observed": "142.857143",
+    "unit": "bps",
+    "message": "limit price 71000 is 142.857143 bps from the mark 70000, the collar is 50 bps"
+  },
+  {
+    "code": "order_rate",
+    "layer": "order",
+    "limit": "order.rate",
+    "op": "at_most",
+    "threshold": "5",
+    "observed": "6",
+    "unit": "count",
+    "message": "5 orders in the last 1s, the limit is 5"
+  },
+  {
+    "code": "open_orders",
+    "layer": "order",
+    "limit": "order.max_open_orders",
+    "op": "at_most",
+    "threshold": "5",
+    "observed": "6",
+    "unit": "count",
+    "message": "5 orders are resting, the limit is 5"
+  },
+  {
+    "code": "position_size",
+    "layer": "instrument",
+    "limit": "instrument.max_position_share",
+    "op": "at_most",
+    "threshold": "100000",
+    "observed": "700000",
+    "unit": "reporting",
+    "message": "position of 10 would be worth 700000 USD, above 100000 (1 of the allocation)"
+  },
+  {
+    "code": "liquidity_share",
+    "layer": "instrument",
+    "limit": "instrument.max_liquidity_share",
+    "op": "at_most",
+    "threshold": "1",
+    "observed": "10",
+    "unit": "quantity",
+    "message": "position of 10 is above 0.01 of the 24h volume 100"
+  },
+  {
+    "code": "strategy_daily_loss",
+    "layer": "strategy",
+    "limit": "strategy.max_daily_loss",
+    "op": "at_most",
+    "threshold": "2000",
+    "observed": "3000",
+    "unit": "reporting",
+    "message": "strategy \"funding\" lost 3000 today, the limit is 2000 (0.02 of the allocation)"
+  },
+  {
+    "code": "strategy_drawdown",
+    "layer": "strategy",
+    "limit": "strategy.max_drawdown",
+    "op": "at_most",
+    "threshold": "10000",
+    "observed": "20000",
+    "unit": "reporting",
+    "message": "strategy \"funding\" is 20000 below its high-water mark, the limit is 10000 (0.1 of it)"
+  },
+  {
+    "code": "strategy_losing_streak",
+    "layer": "strategy",
+    "limit": "strategy.losing_streak",
+    "op": "at_most",
+    "threshold": "2",
+    "observed": "3",
+    "unit": "count",
+    "message": "strategy \"funding\" has lost 3 trades in a row; new risk pauses for 3h0m0s after the latest loss"
+  },
+  {
+    "code": "strategy_gross_exposure",
+    "layer": "strategy",
+    "limit": "strategy.max_gross_exposure",
+    "op": "at_most",
+    "threshold": "200000",
+    "observed": "890000",
+    "unit": "reporting",
+    "message": "strategy gross exposure would be 890000 USD, the limit is 200000 (2x the allocation)"
+  },
+  {
+    "code": "account_daily_loss",
+    "layer": "account",
+    "limit": "account.max_daily_loss",
+    "op": "at_most",
+    "threshold": "15000",
+    "observed": "20000",
+    "unit": "reporting",
+    "message": "the account lost 20000 today, the limit is 15000 (0.03 of the day's starting equity)"
+  },
+  {
+    "code": "account_margin_use",
+    "layer": "account",
+    "limit": "account.max_margin_use",
+    "op": "at_most",
+    "threshold": "175000",
+    "observed": "240000",
+    "unit": "reporting",
+    "message": "margin use would be 240000, the limit is 175000 (0.35 of equity 500000)"
+  },
+  {
+    "code": "account_gross_leverage",
+    "layer": "account",
+    "limit": "account.max_gross_leverage",
+    "op": "at_most",
+    "threshold": "1500000",
+    "observed": "2100000",
+    "unit": "reporting",
+    "message": "account gross exposure would be 2100000 USD, the limit is 1500000 (3x equity)"
+  },
+  {
+    "code": "account_net_leverage",
+    "layer": "account",
+    "limit": "account.max_net_leverage",
+    "op": "at_most",
+    "threshold": "1000000",
+    "observed": "1600000",
+    "unit": "reporting",
+    "message": "account net exposure would be 1600000 USD, the limit is 1000000 (2x equity)"
+  },
+  {
+    "code": "venue_capital_share",
+    "layer": "venue",
+    "limit": "venue.max_capital_share",
+    "op": "at_most",
+    "threshold": "1000000",
+    "observed": "1500000",
+    "unit": "reporting",
+    "message": "binance holds 1500000 USD of the fund's 2000000, above 1000000 (0.5 of it); sweep the excess before adding risk there"
+  }
+]

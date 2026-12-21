@@ -1,0 +1,232 @@
+{
+  "description": "T06 / M09 execution-quality fixture. Every expected value is derived by hand in the case's derivation lines, from the rate card below, and not copied from code output. Money is integer paise; prices are rupees. Mid-price maths is done on bid+ask (twice the mid) so a half-paisa mid is exact. Reflect copies this file; Trader's pkg/tca test must reproduce every value. A null expected value is an UNKNOWN component, never zero.",
+  "conventions": {
+    "sign": "+1 for BUY, -1 for SELL",
+    "implementation_shortfall": "sign*units*(p - m0) + explicit charges",
+    "delay": "sign*units*(ma - m0)",
+    "execution": "sign*units*(p - ma)",
+    "opportunity_cost": "sign*unexecuted*(m_end - m0), kept separate",
+    "quoted_half_spread": "filled_units*(ask - bid)/2 on the arrival quote: an attribution INSIDE execution, never added to it",
+    "execution_residual": "execution - quoted_half_spread",
+    "rounding": "each amount is computed exactly in 1/20000 rupee and rounded once to paise, half away from zero; delay + execution can differ from the price part of implementation by 1 paisa (none do here)",
+    "charges": "brokerage once per executed child order (cap applied to the order's whole turnover); other lines on the order's aggregate turnover; each line rounded to paise half away from zero; total = sum of rounded lines"
+  },
+  "rate_card": {
+    "version": "tca-fixture",
+    "effective_from": "2000-01-01",
+    "source_urls": [],
+    "currency": "INR",
+    "segments": {
+      "options": { "stt_sell_rate": 0.001, "stt_exercise_rate": 0.001, "exchange_txn_rate": 0.0005, "sebi_rate": 0.000002, "stamp_buy_rate": 0.00003 },
+      "futures": { "stt_sell_rate": 0.0002, "stt_exercise_rate": 0, "exchange_txn_rate": 0.00002, "sebi_rate": 0.000002, "stamp_buy_rate": 0.00002 }
+    },
+    "gst_rate": 0.18,
+    "brokerage": {
+      "plans": { "free": { "per_order": 20 }, "fair_plus": { "per_order": 0 }, "pro": { "per_order": 0 } },
+      "brokers": {
+        "zerodha": { "per_order": 20, "pct_cap": 0.0003, "pct_cap_segments": ["futures"] },
+        "xts": { "per_order": 20 }
+      }
+    }
+  },
+  "rounding_policies": {
+    "zerodha": { "broker": "zerodha", "default": "paise", "lines": { "stt": "rupee_nearest" }, "source": "ASSUMPTION for the fixture: the note prints STT to the nearest rupee and every other line to the paisa. Replace with the rule read from a real note." },
+    "xts": { "broker": "xts", "default": "paise", "source": "ASSUMPTION for the fixture: every line to the paisa." }
+  },
+  "tolerance_paise": 1,
+  "cases": [
+    {
+      "name": "A: multi-fill futures child, brokerage capped on the whole order",
+      "child": {
+        "child_id": "11111111-1111-4111-8111-111111111111",
+        "broker_order_id": "ZA-0001",
+        "broker": "zerodha", "route": "zerodha", "plan_id": "free",
+        "segment": "futures", "side": "BUY", "trade_date": "2026-10-12",
+        "ordered_units": 200, "status": "executed",
+        "fills": [ { "qty": 100, "price": 500.00 }, { "qty": 100, "price": 501.00 } ]
+      },
+      "decision": { "bid": 499.90, "ask": 500.10 },
+      "arrival": { "bid": 500.20, "ask": 500.40 },
+      "end": null,
+      "settlement": null,
+      "derivation": [
+        "units = 100+100 = 200; notional = 100*500 + 100*501 = 100100; avg p = 100100/200 = 500.50",
+        "m0 = (499.90+500.10)/2 = 500.00; ma = (500.20+500.40)/2 = 500.30; sign = +1",
+        "delay = 200*(500.30-500.00) = 60.00 -> 6000",
+        "execution = 200*(500.50-500.30) = 40.00 -> 4000; quoted half spread = 200*(500.40-500.20)/2 = 20.00 -> 2000; residual = 40.00-20.00 = 20.00 -> 2000",
+        "brokerage (zerodha futures, ONE order): min(20, 0.0003*100100 = 30.03) = 20.00. Charging per fill would give min(20,15.00)+min(20,15.03) = 30.03, which is wrong",
+        "exchange = 100100*0.00002 = 2.002 -> 2.00; sebi = 100100*0.000002 = 0.2002 -> 0.20; stt (buy) = 0; stamp = 100100*0.00002 = 2.002 -> 2.00",
+        "gst = 0.18*(20.00+2.002+0.2002) = 0.18*22.2022 = 3.996396 -> 4.00",
+        "charges = 20.00+0+2.00+0.20+2.00+4.00 = 28.20 -> 2820",
+        "implementation shortfall = 200*(500.50-500.00) + 28.20 = 100.00+28.20 = 128.20 -> 12820 (= delay 60 + execution 40 + charges 28.20)",
+        "unexecuted = 0, so opportunity cost = 0 exactly"
+      ],
+      "expected": {
+        "filled_units": 200, "avg_fill_price": 500.5,
+        "lines_paise": { "brokerage": 2000, "stt": 0, "exchange_txn": 200, "sebi_fee": 20, "stamp_duty": 200, "gst": 400 },
+        "charges_total_paise": 2820,
+        "wrong_per_fill_brokerage_paise": 3003,
+        "implementation_shortfall": 12820, "delay": 6000, "execution": 4000,
+        "explicit_charges": 2820, "quoted_half_spread": 2000, "execution_residual": 2000,
+        "opportunity_cost": 0, "implementation_with_opportunity": 12820
+      }
+    },
+    {
+      "name": "B: long call held to settlement, exercised in the money",
+      "child": {
+        "child_id": "22222222-2222-4222-8222-222222222222",
+        "broker_order_id": "ZB-0002",
+        "broker": "zerodha", "route": "zerodha", "plan_id": "free",
+        "segment": "options", "side": "BUY", "trade_date": "2026-10-12",
+        "ordered_units": 75, "status": "executed",
+        "fills": [ { "qty": 75, "price": 24.00 } ]
+      },
+      "decision": { "bid": 23.80, "ask": 24.00 },
+      "arrival": { "bid": 23.90, "ask": 24.10 },
+      "end": null,
+      "settlement": { "kind": "exercise", "segment": "options", "units": 75, "intrinsic": 36.00 },
+      "derivation": [
+        "units = 75; p = 24.00; turnover = 1800.00",
+        "m0 = (23.80+24.00)/2 = 23.90; ma = (23.90+24.10)/2 = 24.00; sign = +1",
+        "delay = 75*(24.00-23.90) = 7.50 -> 750",
+        "execution = 75*(24.00-24.00) = 0 -> 0; quoted half spread = 75*(24.10-23.90)/2 = 7.50 -> 750; residual = 0-7.50 = -7.50 -> -750 (filled at the mid: half the spread saved)",
+        "opening trade, zerodha options (flat brokerage): brokerage 20.00; exchange = 1800*0.0005 = 0.90; sebi = 1800*0.000002 = 0.0036 -> 0.00; stt (buy) = 0; stamp = 1800*0.00003 = 0.054 -> 0.05",
+        "gst = 0.18*(20.00+0.90+0.0036) = 0.18*20.9036 = 3.762648 -> 3.76; opening charges = 20.00+0.90+0.00+0.05+3.76 = 24.71",
+        "settlement: exercised ITM, STT = 0.001 * intrinsic 36.00 * 75 units = 2.70; no exit trade, so no exit brokerage, sell STT or stamp; the exercise brokerage and any exchange exercise fee are NOT in the rate card (reported as not modelled, not as 0)",
+        "charges = 24.71 + 2.70 = 27.41 -> 2741; stt line = 270",
+        "implementation shortfall = 75*(24.00-23.90) + 27.41 = 7.50+27.41 = 34.91 -> 3491"
+      ],
+      "expected": {
+        "filled_units": 75, "avg_fill_price": 24,
+        "lines_paise": { "brokerage": 2000, "stt": 270, "exchange_txn": 90, "sebi_fee": 0, "stamp_duty": 5, "gst": 376 },
+        "charges_total_paise": 2741,
+        "settlement_total_paise": 270,
+        "settlement_not_modelled": ["exercise_assignment_brokerage", "exchange_exercise_charges"],
+        "implementation_shortfall": 3491, "delay": 750, "execution": 0,
+        "explicit_charges": 2741, "quoted_half_spread": 750, "execution_residual": -750,
+        "opportunity_cost": 0, "implementation_with_opportunity": 3491
+      }
+    },
+    {
+      "name": "C: partial sell fill with opportunity cost, half-paisa mids",
+      "child": {
+        "child_id": "33333333-3333-4333-8333-333333333333",
+        "broker_order_id": "XC-0003",
+        "broker": "xts", "route": "xts", "plan_id": "free",
+        "segment": "options", "side": "SELL", "trade_date": "2026-10-12",
+        "ordered_units": 150, "status": "cancelled",
+        "fills": [ { "qty": 100, "price": 50.00 } ]
+      },
+      "decision": { "bid": 50.00, "ask": 50.05 },
+      "arrival": { "bid": 49.95, "ask": 50.00 },
+      "end": { "bid": 49.40, "ask": 49.45, "at": "2026-10-12T09:45:00Z" },
+      "settlement": null,
+      "derivation": [
+        "sign = -1; ordered 150, filled 100 @ 50.00 (a passive sell filled at the ask), 50 unexecuted, cancelled",
+        "m0 = (50.00+50.05)/2 = 50.025; ma = (49.95+50.00)/2 = 49.975; m_end = (49.40+49.45)/2 = 49.425 (predeclared end 09:45)",
+        "delay = -1*100*(49.975-50.025) = 5.00 -> 500 (the market fell 0.05 before the order arrived)",
+        "execution = -1*100*(50.00-49.975) = -2.50 -> -250 (sold 0.025 above the arrival mid: a gain); quoted half spread = 100*(50.00-49.95)/2 = 2.50 -> 250; residual = -2.50-2.50 = -5.00 -> -500",
+        "implementation price part = -1*100*(50.00-50.025) = 2.50 (= delay 5.00 + execution -2.50)",
+        "charges (xts options, flat brokerage), turnover 100*50.00 = 5000: brokerage 20.00; stt (sell) = 0.001*5000 = 5.00; exchange = 0.0005*5000 = 2.50; sebi = 0.000002*5000 = 0.01; stamp (sell) = 0",
+        "gst = 0.18*(20.00+2.50+0.01) = 0.18*22.51 = 4.0518 -> 4.05; charges = 20.00+5.00+2.50+0.01+0+4.05 = 31.56 -> 3156",
+        "implementation shortfall = 2.50 + 31.56 = 34.06 -> 3406",
+        "opportunity cost on the 50 unexecuted units = -1*50*(49.425-50.025) = 30.00 -> 3000, separate from the above",
+        "implementation + opportunity = 34.06 + 30.00 = 64.06 -> 6406"
+      ],
+      "expected": {
+        "filled_units": 100, "avg_fill_price": 50,
+        "lines_paise": { "brokerage": 2000, "stt": 500, "exchange_txn": 250, "sebi_fee": 1, "stamp_duty": 0, "gst": 405 },
+        "charges_total_paise": 3156,
+        "implementation_shortfall": 3406, "delay": 500, "execution": -250,
+        "explicit_charges": 3156, "quoted_half_spread": 250, "execution_residual": -500,
+        "opportunity_cost": 3000, "implementation_with_opportunity": 6406
+      }
+    },
+    {
+      "name": "D: case A with no verifiable decision quote",
+      "child": {
+        "child_id": "44444444-4444-4444-8444-444444444444",
+        "broker_order_id": "ZD-0004",
+        "broker": "zerodha", "route": "zerodha", "plan_id": "free",
+        "segment": "futures", "side": "BUY", "trade_date": "2026-10-12",
+        "ordered_units": 200, "status": "executed",
+        "fills": [ { "qty": 100, "price": 500.00 }, { "qty": 100, "price": 501.00 } ]
+      },
+      "decision": null,
+      "decision_reason": "no durable decision evidence for this order",
+      "arrival": { "bid": 500.20, "ask": 500.40 },
+      "end": null,
+      "settlement": null,
+      "derivation": [
+        "same fills, arrival and charges as A. Without m0 the implementation shortfall and the delay cannot be computed: both are UNKNOWN (null), not 0 and not an arrival-based substitute",
+        "execution against the arrival mid needs no decision quote: 200*(500.50-500.30) = 40.00 -> 4000; half spread 2000; residual 2000",
+        "nothing is unexecuted, so opportunity cost is exactly 0; implementation + opportunity is unknown because implementation is"
+      ],
+      "expected": {
+        "filled_units": 200, "avg_fill_price": 500.5,
+        "lines_paise": { "brokerage": 2000, "stt": 0, "exchange_txn": 200, "sebi_fee": 20, "stamp_duty": 200, "gst": 400 },
+        "charges_total_paise": 2820,
+        "implementation_shortfall": null, "delay": null, "execution": 4000,
+        "explicit_charges": 2820, "quoted_half_spread": 2000, "execution_residual": 2000,
+        "opportunity_cost": 0, "implementation_with_opportunity": null
+      }
+    }
+  ],
+  "contract_notes": [
+    {
+      "broker": "zerodha", "note_id": "ZN-1001", "version": 1, "trade_date": "2026-10-12", "segment": "futures",
+      "orders": [ { "broker_order_id": "ZA-0001", "side": "BUY", "qty": 200, "avg_price": 500.5 } ],
+      "charges": [
+        { "code": "brokerage", "amount_paise": 2000 }, { "code": "stt", "amount_paise": 0 },
+        { "code": "exchange_txn", "amount_paise": 200 }, { "code": "sebi_fee", "amount_paise": 20 },
+        { "code": "stamp_duty", "amount_paise": 200 }, { "code": "gst", "amount_paise": 399 }
+      ]
+    },
+    {
+      "broker": "zerodha", "note_id": "ZN-1002", "version": 1, "trade_date": "2026-10-12", "segment": "options",
+      "orders": [ { "broker_order_id": "ZB-0002", "side": "BUY", "qty": 75, "avg_price": 24.0 } ],
+      "charges": [
+        { "code": "brokerage", "amount_paise": 2000 }, { "code": "stt", "amount_paise": 300 },
+        { "code": "exchange_txn", "amount_paise": 90 }, { "code": "sebi_fee", "amount_paise": 0 },
+        { "code": "stamp_duty", "amount_paise": 5 }, { "code": "gst", "amount_paise": 376 }
+      ]
+    },
+    {
+      "broker": "xts", "note_id": "XN-2001", "version": 1, "trade_date": "2026-10-12", "segment": "options",
+      "orders": [ { "broker_order_id": "XC-0003", "side": "SELL", "qty": 100, "avg_price": 50.0 } ],
+      "charges": [
+        { "code": "brokerage", "amount_paise": 2000 }, { "code": "stt", "amount_paise": 500 },
+        { "code": "exchange_txn", "amount_paise": 250 }, { "code": "sebi_fee", "amount_paise": 1 },
+        { "code": "stamp_duty", "amount_paise": 0 }, { "code": "gst", "amount_paise": 406 }
+      ]
+    },
+    {
+      "broker": "zerodha", "note_id": "ZN-1099", "version": 1, "trade_date": "2026-10-12", "segment": "options",
+      "orders": [ { "broker_order_id": "ZX-9999", "side": "BUY", "qty": 25, "avg_price": 10.0 } ],
+      "charges": [ { "code": "brokerage", "amount_paise": 2000 } ]
+    }
+  ],
+  "expected_reconciliation": {
+    "derivation": [
+      "reconciled children: A (ZN-1001), B (ZN-1002), C (XN-2001). D has no note (unmatched child). ZN-1099 lists an order Trader never sent: unmatched note order, and the note is not comparable so it adds no errors",
+      "error = expected (after the broker's rounding rule) - printed",
+      "A: only gst differs, expected 400 vs printed 399: +1; total expected 2820 vs 2819: +1",
+      "B: expected stt 270 under rupee_nearest -> 300 = printed 300: 0; every line 0; total 2771 vs 2771: 0",
+      "C: only gst differs, expected 405 vs printed 406: -1; total 3156 vs 3157: -1",
+      "gst over the three notes: errors +1, 0, -1: signed bias (mean) 0, worst error +1 (two errors of equal magnitude: the over-estimate is reported), mean absolute error 2/3. A mean absolute error alone, or a bias alone, would each hide one of these",
+      "total: errors +1, 0, -1: bias 0, worst +1, MAE 2/3",
+      "tolerance 1 paisa: no breaches; at tolerance 0 the gst line has 2 breaches and total 2"
+    ],
+    "unmatched_children": ["44444444-4444-4444-8444-444444444444"],
+    "unmatched_note_orders": [ { "note_key": "zerodha/ZN-1099", "broker_order_id": "ZX-9999" } ],
+    "by_code": {
+      "brokerage": { "n": 3, "bias_paise": 0, "worst_paise": 0, "mae_paise": 0 },
+      "exchange_txn": { "n": 3, "bias_paise": 0, "worst_paise": 0, "mae_paise": 0 },
+      "gst": { "n": 3, "bias_paise": 0, "worst_paise": 1, "mae_paise": 0.6666666666666666 },
+      "sebi_fee": { "n": 3, "bias_paise": 0, "worst_paise": 0, "mae_paise": 0 },
+      "stamp_duty": { "n": 3, "bias_paise": 0, "worst_paise": 0, "mae_paise": 0 },
+      "stt": { "n": 3, "bias_paise": 0, "worst_paise": 0, "mae_paise": 0 }
+    },
+    "total": { "n": 3, "bias_paise": 0, "worst_paise": 1, "mae_paise": 0.6666666666666666 }
+  }
+}

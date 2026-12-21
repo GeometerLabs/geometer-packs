@@ -1,0 +1,114 @@
+{
+  "id": "upstox",
+  "name": "Upstox",
+  "version": "2026-04-01",
+  "effective_from": "2026-04-01",
+  "ipv6": true,
+  "ipv6_status": "unverified",
+  "ipv6_note": "IPv6 support on Upstox order placement endpoints to be empirically verified during Phase 3b live broker proof.",
+  "async_oms": false,
+  "echoes_order_tag": false,
+  "ip_checked_before_price_band": false,
+  "domains": [
+    "api.upstox.com",
+    "api-v2.upstox.com",
+    "api-hft.upstox.com",
+    "assets.upstox.com"
+  ],
+  "intraday_squareoff_ist": "15:15",
+  "brokerage": {
+    "currency": "INR",
+    "rules": [
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "percent",
+        "rate": "0.025",
+        "cap": "20",
+        "note": "Up to 2.5% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0005",
+        "cap": "20",
+        "note": "0.05% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "future",
+        "type": "percent",
+        "rate": "0.0005",
+        "cap": "20",
+        "note": "0.05% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20",
+        "note": "Flat INR 20 per executed option order."
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "percent",
+        "rate": "0.025",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0005",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "future",
+        "type": "percent",
+        "rate": "0.0005",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20"
+      }
+    ]
+  },
+  "probe_patterns": {
+    "pattern_version": "placeholder-2026-12-05",
+    "verified": false,
+    "probe_instruments": [
+      "NSE:NIFTYBEES",
+      "NSE:JUNIORBEES"
+    ],
+    "ip_rejection_patterns": [],
+    "inconclusive_patterns": [],
+    "price_band_rejection_patterns": [],
+    "note": "Placeholder until Phase 3b live Upstox probe capture (ADR 007)."
+  },
+  "sources": [
+    {
+      "id": "upstox-pricing",
+      "title": "Upstox brokerage charges",
+      "url": "https://upstox.com/brokerage-charges/",
+      "retrieved_at": "2026-12-05",
+      "note": "Brokerage schedule across equity delivery, equity intraday, futures, and options."
+    },
+    {
+      "id": "upstox-api-docs",
+      "title": "Upstox API v2 documentation",
+      "url": "https://upstox.com/developer/api-documentation/open-api",
+      "retrieved_at": "2026-12-05",
+      "note": "API and HFT order hostnames and instrument dump host."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "dhan",
+  "name": "Dhan",
+  "version": "2026-04-01",
+  "effective_from": "2026-04-01",
+  "ipv6": true,
+  "ipv6_status": "unverified",
+  "ipv6_note": "IPv6 acceptance on DhanHQ v2 order endpoints (api.dhan.co) to be empirically verified during Phase 3b.",
+  "async_oms": false,
+  "echoes_order_tag": true,
+  "ip_checked_before_price_band": false,
+  "domains": [
+    "api.dhan.co",
+    "auth.dhan.co"
+  ],
+  "intraday_squareoff_ist": "15:20",
+  "brokerage": {
+    "currency": "INR",
+    "rules": [
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero",
+        "note": "Zero brokerage on equity delivery."
+      },
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20",
+        "note": "0.03% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "20",
+        "note": "Flat INR 20 per executed futures order."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20",
+        "note": "Flat INR 20 per executed option order."
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero"
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20"
+      }
+    ]
+  },
+  "probe_patterns": {
+    "pattern_version": "placeholder-2026-12-08",
+    "verified": false,
+    "probe_instruments": [
+      "NSE:NIFTYBEES",
+      "NSE:JUNIORBEES"
+    ],
+    "ip_rejection_patterns": [],
+    "inconclusive_patterns": [],
+    "price_band_rejection_patterns": [],
+    "note": "Placeholder until Phase 3b live DhanHQ v2 probe capture (ADR 007)."
+  },
+  "sources": [
+    {
+      "id": "dhan-pricing",
+      "title": "Dhan brokerage and charges schedule",
+      "url": "https://dhan.co/pricing/",
+      "retrieved_at": "2026-12-08",
+      "note": "Equity delivery INR 0; intraday 0.03% capped at INR 20; futures and options flat INR 20 per executed order."
+    },
+    {
+      "id": "dhanhq-v2-docs",
+      "title": "DhanHQ v2 Trading API documentation",
+      "url": "https://dhanhq.co/docs/v2/",
+      "retrieved_at": "2026-12-08",
+      "note": "REST base hostname api.dhan.co/v2, correlationId order tag, and consent auth endpoint."
+    }
+  ]
+}

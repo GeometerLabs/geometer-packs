@@ -1,0 +1,106 @@
+{
+  "id": "composite",
+  "name": "Composite Edge (XTS)",
+  "version": "2026-04-01",
+  "effective_from": "2026-04-01",
+  "ipv6": true,
+  "ipv6_status": "unverified",
+  "ipv6_note": "Composite Edge runs on Symphony XTS; live static IPv6 acceptance will be verified during Phase 3b.",
+  "async_oms": false,
+  "echoes_order_tag": true,
+  "ip_checked_before_price_band": false,
+  "domains": [
+    "api.compositedge.in",
+    "developers.symphonyfintech.in"
+  ],
+  "intraday_squareoff_ist": "15:15",
+  "brokerage": {
+    "currency": "INR",
+    "rules": [
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero",
+        "note": "Zero brokerage on equity delivery under standard discount plan."
+      },
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20",
+        "note": "0.03% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "20",
+        "note": "Flat INR 20 per executed order, matching Fair xts/composite schedule."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20",
+        "note": "Flat INR 20 per executed order, matching Fair xts/composite schedule."
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero"
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20"
+      }
+    ]
+  },
+  "probe_patterns": {
+    "pattern_version": "placeholder-2026-12-05",
+    "verified": false,
+    "probe_instruments": [
+      "NSE:NIFTYBEES",
+      "NSE:JUNIORBEES"
+    ],
+    "ip_rejection_patterns": [],
+    "inconclusive_patterns": [],
+    "price_band_rejection_patterns": [],
+    "note": "Placeholder until Phase 3b live Composite Edge probe capture (ADR 007)."
+  },
+  "sources": [
+    {
+      "id": "composite-pricing",
+      "title": "Composite Edge brokerage plans",
+      "url": "https://www.compositedge.com/brokerage-plans",
+      "retrieved_at": "2026-12-05",
+      "note": "Standard discount plan rates; F&O INR 20 flat matches fairstake rate_card.json xts schedule."
+    },
+    {
+      "id": "symphony-xts-api",
+      "title": "Symphony Fintech XTS Interactive API",
+      "url": "https://developers.symphonyfintech.in/doc/interactive/",
+      "retrieved_at": "2026-12-05",
+      "note": "Host lookup domain and orderUniqueIdentifier tag echo behavior."
+    }
+  ]
+}

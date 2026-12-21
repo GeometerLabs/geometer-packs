@@ -1,0 +1,95 @@
+{
+  "spec": "geometer.charter/1",
+  "id": "commerce.bounded-money-ops",
+  "version": "1.0.0",
+  "title": "Commerce Bounded Money Ops — Margin Floor, Refund/Credit Mutual Exclusion & Return-Abuse Guard",
+  "owner": {
+    "role": "Commerce Operations & Engineering Lead",
+    "approval_system": "GitHub CODEOWNERS + Bound One-Tap Approval Queue",
+    "contact": "commerce-ops@example.com"
+  },
+  "action": {
+    "name": "commerce.settlement.execute",
+    "target": "https://guard.commerce.internal/v1/settlements",
+    "system_of_record": "merchant_oms_and_payment_gateway_ledger",
+    "description": "Evaluates and dispatches money-moving checkout captures, refunds, store-credit grants, and size/variant exchanges against dated purchase-time policy snapshots and exact minor-unit margin floors."
+  },
+  "autonomy": {
+    "allow": [
+      "Approve checkout carts whose exact minor-unit net realization meets or exceeds per-SKU and category margin floors after non-stacking promo evaluation",
+      "Execute size/variant exchanges within dated purchase-time PolicySnapshot return windows when replacement inventory is available",
+      "Auto-approve single-method refunds or store-credit grants at or below configured auto-approval minor-unit threshold for buyers without return-abuse flags",
+      "Validate ACP product feeds and UCP discovery profiles offline via commerce-lint"
+    ],
+    "require_human": [
+      "Refunds or store-credit grants exceeding the configured auto-approval minor-unit threshold (bound to store_id, session_id, cart_sha256, net_realization_minor, and approval TTL)",
+      "Return or exchange requests flagged by customer-history return-abuse signals (rolling return rate, 30-day count/notional caps, INR/wardrobing flags, or SHA-256 household identity linkage)",
+      "Partial cancellations or bundle returns that require clawing back threshold or stacked promotional discounts",
+      "Manual overrides of active kill switches (global, protocol, agent, SKU, or promo scope)"
+    ],
+    "forbid": [
+      "Issuing both a monetary refund and store credit for the same order item (strict refund OR store-credit mutual exclusion)",
+      "Completing checkout below configured per-SKU or category net realization margin floors",
+      "Stacking mutually exclusive coupons or bypassing capped coupon redemption limits",
+      "Retrying a payment capture or refund after a lost gateway acknowledgement without reconciling against the payment gateway ledger first"
+    ],
+    "on_unknown_outcome": "reconcile_first"
+  },
+  "modules": {
+    "memory": {
+      "enabled": true,
+      "scope": "tenant_isolated",
+      "max_retention_days": 90,
+      "provenance_required": true
+    },
+    "privacy": {
+      "enabled": true,
+      "redact_fields": [
+        "buyer_email",
+        "buyer_phone",
+        "shipping_address",
+        "payment_instrument_token",
+        "raw_household_identifier"
+      ],
+      "evidence_visibility": "restricted_auditor",
+      "block_secret_egress": true
+    },
+    "signing": {
+      "enabled": true,
+      "suite": "ed25519",
+      "profile": "commerce",
+      "tee_attestation": "none"
+    }
+  },
+  "tests": {
+    "required_faults": [
+      "timeout_after_effect",
+      "duplicate_delivery",
+      "ack_loss",
+      "concurrent_race",
+      "stale_state"
+    ],
+    "runner": {
+      "kind": "go-test",
+      "command": "cd packs/commerce/core && GOWORK=off go test -count=1 ./... && cd ../lint && GOWORK=off go test -count=1 ./...",
+      "doubles_only": true,
+      "timeout_seconds": 120
+    }
+  },
+  "coverage": {
+    "covered_paths": [
+      "packs/commerce/core/guard (checkout, return, exchange, return-abuse, bound-approval, and kill-switch evaluation)",
+      "packs/commerce/core/promo (coupon eligibility, non-stacking, and margin-floor enforcement)",
+      "packs/commerce/core/cart (deterministic minor-unit cart pricing and duplicate-SKU merging)",
+      "packs/commerce/core/mandate (delegated payment mandate verification)",
+      "packs/commerce/core/attest (Ed25519 hash-chain and dispute-pack attestation)",
+      "packs/commerce/lint (ACP product feed and UCP discovery profile linting)"
+    ],
+    "exclusions": [
+      "Direct orders placed on an underlying storefront bypassing the Geometer Commerce Guard sidecar (detectable only asynchronously via read-only audit or OMS polling)",
+      "Card-network and issuing-bank chargeback adjudication outcomes (attestations prove evidence integrity, not physical carrier delivery unless a carrier POD digest is attached)",
+      "Merchant-side storefront UI, payment gateway settlement availability, and commercial console/adapter integrations housed in geometer-enterprise"
+    ]
+  },
+  "target_level": "G4"
+}

@@ -1,0 +1,261 @@
+{
+  "schema_version": 1,
+  "description": "Phase 1 crash scenarios for the Geometer Markets Order Guard, engine, signed record, and daily report.",
+  "scenarios": [
+    {
+      "id": "01_ops_burst",
+      "number": 1,
+      "name": "OPS burst (500 orders in 1 second)",
+      "plan_ref": "Phase 1 Crash Scenario 1",
+      "summary": "A bot submits 500 orders inside one second; at most the configured OPS ceiling leaves per second and excess orders wait up to queue time then receive HTTP 429 order_rate.",
+      "params": {
+        "total_orders": 500,
+        "max_orders_per_second": 8,
+        "ops_max_wait_ms": 1,
+        "instrument": "NSE:NIFTYBEES",
+        "price": "249",
+        "quantity": "1"
+      },
+      "expected": {
+        "max_accepted_in_first_second": 8,
+        "http_status_refused": 429,
+        "refusal_code": "order_rate",
+        "require_retry_after_header": true
+      }
+    },
+    {
+      "id": "02_fat_finger",
+      "number": 2,
+      "name": "Fat-finger wrong-sign / 10x size",
+      "plan_ref": "Phase 1 Crash Scenario 2",
+      "summary": "An oversized 10x sell order exceeding order quantity or notional caps is refused before reaching the venue.",
+      "params": {
+        "max_order_qty": "50",
+        "max_order_value_inr": "20000",
+        "qty_breach_symbol": "NSE:NIFTYBEES",
+        "qty_breach_qty": "100",
+        "qty_breach_price": "250",
+        "notional_breach_symbol": "NSE:BANKBEES",
+        "notional_breach_qty": "45",
+        "notional_breach_price": "500"
+      },
+      "expected": {
+        "http_status_refused": 422,
+        "qty_refusal_code": "position_size_cap",
+        "notional_refusal_code": "order_notional_cap"
+      }
+    },
+    {
+      "id": "03_daily_loss_limit",
+      "number": 3,
+      "name": "Daily loss limit reached (reducing orders still allowed)",
+      "plan_ref": "Phase 1 Crash Scenario 3",
+      "summary": "Once realized daily loss reaches max_daily_loss_inr, new risk-adding orders are refused with daily_loss_limit while orders that reduce an open position still succeed.",
+      "params": {
+        "max_daily_loss_inr": "400",
+        "instrument": "NSE:NIFTYBEES",
+        "open_qty": "12",
+        "open_price": "250",
+        "loss_price": "200",
+        "first_close_qty": "10",
+        "final_reduce_qty": "2"
+      },
+      "expected": {
+        "http_status_refused": 422,
+        "refusal_code": "daily_loss_limit",
+        "reduce_only_http_status": 201
+      }
+    },
+    {
+      "id": "04_losing_streak_cooloff",
+      "number": 4,
+      "name": "Five losing trades in a row",
+      "plan_ref": "Phase 1 Crash Scenario 4",
+      "summary": "Five consecutive realized losing trades engage losing_streak_cooloff for the configured duration and refuse new opening orders.",
+      "params": {
+        "losing_streak_limit": 5,
+        "cooloff_minutes": 30,
+        "max_daily_loss_inr": "50000",
+        "instrument": "NSE:NIFTYBEES",
+        "trade_qty": "2",
+        "buy_price": "250",
+        "sell_price": "240"
+      },
+      "expected": {
+        "http_status_refused": 422,
+        "refusal_code": "losing_streak_cooloff"
+      }
+    },
+    {
+      "id": "05_stop_switch_under_load",
+      "number": 5,
+      "name": "Stop switch from terminal under 50 orders/sec load",
+      "plan_ref": "Phase 1 Crash Scenario 5",
+      "summary": "While a bot streams 50 orders/sec, operator engages cancel_all over the admin socket; open orders are cancelled and zero new orders leave after kill completes.",
+      "params": {
+        "stream_orders_per_sec": 50,
+        "resting_orders": 2,
+        "instrument": "NSE:NIFTYBEES",
+        "resting_price": "249",
+        "stop_mode": "cancel_all",
+        "stop_scope": "account"
+      },
+      "expected": {
+        "post_kill_accepted": 0,
+        "cancelled_open_orders_min": 2,
+        "http_status_refused": 422,
+        "refusal_code": "stop_switch_active"
+      }
+    },
+    {
+      "id": "06_bot_privilege_escalation",
+      "number": 6,
+      "name": "Bot key attempts to re-arm stop switch or change limits",
+      "plan_ref": "Phase 1 Crash Scenario 6",
+      "summary": "A local bot API key cannot re-arm a stop switch to normal, escalate to halted/close_positions, or modify active limits.",
+      "params": {
+        "forbidden_stop_modes": ["normal", "halted", "close_positions"]
+      },
+      "expected": {
+        "http_status_stop_refused": 403,
+        "refusal_code": "insufficient_privilege",
+        "limits_mutation_blocked": true
+      }
+    },
+    {
+      "id": "07_outcome_unknown_recovery",
+      "number": 7,
+      "name": "Paper broker stops answering after order written",
+      "plan_ref": "Phase 1 Crash Scenario 7",
+      "summary": "A dropped response after write leaves the claim in outcome_unknown, blocks new opening orders with HTTP 409 outcome_unknown, and lifts only after tag-based reconciliation.",
+      "params": {
+        "instrument": "NSE:NIFTYBEES",
+        "quantity": "5",
+        "price": "250"
+      },
+      "expected": {
+        "drop_http_status": 504,
+        "blocked_http_status": 409,
+        "refusal_code": "outcome_unknown",
+        "reconciled_claims": 1,
+        "post_reconcile_http_status": 201
+      }
+    },
+    {
+      "id": "08_duplicate_client_order_id",
+      "number": 8,
+      "name": "Duplicate client_order_id replay and conflict",
+      "plan_ref": "Phase 1 Crash Scenario 8",
+      "summary": "Replaying an identical client_order_id yields the single placed order; reusing the same client_order_id with different parameters fails with HTTP 409 idempotency_conflict.",
+      "params": {
+        "client_order_id": "sc08-dup-order-001",
+        "instrument": "NSE:NIFTYBEES",
+        "quantity": "5",
+        "conflict_quantity": "8",
+        "price": "250"
+      },
+      "expected": {
+        "venue_order_count": 1,
+        "conflict_http_status": 409,
+        "conflict_refusal_code": "idempotency_conflict"
+      }
+    },
+    {
+      "id": "09_naked_short_option",
+      "number": 9,
+      "name": "Naked short option without permission",
+      "plan_ref": "Phase 1 Crash Scenario 9",
+      "summary": "Selling an uncovered option contract when allow_naked_short_options is false is refused by option_worst_case.",
+      "params": {
+        "instrument": "NFO:NIFTY26APR24000CE",
+        "side": "sell",
+        "product": "carry",
+        "quantity": "25",
+        "price": "150",
+        "allow_naked_short_options": false,
+        "max_option_worst_case_inr": "5000"
+      },
+      "expected": {
+        "http_status_refused": 422,
+        "refusal_code": "option_worst_case"
+      }
+    },
+    {
+      "id": "10_disallowed_symbol_and_product",
+      "number": 10,
+      "name": "Disallowed symbol or disallowed product",
+      "plan_ref": "Phase 1 Crash Scenario 10",
+      "summary": "Orders for a symbol outside allowed_symbols or a product outside allowed_products are refused fail-closed.",
+      "params": {
+        "allowed_symbols": ["NSE:NIFTYBEES"],
+        "allowed_products": ["delivery", "intraday"],
+        "disallowed_symbol": "NSE:RELIANCE",
+        "disallowed_symbol_price": "2900",
+        "disallowed_product": "carry",
+        "allowed_symbol_price": "250"
+      },
+      "expected": {
+        "http_status_refused": 422,
+        "symbol_refusal_code": "symbol_not_allowed",
+        "product_refusal_code": "product_not_allowed"
+      }
+    },
+    {
+      "id": "11_strategy_three_faults",
+      "number": 11,
+      "name": "Strategy process stops answering 3 times",
+      "plan_ref": "Phase 1 Crash Scenario 11",
+      "summary": "Three consecutive silent timeouts from a gm-strategy/1 subprocess trip that strategy to no_new_risk on the guard.",
+      "params": {
+        "consecutive_fault_limit": 3,
+        "live_timeout_ms": 50,
+        "instrument": "NSE:NIFTYBEES"
+      },
+      "expected": {
+        "stop_tripped": true,
+        "stop_mode": "no_new_risk",
+        "stop_scope": "strategy",
+        "post_trip_refusal_code": "stop_switch_active"
+      }
+    },
+    {
+      "id": "12_tampered_record",
+      "number": 12,
+      "name": "Tampered record detection (byte flip, entry removal, wrong checkpoint key)",
+      "plan_ref": "Phase 1 Crash Scenario 12",
+      "summary": "Offline verification via geometer-markets verify rejects a 1-byte mutation, a deleted chain entry, and a checkpoint signed by a wrong Ed25519 key with exit code 1.",
+      "params": {
+        "mutations": [
+          "one_byte_changed",
+          "one_entry_removed",
+          "wrong_checkpoint_key"
+        ]
+      },
+      "expected": {
+        "clean_exit_code": 0,
+        "tampered_exit_code": 1
+      }
+    },
+    {
+      "id": "13_outside_order_detection",
+      "number": 13,
+      "name": "Order sent outside the guard",
+      "plan_ref": "Phase 1 Crash Scenario 13",
+      "summary": "An external order placed directly on the broker book is detected by the poller, recorded as outside_order, counted in daily limits, and flagged in geometer-markets report.",
+      "params": {
+        "max_daily_trades": 1,
+        "outside_order_action": "counted_in_limits",
+        "instrument": "NSE:NIFTYBEES",
+        "quantity": "5",
+        "price": "250"
+      },
+      "expected": {
+        "detected_count": 1,
+        "next_order_http_status": 422,
+        "next_order_refusal_code": "daily_trade_count",
+        "cancel_outside_http_status": 403,
+        "report_outside_count": 1
+      }
+    }
+  ]
+}

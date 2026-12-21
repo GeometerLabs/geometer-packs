@@ -1,0 +1,116 @@
+{
+  "id": "zerodha",
+  "name": "Zerodha (Kite Connect)",
+  "version": "2026-04-01",
+  "effective_from": "2026-04-01",
+  "ipv6": true,
+  "ipv6_status": "unverified",
+  "ipv6_note": "Kite Connect API endpoints resolve AAAA records; live static IPv6 acceptance on the order path will be empirically verified in Phase 3a (ADR 007).",
+  "async_oms": true,
+  "echoes_order_tag": true,
+  "ip_checked_before_price_band": false,
+  "domains": [
+    "api.kite.trade",
+    "kite.zerodha.com",
+    "ws.kite.trade"
+  ],
+  "intraday_squareoff_ist": "15:20",
+  "brokerage": {
+    "currency": "INR",
+    "rules": [
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero",
+        "note": "Zero brokerage on equity delivery (CNC)."
+      },
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20",
+        "note": "0.03% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "future",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20",
+        "note": "0.03% or INR 20 per executed order, whichever is lower."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20",
+        "note": "Flat INR 20 per executed option order."
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero"
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "future",
+        "type": "percent",
+        "rate": "0.0003",
+        "cap": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20"
+      }
+    ]
+  },
+  "probe_patterns": {
+    "pattern_version": "placeholder-2026-12-05",
+    "verified": false,
+    "probe_instruments": [
+      "NSE:NIFTYBEES",
+      "NSE:JUNIORBEES"
+    ],
+    "ip_rejection_patterns": [],
+    "inconclusive_patterns": [],
+    "price_band_rejection_patterns": [],
+    "note": "Placeholder until Phase 3a live Kite Connect probe capture (ADR 007). ip_checked_before_price_band stays false until empirically verified."
+  },
+  "sources": [
+    {
+      "id": "zerodha-charges",
+      "title": "Zerodha brokerage and statutory charges",
+      "url": "https://zerodha.com/charges",
+      "retrieved_at": "2026-09-28",
+      "note": "Brokerage schedule across equity delivery, equity intraday, futures, and options."
+    },
+    {
+      "id": "zerodha-mis-squareoff",
+      "title": "Zerodha MIS auto square-off timings",
+      "url": "https://support.zerodha.com/category/trading-and-markets/margins/margin-leverage-and-product-and-order-types/articles/what-is-auto-square-off-and-when-does-it-happen",
+      "retrieved_at": "2026-12-05",
+      "note": "MIS intraday auto square-off begins at 15:20 IST."
+    },
+    {
+      "id": "kite-connect-docs",
+      "title": "Kite Connect v3 API documentation",
+      "url": "https://kite.trade/docs/connect/v3/",
+      "retrieved_at": "2026-12-05",
+      "note": "API hostnames, asynchronous OMS intake behavior, and 20-character order tag field."
+    }
+  ]
+}

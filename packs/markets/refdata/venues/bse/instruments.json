@@ -1,0 +1,206 @@
+{
+  "instruments": {
+    "bse:spot:BANKEXIETF-INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-tick-notice",
+        "value": {
+          "id": "bse:spot:BANKEXIETF-INR",
+          "symbol": "BANKEXIETF",
+          "venue": "bse",
+          "segment": "BSE_EQ",
+          "kind": "spot",
+          "contract_type": "linear",
+          "base": "BANKEXIETF",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "base",
+          "price_ticks": {
+            "size": "0.01",
+            "steps": [
+              {
+                "above": "100",
+                "size": "0.05"
+              }
+            ]
+          },
+          "quantity_step": "1",
+          "min_quantity": "1"
+        }
+      }
+    ],
+    "bse:spot:LIQUIDIETF-INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-tick-notice",
+        "value": {
+          "id": "bse:spot:LIQUIDIETF-INR",
+          "symbol": "LIQUIDIETF",
+          "venue": "bse",
+          "segment": "BSE_EQ",
+          "kind": "spot",
+          "contract_type": "linear",
+          "base": "LIQUIDIETF",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "base",
+          "price_ticks": {
+            "size": "0.01"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1"
+        }
+      }
+    ],
+    "bse:spot:SENSEXIETF-INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-tick-notice",
+        "value": {
+          "id": "bse:spot:SENSEXIETF-INR",
+          "symbol": "SENSEXIETF",
+          "venue": "bse",
+          "segment": "BSE_EQ",
+          "kind": "spot",
+          "contract_type": "linear",
+          "base": "SENSEXIETF",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "base",
+          "price_ticks": {
+            "size": "0.01",
+            "steps": [
+              {
+                "above": "100",
+                "size": "0.05"
+              }
+            ]
+          },
+          "quantity_step": "1",
+          "min_quantity": "1"
+        }
+      }
+    ]
+  },
+  "series": {
+    "bse:future:BANKEX-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-fo-specs",
+        "value": {
+          "id": "bse:future:BANKEX-INR:INR",
+          "venue": "bse",
+          "segment": "BSE_FO",
+          "kind": "future",
+          "contract_type": "linear",
+          "base": "BANKEX",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "30",
+          "contract_size_asset": "BANKEX",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "bse_bankex",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "bse:future:SENSEX-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-fo-specs",
+        "value": {
+          "id": "bse:future:SENSEX-INR:INR",
+          "venue": "bse",
+          "segment": "BSE_FO",
+          "kind": "future",
+          "contract_type": "linear",
+          "base": "SENSEX",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "20",
+          "contract_size_asset": "SENSEX",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "bse_sensex",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "bse:option:BANKEX-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-fo-specs",
+        "value": {
+          "id": "bse:option:BANKEX-INR:INR",
+          "venue": "bse",
+          "segment": "BSE_FO",
+          "kind": "option",
+          "contract_type": "linear",
+          "base": "BANKEX",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "30",
+          "contract_size_asset": "BANKEX",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "bse_bankex",
+          "strike_asset": "INR",
+          "exercise": "european",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "bse:option:SENSEX-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "bse-fo-specs",
+        "value": {
+          "id": "bse:option:SENSEX-INR:INR",
+          "venue": "bse",
+          "segment": "BSE_FO",
+          "kind": "option",
+          "contract_type": "linear",
+          "base": "SENSEX",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "20",
+          "contract_size_asset": "SENSEX",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "bse_sensex",
+          "strike_asset": "INR",
+          "exercise": "european",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ]
+  }
+}

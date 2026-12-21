@@ -1,0 +1,20 @@
+# OS and editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Build outputs & test artifacts
+bin/
+dist/
+coverage.out
+*.test
+*.prof
+
+# Local environments
+node_modules/
+target/
+.venv/
+__pycache__/

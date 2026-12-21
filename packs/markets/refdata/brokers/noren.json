@@ -1,0 +1,104 @@
+{
+  "id": "noren",
+  "name": "Kambala Noren (Shoonya / Flattrade)",
+  "version": "2026-04-01",
+  "effective_from": "2026-04-01",
+  "ipv6": true,
+  "ipv6_status": "unverified",
+  "ipv6_note": "Noren is a multi-broker OMS (Shoonya, Flattrade, etc.) configured via NOREN_BASE_URL; IPv6 acceptance is verified per member broker in Phase 3b.",
+  "async_oms": false,
+  "echoes_order_tag": true,
+  "ip_checked_before_price_band": false,
+  "domains": [
+    "api.shoonya.com",
+    "piconnect.flattrade.in"
+  ],
+  "intraday_squareoff_ist": "15:15",
+  "brokerage": {
+    "currency": "INR",
+    "rules": [
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero",
+        "note": "Zero brokerage on equity delivery (Shoonya default schedule)."
+      },
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "flat",
+        "flat": "5",
+        "note": "Flat INR 5 per executed intraday order under Shoonya's published brokerage schedule."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "5",
+        "note": "Flat INR 5 per executed F&O order under Shoonya's published brokerage schedule."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "5",
+        "note": "Flat INR 5 per executed F&O order under Shoonya's published brokerage schedule."
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero"
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "flat",
+        "flat": "5"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "5"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "5"
+      }
+    ]
+  },
+  "probe_patterns": {
+    "pattern_version": "placeholder-2026-12-05",
+    "verified": false,
+    "probe_instruments": [
+      "NSE:NIFTYBEES",
+      "NSE:JUNIORBEES"
+    ],
+    "ip_rejection_patterns": [],
+    "inconclusive_patterns": [],
+    "price_band_rejection_patterns": [],
+    "note": "Placeholder until Phase 3b live Noren probe capture (ADR 007). Noren reports rejections inside HTTP 200 envelopes with stat=Not_Ok."
+  },
+  "sources": [
+    {
+      "id": "shoonya-pricing",
+      "title": "Shoonya (Finvasia) brokerage charges",
+      "url": "https://shoonya.com/pricing",
+      "retrieved_at": "2026-12-05",
+      "note": "Default Noren member brokerage schedule: zero delivery, flat INR 5 intraday and F&O."
+    },
+    {
+      "id": "noren-api",
+      "title": "Shoonya Noren API documentation",
+      "url": "https://github.com/Shoonya-Dev/ShoonyaApi-py",
+      "retrieved_at": "2026-12-05",
+      "note": "NorenWClientTP endpoints and remarks-field order tag echo."
+    }
+  ]
+}

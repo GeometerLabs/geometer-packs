@@ -1,0 +1,86 @@
+[
+  {
+    "kind": "cancel",
+    "instrument": "binance:perpetual:BTC-USDT:USDT",
+    "client_id": "exit-1",
+    "reason": "flatten"
+  },
+  {
+    "kind": "cancel",
+    "instrument": "binance:perpetual:BTC-USDT:USDT",
+    "client_id": "open-1",
+    "reason": "flatten"
+  },
+  {
+    "kind": "cancel",
+    "instrument": "binance:option:BTC-USDT:USDT:20261014T0800Z:72500:C",
+    "client_id": "open-2",
+    "reason": "flatten"
+  },
+  {
+    "kind": "cancel",
+    "instrument": "deribit:perpetual:BTC-USD:BTC",
+    "client_id": "open-3",
+    "reason": "flatten"
+  },
+  {
+    "kind": "place",
+    "instrument": "binance:perpetual:BTC-USDT:USDT",
+    "request": {
+      "client_id": "kfb9369851af7ccccb2234c695",
+      "instrument": "binance:perpetual:BTC-USDT:USDT",
+      "side": "sell",
+      "type": "limit",
+      "size": "2.5",
+      "price": "69999.9",
+      "time_in_force": "ioc",
+      "reduce_only": true
+    },
+    "reason": "flatten"
+  },
+  {
+    "kind": "place",
+    "instrument": "binance:perpetual:ETH-USDT:USDT",
+    "request": {
+      "client_id": "kf3850bd315cfd3c14e552b1d3",
+      "instrument": "binance:perpetual:ETH-USDT:USDT",
+      "side": "buy",
+      "type": "limit",
+      "size": "10",
+      "price": "3500.05",
+      "time_in_force": "ioc",
+      "reduce_only": true
+    },
+    "reason": "flatten"
+  },
+  {
+    "kind": "place",
+    "instrument": "deribit:perpetual:BTC-USD:BTC",
+    "request": {
+      "client_id": "kfad538a174dcd5aba66b6cb28",
+      "instrument": "deribit:perpetual:BTC-USD:BTC",
+      "side": "sell",
+      "type": "limit",
+      "size": "20000",
+      "price": "69999.5",
+      "time_in_force": "ioc",
+      "reduce_only": true
+    },
+    "reason": "flatten"
+  },
+  {
+    "kind": "place",
+    "instrument": "binance:option:BTC-USDT:USDT:20261014T0800Z:72500:C",
+    "request": {
+      "client_id": "kff78449f1860665733c12d77a",
+      "instrument": "binance:option:BTC-USDT:USDT:20261014T0800Z:72500:C",
+      "side": "sell",
+      "type": "limit",
+      "size": "1",
+      "price": "1995",
+      "time_in_force": "ioc",
+      "reduce_only": true
+    },
+    "reason": "flatten"
+  }
+]

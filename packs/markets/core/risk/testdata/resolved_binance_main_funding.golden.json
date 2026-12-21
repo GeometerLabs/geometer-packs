@@ -1,0 +1,38 @@
+{
+  "approval_ttl": "2s",
+  "order": {
+    "max_notional": "25000",
+    "price_collar_bps": "50",
+    "max_open_orders": 20,
+    "rate": {
+      "max_orders": 10,
+      "window": "1s"
+    }
+  },
+  "instrument": {
+    "max_position_share": "1",
+    "max_liquidity_share": "0.01"
+  },
+  "strategy": {
+    "max_gross_exposure": "2",
+    "max_daily_loss": "0.015",
+    "max_drawdown": "0.1",
+    "losing_streak": {
+      "losses": 3,
+      "cooloff": "3h0m0s"
+    }
+  },
+  "account": {
+    "max_gross_leverage": "3",
+    "max_net_leverage": "2",
+    "max_margin_use": "0.35",
+    "max_daily_loss": "0.03"
+  },
+  "venue": {
+    "max_capital_share": "0.5"
+  },
+  "state": {
+    "max_data_age": "5s",
+    "max_clock_skew": "250ms"
+  }
+}

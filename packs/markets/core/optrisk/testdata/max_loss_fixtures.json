@@ -1,0 +1,265 @@
+{
+  "description": "Phase 3 contract G5 max-loss cases. Go (core/optrisk.Bounds) must reproduce every `expected`. Units are lots x lot_size; prices are per unit in rupees; expiry is the IST expiry date. `expected.max_loss` is null when the loss is unbounded or a leg cannot be priced. `ts` is null where the TypeScript tool cannot express the case (futures, a leg with no price); where `ts` differs from `expected`, `ts_note` says why.",
+  "version": 2,
+  "cases": [
+    {
+      "name": "bull_call_spread",
+      "description": "Debit call spread: buy 25000 CE, sell 25100 CE.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 3000, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 3000, "loss_unbounded": false}
+    },
+    {
+      "name": "bull_call_spread_two_lots",
+      "description": "The same spread at 2 lots: 150 units a leg, twice the loss.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 2, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 2, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 6000, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 6000, "loss_unbounded": false}
+    },
+    {
+      "name": "bear_put_spread",
+      "description": "Debit put spread: buy 25000 PE, sell 24900 PE.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24900, "lots": 1, "price": 70, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 3000, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 3000, "loss_unbounded": false}
+    },
+    {
+      "name": "bull_put_spread",
+      "description": "Credit put spread: sell 25000 PE, buy 24900 PE. The long put covers the short one.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 24900, "lots": 1, "price": 70, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 4500, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 4500, "loss_unbounded": false}
+    },
+    {
+      "name": "bear_call_spread",
+      "description": "Credit call spread: sell 25000 CE, buy 25100 CE.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 4500, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 4500, "loss_unbounded": false}
+    },
+    {
+      "name": "iron_condor",
+      "description": "Short 25100/25200 call spread and short 24900/24800 put spread; the app tool's iron condor preset around 25000.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25200, "lots": 1, "price": 45, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24900, "lots": 1, "price": 70, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 24800, "lots": 1, "price": 40, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 2625, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 2625, "loss_unbounded": false}
+    },
+    {
+      "name": "long_call_butterfly",
+      "description": "Buy 24900 CE, sell two 25000 CE, buy 25100 CE.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 24900, "lots": 1, "price": 150, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 2, "price": 100, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25100, "lots": 1, "price": 60, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 750, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 750, "loss_unbounded": false}
+    },
+    {
+      "name": "long_straddle",
+      "description": "Buy the 25000 call and put; both premiums are the loss.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 17250, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 17250, "loss_unbounded": false}
+    },
+    {
+      "name": "call_calendar",
+      "description": "Sell the near 25000 CE, buy the far 25000 CE. At the near expiry the far call is worth at least its intrinsic value, so it covers the short call and the loss is the net debit.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 100, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-11-24"}
+      ],
+      "expected": {"max_loss": 6000, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 6000, "loss_unbounded": false}
+    },
+    {
+      "name": "call_diagonal",
+      "description": "Sell the near 25000 CE, buy the far 25200 CE: the net debit plus the 200-point gap between the strikes.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 100, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25200, "lots": 1, "price": 130, "expiry": "2026-11-24"}
+      ],
+      "expected": {"max_loss": 17250, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 17250, "loss_unbounded": false}
+    },
+    {
+      "name": "put_calendar",
+      "description": "Sell the near 25000 PE, buy the far 25000 PE, 28 days apart. The far put is worth at least 25000 x e^(-0.08 x 28/365) - S at the near expiry, so with the index at 0 the loss is the 70-rupee debit plus that 152.95-rupee discount, per unit.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 90, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 160, "expiry": "2026-11-24"}
+      ],
+      "expected": {"max_loss": 16721.61, "unbounded": false, "unpriceable": false},
+      "ts": {"max_loss": 5250, "loss_unbounded": false},
+      "ts_note": "Intentional difference. NSE options are European, so the far put is valued at the discounted strike less the price (PutDiscountRate 8% a year) rather than its intrinsic value; the tool ignores expiry dates and nets the two puts to the 70-rupee debit."
+    },
+    {
+      "name": "naked_short_call",
+      "description": "Sell a 25000 CE with nothing bought.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": {"max_loss": null, "loss_unbounded": true}
+    },
+    {
+      "name": "naked_short_put",
+      "description": "Sell a 25000 PE with nothing bought.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": {"max_loss": 1866750, "loss_unbounded": false},
+      "ts_note": "Intentional difference. G5 treats a short leg with no cover as unbounded; the tool reports the finite loss if the index went to 0, (25000 - 110) x 75."
+    },
+    {
+      "name": "collar_legs_without_shares",
+      "description": "The option legs of a collar: buy a 24500 PE, sell a 25500 CE. The shares that would cover the call are not in the order, so the short call is naked.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 24500, "lots": 1, "price": 60, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25500, "lots": 1, "price": 50, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": {"max_loss": null, "loss_unbounded": true}
+    },
+    {
+      "name": "long_future",
+      "description": "Buy one lot of the near future at 25000; linear, worst at a price of 0.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "future", "side": "BUY", "lots": 1, "price": 25000, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 1875000, "unbounded": false, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "short_future",
+      "description": "Sell one lot of the near future at 25000.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25000, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "reversal",
+      "description": "Buy the 25000 CE at 180, sell the 25000 PE at 110, sell the future at 25050, one expiry. The short future covers the short put as the price falls (policy defined-risk-v2) and the long call covers the future as it rises, so the payoff per unit is the same at every price S: (S - 25000) - 180 + 110 + (25050 - S) = F - K + p - c = -20, a loss of 20 x 75 = 1500.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 1500, "unbounded": false, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "reversal_future_unknown_expiry",
+      "description": "The reversal with the future's expiry unknown. Nothing shows the future outlives the put, so it covers nothing: the put sold is naked and the loss is unbounded.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": ""}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "conversion",
+      "description": "The reversal's mirror: sell the 25000 CE at 180, buy the 25000 PE at 110, buy the future at 25050, one expiry. The payoff per unit is K - F + c - p = 25000 - 25050 + 180 - 110 = +20 at every price, a gain kept whatever the price does, so the max loss is 0.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "BUY", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": 0, "unbounded": false, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "short_put_short_future",
+      "description": "Sell the 25000 PE and the future, one expiry: a synthetic short call. The future covers the put as the price falls, but nothing covers the future as the price rises: the slope beyond the strike is -75, so the loss is unbounded.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "reversal_future_expires_first",
+      "description": "A reversal whose options expire on 24 Nov and whose short future expires on 27 Oct. The slope is 0 (one call bought, one future sold), but the future's expiry is the earliest, so the short put expires after it with nothing left to cover it: unbounded.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 330, "expiry": "2026-11-24"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 230, "expiry": "2026-11-24"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": null
+    },
+    {
+      "name": "mixed_expiry_short_far_leg",
+      "description": "Buy the near 25000 CE, sell the far 25000 CE (a reverse calendar).",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 100, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-11-24"}
+      ],
+      "expected": {"max_loss": null, "unbounded": true, "unpriceable": false},
+      "ts": {"max_loss": 0, "loss_unbounded": false},
+      "ts_note": "Intentional difference. A short option expiring after the earliest expiry makes the loss unbounded; the tool nets the two calls to an 80-rupee credit."
+    },
+    {
+      "name": "unpriceable_market_leg",
+      "description": "A market leg with no limit price and no server price.",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": null, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"max_loss": null, "unbounded": false, "unpriceable": true},
+      "ts": null
+    }
+  ]
+}

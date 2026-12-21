@@ -1,0 +1,222 @@
+{
+  "id": "nse",
+  "name": "National Stock Exchange of India",
+  "segments": [
+    {
+      "id": "NSE_EQ",
+      "name": "Capital Market (Equity Cash)"
+    },
+    {
+      "id": "NSE_FO",
+      "name": "Equity Derivatives (F&O)"
+    }
+  ],
+  "sources": [
+    {
+      "id": "rbi-inr",
+      "url": "https://www.rbi.org.in/Scripts/FAQView.aspx?Id=39",
+      "retrieved": "2026-12-05",
+      "note": "Indian Rupee (INR) legal tender currency with 100 paisa per rupee (2 decimal places)."
+    },
+    {
+      "id": "nse-cm-rules",
+      "url": "https://www.nseindia.com/products-services/equity-market-timings",
+      "retrieved": "2026-12-05",
+      "note": "NSE Capital Market normal continuous trading session 09:15 to 15:30 IST, T+1 rolling settlement, whole-unit ETF lot step."
+    },
+    {
+      "id": "nse-cmtr-62451",
+      "url": "https://nsearchives.nseindia.com/content/circulars/CMTR62451.pdf",
+      "retrieved": "2026-12-05",
+      "note": "NSE/CMTR/62451 tick size framework for Capital Market securities and ETFs (INR 0.01 below INR 250, INR 0.05 above INR 250; INR 0.01 for liquid ETFs)."
+    },
+    {
+      "id": "nse-faop-64625",
+      "url": "https://nsearchives.nseindia.com/content/circulars/FAOP64625.pdf",
+      "retrieved": "2026-12-05",
+      "note": "NSE/FAOP/64625 revised index derivatives contract lot sizes (NIFTY 75, BANKNIFTY 30, FINNIFTY 65), INR 0.05 tick size, European cash-settled expiry at 15:30 IST (10:00 UTC)."
+    },
+    {
+      "id": "nse-holidays-2026",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "retrieved": "2026-12-05",
+      "note": "NSE Capital Market and F&O trading holidays for calendar year 2026 (circular NSE/CMTR/71642) and Diwali Laxmi Pujan Muhurat special session on 2026-11-08 (18:00-19:00 IST)."
+    },
+    {
+      "id": "nse-holidays-2027",
+      "url": "https://www.nseindia.com/resources/exchange-communication-holidays",
+      "retrieved": "2026-12-05",
+      "note": "NSE Capital Market and F&O trading holidays for calendar year 2027 (circular NSE/CMTR/77120) and Diwali Laxmi Pujan Muhurat special session on 2027-10-28 (18:00-19:00 IST)."
+    }
+  ],
+  "calendar": [
+    {
+      "from": "2026-01-01T00:00:00Z",
+      "to": "2027-01-01T00:00:00Z",
+      "basis": "published",
+      "source": "nse-holidays-2026",
+      "value": {
+        "kind": "sessions",
+        "time_zone": "Asia/Kolkata",
+        "weekly": {
+          "monday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "tuesday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "wednesday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "thursday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "friday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ]
+        },
+        "holidays": [
+          "2026-01-26",
+          "2026-03-03",
+          "2026-03-26",
+          "2026-03-31",
+          "2026-04-03",
+          "2026-04-14",
+          "2026-05-01",
+          "2026-05-28",
+          "2026-06-26",
+          "2026-09-14",
+          "2026-10-02",
+          "2026-10-20",
+          "2026-11-10",
+          "2026-11-24",
+          "2026-12-25"
+        ],
+        "special": {
+          "2026-11-08": [
+            {
+              "open": "18:00",
+              "close": "19:00"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "from": "2027-01-01T00:00:00Z",
+      "to": "2028-01-01T00:00:00Z",
+      "basis": "published",
+      "source": "nse-holidays-2027",
+      "value": {
+        "kind": "sessions",
+        "time_zone": "Asia/Kolkata",
+        "weekly": {
+          "monday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "tuesday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "wednesday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "thursday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ],
+          "friday": [
+            {
+              "open": "09:15",
+              "close": "15:30"
+            }
+          ]
+        },
+        "holidays": [
+          "2027-01-26",
+          "2027-03-08",
+          "2027-03-22",
+          "2027-03-26",
+          "2027-04-14",
+          "2027-04-15",
+          "2027-04-19",
+          "2027-05-18",
+          "2027-06-16",
+          "2027-09-06",
+          "2027-10-11",
+          "2027-10-29",
+          "2027-11-15"
+        ],
+        "special": {
+          "2027-10-28": [
+            {
+              "open": "18:00",
+              "close": "19:00"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "assets": [
+    {
+      "code": "INR",
+      "ledger": {
+        "places": 2,
+        "mode": "to_nearest_even"
+      },
+      "source": "nse-cm-rules",
+      "class": "fiat",
+      "class_source": "rbi-inr"
+    },
+    {
+      "code": "NIFTYBEES",
+      "ledger": {
+        "places": 0,
+        "mode": "to_zero"
+      },
+      "source": "nse-cm-rules"
+    },
+    {
+      "code": "BANKBEES",
+      "ledger": {
+        "places": 0,
+        "mode": "to_zero"
+      },
+      "source": "nse-cm-rules"
+    },
+    {
+      "code": "LIQUIDBEES",
+      "ledger": {
+        "places": 0,
+        "mode": "to_zero"
+      },
+      "source": "nse-cm-rules"
+    }
+  ]
+}

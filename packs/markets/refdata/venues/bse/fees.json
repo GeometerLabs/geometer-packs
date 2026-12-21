@@ -1,0 +1,276 @@
+{
+  "venue": "bse",
+  "currency": "INR",
+  "schedules": [
+    {
+      "version": "bse-2026-04-01",
+      "currency": "INR",
+      "effective_from": "2026-04-01",
+      "exercise_stt_rate": "0.0015",
+      "sources": [
+        {
+          "id": "bse-stt-2026",
+          "title": "BSE Notice on Finance Act 2026 STT rates w.e.f. 2026-04-01",
+          "url": "https://www.bseindia.com/markets/MarketInfo/DispNoticesCirculars.aspx",
+          "retrieved_at": "2026-12-05",
+          "note": "Uniform statutory STT w.e.f. 2026-04-01: sale of option 0.15% of premium, sale of future 0.05% of turnover, exercise of ITM option 0.15% of intrinsic value (buyer), equity delivery 0.1% both sides, equity intraday 0.025% sell side."
+        },
+        {
+          "id": "bse-fo-txn-charges",
+          "title": "BSE Equity Derivatives flat true-to-label transaction charges (SENSEX and BANKEX)",
+          "url": "https://www.bseindia.com/markets/Derivatives/DeriReports/transaction_charges.html",
+          "retrieved_at": "2026-12-05",
+          "note": "BSE Equity Derivatives flat transaction charge INR 3,250 per crore (0.0325%) on options premium each side; INR 0 on equity futures."
+        },
+        {
+          "id": "bse-eq-txn-charges",
+          "title": "BSE Equity Cash segment transaction charges schedule",
+          "url": "https://www.bseindia.com/markets/equity/EQReports/Transaction_Charges.aspx",
+          "retrieved_at": "2026-12-05",
+          "note": "BSE Equity Cash (Group A / index ETFs) transaction charge INR 375 per crore (0.00375%) on each side."
+        },
+        {
+          "id": "sebi-turnover-fee",
+          "title": "SEBI Stock Brokers Regulations turnover fee schedule",
+          "url": "https://www.sebi.gov.in/legal/regulations/oct-2023/securities-and-exchange-board-of-india-stock-brokers-regulations-1992-last-amended-on-october-23-2023-_78596.html",
+          "retrieved_at": "2026-12-05",
+          "note": "SEBI turnover charges INR 10 per crore (0.0001%) on both sides across BSE_EQ and BSE_FO."
+        },
+        {
+          "id": "indian-stamp-act-2020",
+          "title": "Indian Stamp Act uniform stamp duty on securities w.e.f. 2020-07-01",
+          "url": "https://www.bseindia.com/static/markets/marketinfo/stamp_duty.aspx",
+          "retrieved_at": "2026-12-05",
+          "note": "Uniform stamp duty (buyer only): equity delivery 0.015%, equity intraday 0.003%, options 0.003%, futures 0.002%."
+        },
+        {
+          "id": "gst-council-financial-services",
+          "title": "GST on stock broking and exchange transaction services (18%)",
+          "url": "https://zerodha.com/charges",
+          "retrieved_at": "2026-12-05",
+          "note": "18% GST applied to brokerage + exchange transaction charges + SEBI turnover fee."
+        }
+      ],
+      "lines": [
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "premium",
+          "side": "sell",
+          "segment": "BSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.0015",
+          "source": "bse-stt-2026"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "premium",
+          "side": "both",
+          "segment": "BSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.000325",
+          "taxable": true,
+          "source": "bse-fo-txn-charges"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "premium",
+          "side": "both",
+          "segment": "BSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "premium",
+          "side": "buy",
+          "segment": "BSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.00003",
+          "source": "indian-stamp-act-2020"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "BSE_FO",
+          "instrument_kind": "option",
+          "rate": "0.18",
+          "source": "gst-council-financial-services"
+        },
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "turnover",
+          "side": "sell",
+          "segment": "BSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.0005",
+          "source": "bse-stt-2026"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_FO",
+          "instrument_kind": "future",
+          "rate": "0",
+          "taxable": true,
+          "source": "bse-fo-txn-charges"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "turnover",
+          "side": "buy",
+          "segment": "BSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.00002",
+          "source": "indian-stamp-act-2020"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "BSE_FO",
+          "instrument_kind": "future",
+          "rate": "0.18",
+          "source": "gst-council-financial-services"
+        },
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "turnover",
+          "side": "sell",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.00025",
+          "source": "bse-stt-2026"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.0000375",
+          "taxable": true,
+          "source": "bse-eq-txn-charges"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "turnover",
+          "side": "buy",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.00003",
+          "source": "indian-stamp-act-2020"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "intraday",
+          "rate": "0.18",
+          "source": "gst-council-financial-services"
+        },
+        {
+          "code": "stt",
+          "name": "Securities transaction tax",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.001",
+          "source": "bse-stt-2026"
+        },
+        {
+          "code": "exchange_txn",
+          "name": "Exchange transaction charges",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.0000375",
+          "taxable": true,
+          "source": "bse-eq-txn-charges"
+        },
+        {
+          "code": "sebi_fee",
+          "name": "SEBI turnover fee",
+          "basis": "turnover",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.000001",
+          "taxable": true,
+          "source": "sebi-turnover-fee"
+        },
+        {
+          "code": "stamp_duty",
+          "name": "Stamp duty",
+          "basis": "turnover",
+          "side": "buy",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.00015",
+          "source": "indian-stamp-act-2020"
+        },
+        {
+          "code": "gst",
+          "name": "GST",
+          "basis": "brokerage_plus_txn",
+          "side": "both",
+          "segment": "BSE_EQ",
+          "instrument_kind": "equity",
+          "product": "delivery",
+          "rate": "0.18",
+          "source": "gst-council-financial-services"
+        }
+      ]
+    }
+  ]
+}

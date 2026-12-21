@@ -1,0 +1,35 @@
+{
+  "module_prefix": "github.com/GeometerLabs/markets",
+  "go": [
+    {
+      "name": "core is pure and deterministic",
+      "packages": ["core/..."],
+      "deny_std": ["net", "net/...", "os", "os/...", "log", "log/...", "database/...", "syscall", "plugin", "unsafe", "math/rand", "math/rand/...", "crypto/rand", "io/fs", "runtime/cgo"],
+      "allow_internal": ["core/..."],
+      "allow_third_party": [],
+      "deny_calls": ["time.Now", "time.Since", "time.LoadLocation", "time.Until", "time.Sleep", "time.After", "time.AfterFunc", "time.Tick", "time.NewTimer", "time.NewTicker"]
+    },
+    {
+      "name": "adapters never depend on app, verify or tools",
+      "packages": ["adapters/..."],
+      "deny_internal": ["app/...", "verify/...", "tools/..."]
+    },
+    {
+      "name": "verify imports only verify, core/attest and stdlib",
+      "packages": ["verify/..."],
+      "allow_internal": ["verify/...", "core/attest", "core/attest/..."],
+      "allow_third_party": []
+    },
+    {
+      "name": "only tools may import tools",
+      "packages": ["core/...", "adapters/...", "app/...", "verify/..."],
+      "deny_internal": ["tools/..."]
+    }
+  ],
+  "files": [
+    {"name": "core holds Go only", "under": "core", "deny_ext": [".py", ".js", ".ts"]},
+    {"name": "refdata holds data, not code", "under": "refdata", "deny_ext": [".go", ".py", ".js", ".ts", ".sh"]},
+    {"name": "sdk/python holds no Go", "under": "sdk/python", "deny_ext": [".go"]}
+  ],
+  "baseline": []
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "seq": 1,
+    "at": "2026-10-13T12:00:00Z",
+    "scope": {
+      "kind": "venue",
+      "name": "binance"
+    },
+    "event": "hold",
+    "from": "armed",
+    "to": "no_new_risk",
+    "cause": "data_stale",
+    "actor": {
+      "kind": "system",
+      "id": "risk-engine"
+    },
+    "reason": "market data is 30s old, the limit is 5s"
+  },
+  {
+    "seq": 2,
+    "at": "2026-10-13T12:00:10Z",
+    "scope": {
+      "kind": "venue",
+      "name": "binance"
+    },
+    "event": "clear",
+    "from": "no_new_risk",
+    "to": "armed",
+    "cause": "data_stale",
+    "actor": {
+      "kind": "system",
+      "id": "risk-engine"
+    },
+    "reason": "condition cleared"
+  },
+  {
+    "seq": 3,
+    "at": "2026-10-13T12:00:20Z",
+    "scope": {
+      "kind": "venue",
+      "name": "binance"
+    },
+    "event": "hold",
+    "from": "armed",
+    "to": "no_new_risk",
+    "cause": "reconciliation_break",
+    "actor": {
+      "kind": "system",
+      "id": "risk-engine"
+    },
+    "reason": "the book does not reconcile with the venue (broken); new risk stops until the break is resolved"
+  },
+  {
+    "seq": 4,
+    "at": "2026-10-13T12:00:20Z",
+    "scope": {
+      "kind": "strategy",
+      "name": "funding"
+    },
+    "event": "trip",
+    "from": "armed",
+    "to": "halted",
+    "cause": "strategy_daily_loss",
+    "actor": {
+      "kind": "system",
+      "id": "risk-engine"
+    },
+    "reason": "strategy \"funding\" lost 2100 today, the limit is 2000 (0.02 of the allocation)",
+    "demote": true
+  },
+  {
+    "seq": 5,
+    "at": "2026-10-13T12:00:30Z",
+    "scope": {
+      "kind": "venue",
+      "name": "binance"
+    },
+    "event": "engage",
+    "from": "no_new_risk",
+    "to": "flatten",
+    "cause": "manual",
+    "actor": {
+      "kind": "human",
+      "id": "alice"
+    },
+    "reason": "venue incident"
+  },
+  {
+    "seq": 6,
+    "at": "2026-10-13T12:00:40Z",
+    "scope": {
+      "kind": "venue",
+      "name": "binance"
+    },
+    "event": "resolve",
+    "from": "flatten",
+    "to": "flatten",
+    "cause": "reconciliation_break",
+    "actor": {
+      "kind": "human",
+      "id": "alice"
+    },
+    "reason": "re-synced"
+  },
+  {
+    "seq": 7,
+    "at": "2026-10-13T12:00:50Z",
+    "scope": {
+      "kind": "global"
+    },
+    "event": "trip",
+    "from": "armed",
+    "to": "flatten",
+    "cause": "account_daily_loss",
+    "actor": {
+      "kind": "system",
+      "id": "risk-engine"
+    },
+    "reason": "the account lost 16000 today, the limit is 15000 (0.03 of the day's starting equity)"
+  },
+  {
+    "seq": 8,
+    "at": "2026-10-13T12:01:00Z",
+    "scope": {
+      "kind": "venue",
+      "name": "binance"
+    },
+    "event": "rearm",
+    "from": "flatten",
+    "to": "armed",
+    "cause": "manual",
+    "actor": {
+      "kind": "human",
+      "id": "alice"
+    },
+    "reason": "reviewed"
+  },
+  {
+    "seq": 9,
+    "at": "2026-10-13T12:01:01Z",
+    "scope": {
+      "kind": "strategy",
+      "name": "funding"
+    },
+    "event": "rearm",
+    "from": "halted",
+    "to": "armed",
+    "cause": "strategy_daily_loss",
+    "actor": {
+      "kind": "human",
+      "id": "alice"
+    },
+    "reason": "reviewed"
+  },
+  {
+    "seq": 10,
+    "at": "2026-10-13T12:01:02Z",
+    "scope": {
+      "kind": "global"
+    },
+    "event": "rearm",
+    "from": "flatten",
+    "to": "armed",
+    "cause": "account_daily_loss",
+    "actor": {
+      "kind": "human",
+      "id": "alice"
+    },
+    "reason": "reviewed"
+  }
+]

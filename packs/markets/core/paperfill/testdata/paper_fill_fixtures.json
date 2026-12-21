@@ -1,0 +1,1841 @@
+{
+  "schema_version": 1,
+  "model_version": "paper-fill-v1",
+  "generated_by": "pkg/paperfill/testdata/derive_paper_fill_fixtures.py (python3 -I), an independent reference of the rules",
+  "conventions": "Prices and money are integer paise, quantities exchange units. A buy takes the asks, a sell the bids. Cash: options and shares move by −units×price (buy positive) less charges; futures by realized P&L less charges. Charges are the child order's (each order here is one child) over all its fills less what earlier fills booked, rate card nse-2026-04-01 (Trader pkg/charges/rate_card.json), plan free, paper route.",
+  "policy": {
+    "max_quote_age_ms": 10000,
+    "max_clock_skew_ms": 2000,
+    "replenish_window_ms": 120000
+  },
+  "capital_paise": 100000000,
+  "cases": [
+    {
+      "name": "limit_walks_rests_and_fills_on_trade_through",
+      "description": "A buy of 130 limited at ₹101.00 takes the 50 shown at ₹101.00 and rests 80. Asks AT the limit are a touch and fill nothing; asks at ₹100.95 trade through it and fill the 30 shown there at the limit; asks at ₹100.90 fill the last 50 at the limit. One child order: brokerage once.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10100,
+              50
+            ],
+            [
+              10150,
+              100
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10100,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:02Z"
+        },
+        "b2": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10095,
+              30
+            ],
+            [
+              10100,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:04Z"
+        },
+        "b3": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10090,
+              200
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:06Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "limit",
+            "limit_paise": 10100,
+            "units": 130,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 2,
+          "book": "b1",
+          "action": "recheck",
+          "order": "o1"
+        },
+        {
+          "at_s": 4,
+          "book": "b2",
+          "action": "recheck",
+          "order": "o1"
+        },
+        {
+          "at_s": 6,
+          "book": "b3",
+          "action": "recheck",
+          "order": "o1"
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 50,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 80,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "rest",
+            "remaining": 80,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 30,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "trade_through",
+            "remaining": 50,
+            "step": 2,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 50,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "trade_through",
+            "remaining": 0,
+            "step": 3,
+            "order": "o1"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 50,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 179,
+              "sebi_fee": 1,
+              "stamp_duty": 15,
+              "gst": 392
+            },
+            "cash_paise": -507587,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o1",
+            "seq": 2,
+            "side": "buy",
+            "units": 30,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 0,
+              "stt": 0,
+              "exchange_txn": 108,
+              "sebi_fee": 0,
+              "stamp_duty": 9,
+              "gst": 20
+            },
+            "cash_paise": -303137,
+            "realized_paise": 0,
+            "step": 2
+          },
+          {
+            "order": "o1",
+            "seq": 3,
+            "side": "buy",
+            "units": 50,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 0,
+              "stt": 0,
+              "exchange_txn": 180,
+              "sebi_fee": 0,
+              "stamp_duty": 15,
+              "gst": 32
+            },
+            "cash_paise": -505227,
+            "realized_paise": 0,
+            "step": 3
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": 130,
+            "cost_paise": 1313000,
+            "realized_paise": 0,
+            "carried_charges_paise": 2951
+          }
+        },
+        "cash_paise": 98684049,
+        "charges_paise": 2951,
+        "derivation": [
+          "step 0 o1 buy 50 @ 10100: notional 505000, charges 2587 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 179, 'sebi_fee': 1, 'stamp_duty': 15, 'gst': 392}, cash -507587, realized +0",
+          "step 2 o1 buy 30 @ 10100: notional 303000, charges 137 {'brokerage': 0, 'stt': 0, 'exchange_txn': 108, 'sebi_fee': 0, 'stamp_duty': 9, 'gst': 20}, cash -303137, realized +0",
+          "step 3 o1 buy 50 @ 10100: notional 505000, charges 227 {'brokerage': 0, 'stt': 0, 'exchange_txn': 180, 'sebi_fee': 0, 'stamp_duty': 15, 'gst': 32}, cash -505227, realized +0"
+        ]
+      }
+    },
+    {
+      "name": "market_sell_past_the_depth_is_cancelled",
+      "description": "A market sell of 100 walks the bids (40 at ₹99.80, 30 at ₹99.60); the 30 past the visible depth are cancelled (immediate-or-cancel), never priced.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9980,
+              40
+            ],
+            [
+              9960,
+              30
+            ]
+          ],
+          "asks": [
+            [
+              10000,
+              50
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 100,
+            "instrument": "option"
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 40,
+            "price_paise": 9980,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 60,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 30,
+            "price_paise": 9960,
+            "level": 1,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 30,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "cancel",
+            "remaining": 30,
+            "reason": "beyond_visible_depth",
+            "step": 0,
+            "order": "o1"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "sell",
+            "units": 40,
+            "price_paise": 9980,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 599,
+              "exchange_txn": 142,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 386
+            },
+            "cash_paise": 396073,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o1",
+            "seq": 2,
+            "side": "sell",
+            "units": 30,
+            "price_paise": 9960,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 0,
+              "stt": 448,
+              "exchange_txn": 106,
+              "sebi_fee": 1,
+              "stamp_duty": 0,
+              "gst": 19
+            },
+            "cash_paise": 298226,
+            "realized_paise": 0,
+            "step": 0
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": -70,
+            "cost_paise": -698000,
+            "realized_paise": 0,
+            "carried_charges_paise": 3701
+          }
+        },
+        "cash_paise": 100694299,
+        "charges_paise": 3701,
+        "derivation": [
+          "step 0 o1 sell 40 @ 9980: notional 399200, charges 3127 {'brokerage': 2000, 'stt': 599, 'exchange_txn': 142, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 386}, cash +396073, realized +0",
+          "step 0 o1 sell 30 @ 9960: notional 298800, charges 574 {'brokerage': 0, 'stt': 448, 'exchange_txn': 106, 'sebi_fee': 1, 'stamp_duty': 0, 'gst': 19}, cash +298226, realized +0"
+        ]
+      }
+    },
+    {
+      "name": "consumed_depth_is_shared_until_replenished",
+      "description": "Two buys of 100 against 120 shown: the first fills 100, the second 20 (the other 80 cancelled). Past the 2-minute replenishment window a third fills 100 again from the same book shape.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10100,
+              120
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10100,
+              120
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:02:01Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 100,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o2",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 100,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 121,
+          "book": "b1",
+          "action": "arrive",
+          "order": {
+            "id": "o3",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 100,
+            "instrument": "option"
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 100,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 20,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 80,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "cancel",
+            "remaining": 80,
+            "reason": "beyond_visible_depth",
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "fill",
+            "units": 100,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 2,
+            "order": "o3"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 100,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 359,
+              "sebi_fee": 1,
+              "stamp_duty": 30,
+              "gst": 425
+            },
+            "cash_paise": -1012815,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o2",
+            "seq": 1,
+            "side": "buy",
+            "units": 20,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 72,
+              "sebi_fee": 0,
+              "stamp_duty": 6,
+              "gst": 373
+            },
+            "cash_paise": -204451,
+            "realized_paise": 0,
+            "step": 1
+          },
+          {
+            "order": "o3",
+            "seq": 1,
+            "side": "buy",
+            "units": 100,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 359,
+              "sebi_fee": 1,
+              "stamp_duty": 30,
+              "gst": 425
+            },
+            "cash_paise": -1012815,
+            "realized_paise": 0,
+            "step": 2
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": 220,
+            "cost_paise": 2222000,
+            "realized_paise": 0,
+            "carried_charges_paise": 8081
+          }
+        },
+        "cash_paise": 97769919,
+        "charges_paise": 8081,
+        "derivation": [
+          "step 0 o1 buy 100 @ 10100: notional 1010000, charges 2815 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 359, 'sebi_fee': 1, 'stamp_duty': 30, 'gst': 425}, cash -1012815, realized +0",
+          "step 1 o2 buy 20 @ 10100: notional 202000, charges 2451 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 72, 'sebi_fee': 0, 'stamp_duty': 6, 'gst': 373}, cash -204451, realized +0",
+          "step 2 o3 buy 100 @ 10100: notional 1010000, charges 2815 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 359, 'sebi_fee': 1, 'stamp_duty': 30, 'gst': 425}, cash -1012815, realized +0"
+        ]
+      }
+    },
+    {
+      "name": "stale_book_refuses_a_market_order_and_rests_a_limit",
+      "description": "A book 11 s old (the policy allows 10 s) cannot fill: a market order is rejected, a limit rests and fills only on a later, fresh book (at the limit, by trade-through).",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10100,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10040,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10080,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:13Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 11,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 65,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 11,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o2",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "limit",
+            "limit_paise": 10100,
+            "units": 65,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 13,
+          "book": "b1",
+          "action": "recheck",
+          "order": "o2"
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "reject",
+            "remaining": 65,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "rest",
+            "remaining": 65,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "fill",
+            "units": 65,
+            "price_paise": 10100,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "trade_through",
+            "remaining": 0,
+            "step": 2,
+            "order": "o2"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o2",
+            "seq": 1,
+            "side": "buy",
+            "units": 65,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 233,
+              "sebi_fee": 1,
+              "stamp_duty": 20,
+              "gst": 402
+            },
+            "cash_paise": -659156,
+            "realized_paise": 0,
+            "step": 2
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": 65,
+            "cost_paise": 656500,
+            "realized_paise": 0,
+            "carried_charges_paise": 2656
+          }
+        },
+        "cash_paise": 99340844,
+        "charges_paise": 2656,
+        "derivation": [
+          "step 2 o2 buy 65 @ 10100: notional 656500, charges 2656 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 233, 'sebi_fee': 1, 'stamp_duty': 20, 'gst': 402}, cash -659156, realized +0"
+        ]
+      }
+    },
+    {
+      "name": "indicative_only_where_permitted",
+      "description": "With no executable book, a server-built close permitted to fill indicatively never beats the book's best bid: o2 (book 20 s old, last price 9950 ignored as stale) falls back to its reference price 9800; o4 (reference 9990) is clamped to the bid 9900; o5 has no reference, so with a stale last price there is nothing to price it by and it is rejected. The same order without permission is rejected; the fresh-book case o6 (crossed book, last price 9950 above the bid 9900) fills at the clamp.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9900,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10000,
+              40
+            ]
+          ],
+          "ltp_paise": 9950,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9900,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              9800,
+              40
+            ]
+          ],
+          "ltp_paise": 9950,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:20Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 40,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 20,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o2",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 40,
+            "instrument": "option",
+            "allow_indicative": true,
+            "reference_paise": 9800
+          }
+        },
+        {
+          "at_s": 20,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o3",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 40,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 20,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o4",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 40,
+            "instrument": "option",
+            "allow_indicative": true,
+            "reference_paise": 9990
+          }
+        },
+        {
+          "at_s": 20,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o5",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 40,
+            "instrument": "option",
+            "allow_indicative": true
+          }
+        },
+        {
+          "at_s": 20,
+          "book": "b1",
+          "action": "arrive",
+          "order": {
+            "id": "o6",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 40,
+            "instrument": "option",
+            "allow_indicative": true
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 40,
+            "price_paise": 10000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 40,
+            "price_paise": 9800,
+            "level": -1,
+            "fidelity": "indicative",
+            "basis": "indicative_reference",
+            "remaining": 0,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "reject",
+            "remaining": 40,
+            "step": 2,
+            "order": "o3"
+          },
+          {
+            "kind": "fill",
+            "units": 40,
+            "price_paise": 9900,
+            "level": -1,
+            "fidelity": "indicative",
+            "basis": "indicative_reference",
+            "remaining": 0,
+            "step": 3,
+            "order": "o4"
+          },
+          {
+            "kind": "reject",
+            "remaining": 40,
+            "step": 4,
+            "order": "o5"
+          },
+          {
+            "kind": "fill",
+            "units": 40,
+            "price_paise": 9900,
+            "level": -1,
+            "fidelity": "indicative",
+            "basis": "indicative_ltp",
+            "remaining": 0,
+            "step": 5,
+            "order": "o6"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 40,
+            "price_paise": 10000,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 142,
+              "sebi_fee": 0,
+              "stamp_duty": 12,
+              "gst": 386
+            },
+            "cash_paise": -402540,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o2",
+            "seq": 1,
+            "side": "sell",
+            "units": 40,
+            "price_paise": 9800,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 588,
+              "exchange_txn": 139,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 385
+            },
+            "cash_paise": 388888,
+            "realized_paise": -8000,
+            "step": 1
+          },
+          {
+            "order": "o4",
+            "seq": 1,
+            "side": "sell",
+            "units": 40,
+            "price_paise": 9900,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 594,
+              "exchange_txn": 141,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 385
+            },
+            "cash_paise": 392880,
+            "realized_paise": 0,
+            "step": 3
+          },
+          {
+            "order": "o6",
+            "seq": 1,
+            "side": "sell",
+            "units": 40,
+            "price_paise": 9900,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 594,
+              "exchange_txn": 141,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 385
+            },
+            "cash_paise": 392880,
+            "realized_paise": 0,
+            "step": 5
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": -80,
+            "cost_paise": -792000,
+            "realized_paise": -8000,
+            "carried_charges_paise": 6240
+          }
+        },
+        "cash_paise": 100772108,
+        "charges_paise": 11892,
+        "derivation": [
+          "step 0 o1 buy 40 @ 10000: notional 400000, charges 2540 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 142, 'sebi_fee': 0, 'stamp_duty': 12, 'gst': 386}, cash -402540, realized +0",
+          "step 1 o2 sell 40 @ 9800: notional 392000, charges 3112 {'brokerage': 2000, 'stt': 588, 'exchange_txn': 139, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 385}, cash +388888, realized -8000",
+          "step 3 o4 sell 40 @ 9900: notional 396000, charges 3120 {'brokerage': 2000, 'stt': 594, 'exchange_txn': 141, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 385}, cash +392880, realized +0",
+          "step 5 o6 sell 40 @ 9900: notional 396000, charges 3120 {'brokerage': 2000, 'stt': 594, 'exchange_txn': 141, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 385}, cash +392880, realized +0"
+        ]
+      }
+    },
+    {
+      "name": "round_trip_with_the_residual_rule",
+      "description": "3 bought at ₹100.00 and 1 at ₹100.01 cost 40001 paise; selling 3 at ₹100.00 releases 40001×3/4 = 30000.75, truncated to 30000; the last unit releases the 10001 left. Realized −1 paisa in total, exactly 4×10000 − 40001, and the charges carried release in full.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9995,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              10000,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9995,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              10001,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:01Z"
+        },
+        "b2": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10000,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              10005,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:02Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 3,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 1,
+          "book": "b1",
+          "action": "arrive",
+          "order": {
+            "id": "o2",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 1,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 2,
+          "book": "b2",
+          "action": "arrive",
+          "order": {
+            "id": "o3",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 3,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 2,
+          "book": "b2",
+          "action": "arrive",
+          "order": {
+            "id": "o4",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 1,
+            "instrument": "option"
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 3,
+            "price_paise": 10000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 1,
+            "price_paise": 10001,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "fill",
+            "units": 3,
+            "price_paise": 10000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 2,
+            "order": "o3"
+          },
+          {
+            "kind": "fill",
+            "units": 1,
+            "price_paise": 10000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 3,
+            "order": "o4"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 3,
+            "price_paise": 10000,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 11,
+              "sebi_fee": 0,
+              "stamp_duty": 1,
+              "gst": 362
+            },
+            "cash_paise": -32374,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o2",
+            "seq": 1,
+            "side": "buy",
+            "units": 1,
+            "price_paise": 10001,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 4,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 361
+            },
+            "cash_paise": -12366,
+            "realized_paise": 0,
+            "step": 1
+          },
+          {
+            "order": "o3",
+            "seq": 1,
+            "side": "sell",
+            "units": 3,
+            "price_paise": 10000,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 45,
+              "exchange_txn": 11,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 362
+            },
+            "cash_paise": 27582,
+            "realized_paise": 0,
+            "step": 2
+          },
+          {
+            "order": "o4",
+            "seq": 1,
+            "side": "sell",
+            "units": 1,
+            "price_paise": 10000,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 15,
+              "exchange_txn": 4,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 361
+            },
+            "cash_paise": 7620,
+            "realized_paise": -1,
+            "step": 3
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": 0,
+            "cost_paise": 0,
+            "realized_paise": -1,
+            "carried_charges_paise": 0
+          }
+        },
+        "cash_paise": 99990462,
+        "charges_paise": 9537,
+        "derivation": [
+          "step 0 o1 buy 3 @ 10000: notional 30000, charges 2374 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 11, 'sebi_fee': 0, 'stamp_duty': 1, 'gst': 362}, cash -32374, realized +0",
+          "step 1 o2 buy 1 @ 10001: notional 10001, charges 2365 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 4, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 361}, cash -12366, realized +0",
+          "step 2 o3 sell 3 @ 10000: notional 30000, charges 2418 {'brokerage': 2000, 'stt': 45, 'exchange_txn': 11, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 362}, cash +27582, realized +0",
+          "step 3 o4 sell 1 @ 10000: notional 10000, charges 2380 {'brokerage': 2000, 'stt': 15, 'exchange_txn': 4, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 361}, cash +7620, realized -1"
+        ]
+      }
+    },
+    {
+      "name": "a_future_settles_only_its_pnl",
+      "description": "A future exchanges no premium: buying 50 at ₹24,500.00 moves only its charges; selling at ₹24,600.00 settles 50 × ₹100 = ₹5,000 less charges.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCTFUT",
+          "bids": [
+            [
+              2449900,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              2450000,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCTFUT",
+          "bids": [
+            [
+              2460000,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              2460100,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:01:00Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCTFUT",
+            "side": "buy",
+            "kind": "market",
+            "units": 50,
+            "instrument": "future"
+          }
+        },
+        {
+          "at_s": 60,
+          "book": "b1",
+          "action": "arrive",
+          "order": {
+            "id": "o2",
+            "symbol": "NIFTY26OCTFUT",
+            "side": "sell",
+            "kind": "market",
+            "units": 50,
+            "instrument": "future"
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 50,
+            "price_paise": 2450000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 50,
+            "price_paise": 2460000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 1,
+            "order": "o2"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 50,
+            "price_paise": 2450000,
+            "instrument": "future",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 2242,
+              "sebi_fee": 122,
+              "stamp_duty": 2450,
+              "gst": 786
+            },
+            "cash_paise": -7600,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o2",
+            "seq": 1,
+            "side": "sell",
+            "units": 50,
+            "price_paise": 2460000,
+            "instrument": "future",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 61500,
+              "exchange_txn": 2251,
+              "sebi_fee": 123,
+              "stamp_duty": 0,
+              "gst": 787
+            },
+            "cash_paise": 433339,
+            "realized_paise": 500000,
+            "step": 1
+          }
+        ],
+        "positions": {
+          "NIFTY26OCTFUT": {
+            "units": 0,
+            "cost_paise": 0,
+            "realized_paise": 500000,
+            "carried_charges_paise": 0
+          }
+        },
+        "cash_paise": 100425739,
+        "charges_paise": 74261,
+        "derivation": [
+          "step 0 o1 buy 50 @ 2450000: notional 122500000, charges 7600 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 2242, 'sebi_fee': 122, 'stamp_duty': 2450, 'gst': 786}, cash -7600, realized +0",
+          "step 1 o2 sell 50 @ 2460000: notional 123000000, charges 66661 {'brokerage': 2000, 'stt': 61500, 'exchange_txn': 2251, 'sebi_fee': 123, 'stamp_duty': 0, 'gst': 787}, cash +433339, realized +500000"
+        ]
+      }
+    },
+    {
+      "name": "takes_are_whole_lots",
+      "description": "With a lot of 65, a market buy of 3 lots meets 100 shown at ₹100.00 (one lot, 65, fills), 50 at ₹100.50 (less than a lot: none) and 200 at ₹101.00 (two lots, 130, fill): 65 × 10000 + 130 × 10100.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9990,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              10000,
+              100
+            ],
+            [
+              10050,
+              50
+            ],
+            [
+              10100,
+              200
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 195,
+            "lot_units": 65,
+            "instrument": "option"
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 65,
+            "price_paise": 10000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 130,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 130,
+            "price_paise": 10100,
+            "level": 2,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 0,
+            "order": "o1"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 65,
+            "price_paise": 10000,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 231,
+              "sebi_fee": 1,
+              "stamp_duty": 20,
+              "gst": 402
+            },
+            "cash_paise": -652654,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o1",
+            "seq": 2,
+            "side": "buy",
+            "units": 130,
+            "price_paise": 10100,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 0,
+              "stt": 0,
+              "exchange_txn": 466,
+              "sebi_fee": 1,
+              "stamp_duty": 39,
+              "gst": 84
+            },
+            "cash_paise": -1313590,
+            "realized_paise": 0,
+            "step": 0
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": 195,
+            "cost_paise": 1963000,
+            "realized_paise": 0,
+            "carried_charges_paise": 3244
+          }
+        },
+        "cash_paise": 98033756,
+        "charges_paise": 3244,
+        "derivation": [
+          "step 0 o1 buy 65 @ 10000: notional 650000, charges 2654 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 231, 'sebi_fee': 1, 'stamp_duty': 20, 'gst': 402}, cash -652654, realized +0",
+          "step 0 o1 buy 130 @ 10100: notional 1313000, charges 590 {'brokerage': 0, 'stt': 0, 'exchange_txn': 466, 'sebi_fee': 1, 'stamp_duty': 39, 'gst': 84}, cash -1313590, realized +0"
+        ]
+      }
+    },
+    {
+      "name": "a_close_sweeps_past_the_visible_depth",
+      "description": "100 bought at ₹100.00 are closed by a server-built market sell against bids of 40 at ₹99.80 and 30 at ₹99.60: 70 walk the depth, the last 30 are estimated at the worst visible ₹99.60 less the declared ₹0.10 penalty, ₹99.50, labelled indicative. An opening sell of 20 straight after finds the visible bids consumed and is cancelled: openings never sweep.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9990,
+              500
+            ]
+          ],
+          "asks": [
+            [
+              10000,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        },
+        "b1": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              9980,
+              40
+            ],
+            [
+              9960,
+              30
+            ]
+          ],
+          "asks": [
+            [
+              10010,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:30Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "market",
+            "units": 100,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 30,
+          "book": "b1",
+          "action": "arrive",
+          "order": {
+            "id": "o2",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 100,
+            "instrument": "option",
+            "sweep": true,
+            "sweep_penalty_paise": 10
+          }
+        },
+        {
+          "at_s": 31,
+          "book": "b1",
+          "action": "arrive",
+          "order": {
+            "id": "o3",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "sell",
+            "kind": "market",
+            "units": 20,
+            "instrument": "option"
+          }
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "fill",
+            "units": 100,
+            "price_paise": 10000,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 0,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "kind": "fill",
+            "units": 40,
+            "price_paise": 9980,
+            "level": 0,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 60,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "fill",
+            "units": 30,
+            "price_paise": 9960,
+            "level": 1,
+            "fidelity": "paper_depth",
+            "basis": "walk",
+            "remaining": 30,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "fill",
+            "units": 30,
+            "price_paise": 9950,
+            "level": -1,
+            "fidelity": "indicative",
+            "basis": "beyond_visible_depth",
+            "remaining": 0,
+            "step": 1,
+            "order": "o2"
+          },
+          {
+            "kind": "cancel",
+            "remaining": 20,
+            "reason": "beyond_visible_depth",
+            "step": 2,
+            "order": "o3"
+          }
+        ],
+        "fills": [
+          {
+            "order": "o1",
+            "seq": 1,
+            "side": "buy",
+            "units": 100,
+            "price_paise": 10000,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 0,
+              "exchange_txn": 355,
+              "sebi_fee": 1,
+              "stamp_duty": 30,
+              "gst": 424
+            },
+            "cash_paise": -1002810,
+            "realized_paise": 0,
+            "step": 0
+          },
+          {
+            "order": "o2",
+            "seq": 1,
+            "side": "sell",
+            "units": 40,
+            "price_paise": 9980,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 2000,
+              "stt": 599,
+              "exchange_txn": 142,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 386
+            },
+            "cash_paise": 396073,
+            "realized_paise": -800,
+            "step": 1
+          },
+          {
+            "order": "o2",
+            "seq": 2,
+            "side": "sell",
+            "units": 30,
+            "price_paise": 9960,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 0,
+              "stt": 448,
+              "exchange_txn": 106,
+              "sebi_fee": 1,
+              "stamp_duty": 0,
+              "gst": 19
+            },
+            "cash_paise": 298226,
+            "realized_paise": -1200,
+            "step": 1
+          },
+          {
+            "order": "o2",
+            "seq": 3,
+            "side": "sell",
+            "units": 30,
+            "price_paise": 9950,
+            "instrument": "option",
+            "charges": {
+              "brokerage": 0,
+              "stt": 448,
+              "exchange_txn": 106,
+              "sebi_fee": 0,
+              "stamp_duty": 0,
+              "gst": 19
+            },
+            "cash_paise": 297927,
+            "realized_paise": -1500,
+            "step": 1
+          }
+        ],
+        "positions": {
+          "NIFTY26OCT25000CE": {
+            "units": 0,
+            "cost_paise": 0,
+            "realized_paise": -3500,
+            "carried_charges_paise": 0
+          }
+        },
+        "cash_paise": 99989416,
+        "charges_paise": 7084,
+        "derivation": [
+          "step 0 o1 buy 100 @ 10000: notional 1000000, charges 2810 {'brokerage': 2000, 'stt': 0, 'exchange_txn': 355, 'sebi_fee': 1, 'stamp_duty': 30, 'gst': 424}, cash -1002810, realized +0",
+          "step 1 o2 sell 40 @ 9980: notional 399200, charges 3127 {'brokerage': 2000, 'stt': 599, 'exchange_txn': 142, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 386}, cash +396073, realized -800",
+          "step 1 o2 sell 30 @ 9960: notional 298800, charges 574 {'brokerage': 0, 'stt': 448, 'exchange_txn': 106, 'sebi_fee': 1, 'stamp_duty': 0, 'gst': 19}, cash +298226, realized -1200",
+          "step 1 o2 sell 30 @ 9950: notional 298500, charges 573 {'brokerage': 0, 'stt': 448, 'exchange_txn': 106, 'sebi_fee': 0, 'stamp_duty': 0, 'gst': 19}, cash +297927, realized -1500"
+        ]
+      }
+    },
+    {
+      "name": "day_validity_ends_a_resting_order",
+      "description": "A limit below the market rests and, at the session close, its remainder is cancelled.",
+      "books": {
+        "b0": {
+          "symbol": "NIFTY26OCT25000CE",
+          "bids": [
+            [
+              10050,
+              40
+            ]
+          ],
+          "asks": [
+            [
+              10100,
+              500
+            ]
+          ],
+          "ltp_paise": 0,
+          "depth": true,
+          "source_time": "2026-10-09T04:00:00Z"
+        }
+      },
+      "steps": [
+        {
+          "at_s": 0,
+          "book": "b0",
+          "action": "arrive",
+          "order": {
+            "id": "o1",
+            "symbol": "NIFTY26OCT25000CE",
+            "side": "buy",
+            "kind": "limit",
+            "limit_paise": 10000,
+            "units": 65,
+            "instrument": "option"
+          }
+        },
+        {
+          "at_s": 21600,
+          "action": "expire",
+          "order": "o1"
+        }
+      ],
+      "expected": {
+        "events": [
+          {
+            "kind": "rest",
+            "remaining": 65,
+            "step": 0,
+            "order": "o1"
+          },
+          {
+            "step": 1,
+            "order": "o1",
+            "kind": "cancel",
+            "remaining": 65,
+            "reason": "day_validity"
+          }
+        ],
+        "fills": [],
+        "positions": {},
+        "cash_paise": 100000000,
+        "charges_paise": 0,
+        "derivation": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "instruments": {
+    "nse:spot:BANKBEES-INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-cmtr-62451",
+        "value": {
+          "id": "nse:spot:BANKBEES-INR",
+          "symbol": "BANKBEES",
+          "venue": "nse",
+          "segment": "NSE_EQ",
+          "kind": "spot",
+          "contract_type": "linear",
+          "base": "BANKBEES",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "base",
+          "price_ticks": {
+            "size": "0.01",
+            "steps": [
+              {
+                "above": "250",
+                "size": "0.05"
+              }
+            ]
+          },
+          "quantity_step": "1",
+          "min_quantity": "1"
+        }
+      }
+    ],
+    "nse:spot:LIQUIDBEES-INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-cmtr-62451",
+        "value": {
+          "id": "nse:spot:LIQUIDBEES-INR",
+          "symbol": "LIQUIDBEES",
+          "venue": "nse",
+          "segment": "NSE_EQ",
+          "kind": "spot",
+          "contract_type": "linear",
+          "base": "LIQUIDBEES",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "base",
+          "price_ticks": {
+            "size": "0.01"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1"
+        }
+      }
+    ],
+    "nse:spot:NIFTYBEES-INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-cmtr-62451",
+        "value": {
+          "id": "nse:spot:NIFTYBEES-INR",
+          "symbol": "NIFTYBEES",
+          "venue": "nse",
+          "segment": "NSE_EQ",
+          "kind": "spot",
+          "contract_type": "linear",
+          "base": "NIFTYBEES",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "base",
+          "price_ticks": {
+            "size": "0.01",
+            "steps": [
+              {
+                "above": "250",
+                "size": "0.05"
+              }
+            ]
+          },
+          "quantity_step": "1",
+          "min_quantity": "1"
+        }
+      }
+    ]
+  },
+  "series": {
+    "nse:future:BANKNIFTY-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-faop-64625",
+        "value": {
+          "id": "nse:future:BANKNIFTY-INR:INR",
+          "venue": "nse",
+          "segment": "NSE_FO",
+          "kind": "future",
+          "contract_type": "linear",
+          "base": "BANKNIFTY",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "30",
+          "contract_size_asset": "BANKNIFTY",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "nifty_bank",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "nse:future:FINNIFTY-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-faop-64625",
+        "value": {
+          "id": "nse:future:FINNIFTY-INR:INR",
+          "venue": "nse",
+          "segment": "NSE_FO",
+          "kind": "future",
+          "contract_type": "linear",
+          "base": "FINNIFTY",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "65",
+          "contract_size_asset": "FINNIFTY",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "nifty_fin_service",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "nse:future:NIFTY-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-faop-64625",
+        "value": {
+          "id": "nse:future:NIFTY-INR:INR",
+          "venue": "nse",
+          "segment": "NSE_FO",
+          "kind": "future",
+          "contract_type": "linear",
+          "base": "NIFTY",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "75",
+          "contract_size_asset": "NIFTY",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "nifty_50",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "nse:option:BANKNIFTY-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-faop-64625",
+        "value": {
+          "id": "nse:option:BANKNIFTY-INR:INR",
+          "venue": "nse",
+          "segment": "NSE_FO",
+          "kind": "option",
+          "contract_type": "linear",
+          "base": "BANKNIFTY",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "30",
+          "contract_size_asset": "BANKNIFTY",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "nifty_bank",
+          "strike_asset": "INR",
+          "exercise": "european",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "nse:option:FINNIFTY-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-faop-64625",
+        "value": {
+          "id": "nse:option:FINNIFTY-INR:INR",
+          "venue": "nse",
+          "segment": "NSE_FO",
+          "kind": "option",
+          "contract_type": "linear",
+          "base": "FINNIFTY",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "65",
+          "contract_size_asset": "FINNIFTY",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "nifty_fin_service",
+          "strike_asset": "INR",
+          "exercise": "european",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ],
+    "nse:option:NIFTY-INR:INR": [
+      {
+        "from": "2026-01-01T00:00:00Z",
+        "basis": "published",
+        "source": "nse-faop-64625",
+        "value": {
+          "id": "nse:option:NIFTY-INR:INR",
+          "venue": "nse",
+          "segment": "NSE_FO",
+          "kind": "option",
+          "contract_type": "linear",
+          "base": "NIFTY",
+          "quote": "INR",
+          "settle": "INR",
+          "quantity_unit": "contracts",
+          "contract_size": "75",
+          "contract_size_asset": "NIFTY",
+          "price_ticks": {
+            "size": "0.05"
+          },
+          "quantity_step": "1",
+          "min_quantity": "1",
+          "underlying": "nifty_50",
+          "strike_asset": "INR",
+          "exercise": "european",
+          "settlement": "cash",
+          "expiry_time": "10:00"
+        }
+      }
+    ]
+  }
+}

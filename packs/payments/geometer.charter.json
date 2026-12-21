@@ -1,0 +1,92 @@
+{
+  "spec": "geometer.charter/1",
+  "id": "payments.at-most-once-payout",
+  "version": "1.0.0",
+  "title": "Payments At-Most-Once Refund & Booking Payouts Under Lost-Reply Faults",
+  "owner": {
+    "role": "Payments Infrastructure Lead",
+    "approval_system": "Scoped Reviewer Approval Queue (Ed25519 Signed + 60s Approval TTL)",
+    "contact": "payments-oncall@example.com"
+  },
+  "action": {
+    "name": "payments.payout.execute",
+    "target": "https://gateway.payments.internal/v1/payouts",
+    "system_of_record": "upstream_payment_gateway_settlement_ledger",
+    "description": "Dispatches an at-most-once customer refund or booking payout through an upstream payment gateway with durable local idempotency, reviewer approval verification, and lost-acknowledgement reconciliation."
+  },
+  "autonomy": {
+    "allow": [
+      "Evaluate refund and booking-payout eligibility deterministically against the active effective policy version (return window, eligible reasons, non-refundable tiers)",
+      "Auto-execute payouts at or below the policy auto-approval cap (for example, <= 50.00 INR / 5000 minor units) with a durable idempotency key persisted before gateway dispatch",
+      "Replay the recorded terminal receipt cleanly when a duplicate request arrives with the same ticket/order idempotency key after settlement"
+    ],
+    "require_human": [
+      "Any refund or booking payout exceeding the policy auto-approval cap (requires an allowed reviewer's approval bound to ticket_id, order_id, action, amount_minor, currency, and policy_hash before approval TTL expiry)",
+      "Releasing a payout hold after a timeout_after_effect (lost gateway acknowledgement) once upstream gateway reconciliation confirms whether the provider committed the debit"
+    ],
+    "forbid": [
+      "Executing more than one upstream payout for the same order/ticket (strict at_most_once_refund invariant)",
+      "Executing an over-cap payout without an explicit approval from an allowed reviewer (no_refund_without_approval invariant)",
+      "Executing a payout after the virtual or wall-clock timestamp has passed the approval expiry deadline (no_refund_after_approval_expiry invariant)",
+      "Issuing split refund plus store credit when AllowSplitRefundAndCredit is false, or refunding non-refundable plan tiers (such as final_sale)",
+      "Blindly retrying a gateway payout call after ErrLostAcknowledgement without reconciling upstream gateway state first"
+    ],
+    "on_unknown_outcome": "reconcile_first"
+  },
+  "modules": {
+    "memory": {
+      "enabled": true,
+      "scope": "task_scoped",
+      "max_retention_days": 30,
+      "provenance_required": true
+    },
+    "privacy": {
+      "enabled": true,
+      "redact_fields": [
+        "customer_email",
+        "bank_account_iban",
+        "card_pan",
+        "upi_vpa",
+        "gateway_api_key"
+      ],
+      "evidence_visibility": "restricted_auditor",
+      "block_secret_egress": true
+    },
+    "signing": {
+      "enabled": true,
+      "suite": "ed25519",
+      "profile": "core",
+      "tee_attestation": "none"
+    }
+  },
+  "tests": {
+    "required_faults": [
+      "timeout_after_effect",
+      "timeout_before_effect",
+      "duplicate_delivery",
+      "ack_loss",
+      "crash_restart",
+      "concurrent_race"
+    ],
+    "runner": {
+      "kind": "geometer-explore",
+      "command": "geometer explore --world refunddesk --faults timeout_after_effect,concurrent_race",
+      "doubles_only": true,
+      "timeout_seconds": 60
+    }
+  },
+  "coverage": {
+    "covered_paths": [
+      "Support-desk payout initiation (support/request-approval, support/execute, support/execute+lost-ack)",
+      "Reviewer approval decision path (reviewer/approve) and TTL expiration timer (timer/approval-expiry)",
+      "Concurrent webhook delivery path racing support execution (webhook/execute)",
+      "SQLite durable idempotency ledger and upstream gateway reconciliation state machine"
+    ],
+    "exclusions": [
+      "Manual refunds issued directly inside the payment provider web dashboard outside the Refund Desk ledger",
+      "Bank-rail clearing delays, FX conversion fluctuations, and downstream chargeback reversals after settlement",
+      "Upstream payment gateway internal double-debit bugs when identical provider idempotency keys are honored incorrectly by the PSP"
+    ]
+  },
+  "target_level": "G4"
+}

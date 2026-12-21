@@ -1,0 +1,34 @@
+{
+  "name": "markets",
+  "prohibited": [
+    {"term": "tip", "pattern": "(?i)\\btips?\\b"},
+    {"term": "signal", "pattern": "(?i)\\bsignals?\\b"},
+    {"term": "call", "pattern": "(?i)\\bcalls?\\b"},
+    {"term": "returns", "pattern": "(?i)\\breturns\\b"},
+    {"term": "profit", "pattern": "(?i)\\b(?:profits?|profitable)\\b"},
+    {"term": "guaranteed", "pattern": "(?i)\\bguarantee[ds]?\\b"},
+    {"term": "recommend", "pattern": "(?i)\\brecommend(?:s|ed|ing|ations?)?\\b"},
+    {"term": "advice", "pattern": "(?i)\\badvice\\b"},
+    {"term": "best strategy", "pattern": "(?i)\\bbest\\s+strateg(?:y|ies)\\b"}
+  ],
+  "exempt_patterns": [
+    "(?i)\\bcode example,\\s*not a recommendation\\b"
+  ],
+  "targets": [
+    "README.md",
+    "docs",
+    "examples",
+    "app/cmd",
+    "app/internal/report",
+    "app/internal/initwizard"
+  ],
+  "allowlist": [
+    "docs/compliance.md",
+    "docs/adr/",
+    "docs/threat-model.md",
+    "docs/plan.md",
+    "docs/Deferred.md",
+    "docs/Explanation.md",
+    "tools/cmd/wordcheck/"
+  ]
+}

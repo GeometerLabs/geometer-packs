@@ -1,0 +1,118 @@
+{
+  "provenance": "Copied from fairstake/trader/pkg/charges/testdata/fixtures.json on 2026-12-05; fixture rate_card, rounding, and cases are unchanged.",
+  "description": "Phase 1 contract C1 fixture cases. The rate card below is for tests only and is NOT today's real rates. The Go calculator (pkg/charges) and the app's TypeScript mirror (src/utils/charges.ts) must both reproduce every expected value. Assert line amounts, entry_charges, exit_charges, total_charges and breakeven_probability only; per-trip line entry/exit display values can differ on half-paise ties.",
+  "rate_card": {
+    "version": "fixture",
+    "effective_from": "2000-01-01",
+    "source_urls": [],
+    "currency": "INR",
+    "segments": {
+      "options": { "stt_sell_rate": 0.001, "exchange_txn_rate": 0.0005, "sebi_rate": 0.000001, "stamp_buy_rate": 0.00003 },
+      "futures": { "stt_sell_rate": 0.0002, "exchange_txn_rate": 0.00002, "sebi_rate": 0.000001, "stamp_buy_rate": 0.00002 }
+    },
+    "gst_rate": 0.18,
+    "brokerage": {
+      "plans": {
+        "free": { "per_order": 20 },
+        "fair_plus": { "per_order": 0 },
+        "pro": { "per_order": 0 }
+      },
+      "brokers": {
+        "zerodha": { "per_order": 20, "pct_cap": 0.0003, "pct_cap_segments": ["futures"] },
+        "xts": { "per_order": 20 }
+      }
+    }
+  },
+  "rounding_description": "Round half away from zero on the value's shortest round-trip decimal form (what Go's strconv.FormatFloat(x, 'f', -1, 64) and JavaScript's String(x) print; JavaScript switches to exponent form below 1e-6, so expand it before rounding). Math.round(x * 100) / 100 fails 1.005, -1.005 and -0.125 below.",
+  "rounding": [
+    { "value": 1.005, "dp": 2, "expected": 1.01 },
+    { "value": -1.005, "dp": 2, "expected": -1.01 },
+    { "value": 2.675, "dp": 2, "expected": 2.68 },
+    { "value": -0.125, "dp": 2, "expected": -0.13 },
+    { "value": 0.135, "dp": 2, "expected": 0.14 },
+    { "value": 17.1054, "dp": 2, "expected": 17.11 },
+    { "value": 0.994999, "dp": 2, "expected": 0.99 },
+    { "value": 0.41245, "dp": 4, "expected": 0.4125 },
+    { "value": 0.417012, "dp": 4, "expected": 0.417 },
+    { "value": 0.00005, "dp": 4, "expected": 0.0001 },
+    { "value": 5e-7, "dp": 2, "expected": 0 }
+  ],
+  "cases": [
+    {
+      "name": "A: free plan, bull call spread, with exit",
+      "request": {
+        "route": "paper",
+        "plan_id": "free",
+        "include_exit": true,
+        "max_profit": 4500,
+        "max_loss": 3000,
+        "estimated_slippage": 0,
+        "legs": [
+          { "segment": "options", "side": "BUY", "quantity": 75, "price": 120 },
+          { "segment": "options", "side": "SELL", "quantity": 75, "price": 80 }
+        ]
+      },
+      "expected": {
+        "lines": { "brokerage": 80.00, "stt": 15.00, "exchange_txn": 15.00, "sebi_fee": 0.03, "stamp_duty": 0.45, "gst": 17.11 },
+        "entry_charges": 62.34,
+        "exit_charges": 65.25,
+        "total_charges": 127.59,
+        "premium_net": 3000,
+        "total_cost_of_trade": 127.59,
+        "max_profit_after_costs": 4372.41,
+        "max_loss_after_costs": 3127.59,
+        "breakeven_probability": 0.417
+      }
+    },
+    {
+      "name": "B: fair_plus plan, bull call spread, with exit",
+      "request": {
+        "route": "paper",
+        "plan_id": "fair_plus",
+        "include_exit": true,
+        "max_profit": 4500,
+        "max_loss": 3000,
+        "estimated_slippage": 0,
+        "legs": [
+          { "segment": "options", "side": "BUY", "quantity": 75, "price": 120 },
+          { "segment": "options", "side": "SELL", "quantity": 75, "price": 80 }
+        ]
+      },
+      "expected": {
+        "lines": { "brokerage": 0.00, "stt": 15.00, "exchange_txn": 15.00, "sebi_fee": 0.03, "stamp_duty": 0.45, "gst": 2.71 },
+        "entry_charges": 15.14,
+        "exit_charges": 18.05,
+        "total_charges": 33.19,
+        "premium_net": 3000,
+        "total_cost_of_trade": 33.19,
+        "max_profit_after_costs": 4466.81,
+        "max_loss_after_costs": 3033.19,
+        "breakeven_probability": 0.4044
+      }
+    },
+    {
+      "name": "C: free plan, entry only, no bounds",
+      "request": {
+        "route": "paper",
+        "plan_id": "free",
+        "include_exit": false,
+        "estimated_slippage": 0,
+        "legs": [
+          { "segment": "options", "side": "BUY", "quantity": 50, "price": 120 },
+          { "segment": "options", "side": "SELL", "quantity": 50, "price": 80 }
+        ]
+      },
+      "expected": {
+        "lines": { "brokerage": 40.00, "stt": 4.00, "exchange_txn": 5.00, "sebi_fee": 0.01, "stamp_duty": 0.18, "gst": 8.10 },
+        "entry_charges": 57.29,
+        "exit_charges": 0.00,
+        "total_charges": 57.29,
+        "premium_net": 2000,
+        "total_cost_of_trade": 57.29,
+        "max_profit_after_costs": null,
+        "max_loss_after_costs": null,
+        "breakeven_probability": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "kind": "cancel",
+    "instrument": "binance:perpetual:BTC-USDT:USDT",
+    "client_id": "open-1",
+    "reason": "cancel_all"
+  },
+  {
+    "kind": "cancel",
+    "instrument": "binance:option:BTC-USDT:USDT:20261014T0800Z:72500:C",
+    "client_id": "open-2",
+    "reason": "cancel_all"
+  },
+  {
+    "kind": "cancel",
+    "instrument": "deribit:perpetual:BTC-USD:BTC",
+    "client_id": "open-3",
+    "reason": "cancel_all"
+  }
+]

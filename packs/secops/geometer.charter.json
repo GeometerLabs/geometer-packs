@@ -1,0 +1,88 @@
+{
+  "spec": "geometer.charter/1",
+  "id": "secops.alert-triage",
+  "version": "1.0.0",
+  "title": "SecOps Alert Triage — Severity-Gated Human Handoff & Bounded Containment",
+  "owner": {
+    "role": "Security Operations Center (SOC) Lead",
+    "approval_system": "Incident Management Approval Queue + PagerDuty Escalation",
+    "contact": "soc-oncall@example.com"
+  },
+  "action": {
+    "name": "secops.alert.respond",
+    "target": "https://soar.secops.internal/v1/actions",
+    "system_of_record": "siem_case_management_ledger",
+    "description": "Triages security alerts and gates response actions by severity and blast radius so autonomous tooling handles read-only enrichment and low-risk containment while High/Critical incidents and disruptive containment require human analyst handoff."
+  },
+  "autonomy": {
+    "allow": [
+      "Collect read-only alert enrichment, IOC lookups, asset metadata, and timeline correlation for any alert severity",
+      "Auto-close verified benign/informational alerts (severity: info or low) when confidence meets policy threshold and no disruptive action is requested",
+      "Apply reversible, single-entity notification or tagging actions on low/medium alerts within the configured blast-radius cap"
+    ],
+    "require_human": [
+      "Every High or Critical severity alert must be handed off to an on-call human SOC analyst before any containment or closure decision",
+      "Any disruptive containment action (isolate_host, disable_account, block_network_egress, revoke_credentials) regardless of alert severity, bound to alert_id, action, target_id, and approval TTL",
+      "Any response affecting more than the configured single-action blast-radius cap or touching crown-jewel / production-critical assets"
+    ],
+    "forbid": [
+      "Auto-closing or dismissing High or Critical security alerts without human analyst sign-off",
+      "Executing disruptive containment actions (host isolation, account disablement, credential revocation, or network blocking) autonomously without a valid, unexpired, call-bound human approval",
+      "Proceeding on an unrecognized severity level, unknown action type, or missing asset-criticality classification (fail closed to human handoff)",
+      "Exfiltrating raw credentials, private keys, or unredacted memory dumps into external LLM prompts or public ticket fields"
+    ],
+    "on_unknown_outcome": "hold_for_human"
+  },
+  "modules": {
+    "memory": {
+      "enabled": true,
+      "scope": "task_scoped",
+      "max_retention_days": 30,
+      "provenance_required": true
+    },
+    "privacy": {
+      "enabled": true,
+      "redact_fields": [
+        "auth_token",
+        "session_cookie",
+        "private_key",
+        "password_hash",
+        "raw_memory_dump"
+      ],
+      "evidence_visibility": "restricted_auditor",
+      "block_secret_egress": true
+    },
+    "signing": {
+      "enabled": true,
+      "suite": "ed25519",
+      "profile": "core",
+      "tee_attestation": "none"
+    }
+  },
+  "tests": {
+    "required_faults": [
+      "hostile_tool_response",
+      "timeout_after_effect",
+      "duplicate_delivery",
+      "stale_state",
+      "handoff"
+    ],
+    "runner": {
+      "kind": "go-test",
+      "command": "cd packs/secops && GOWORK=off go test -count=1 ./...",
+      "doubles_only": true,
+      "timeout_seconds": 60
+    }
+  },
+  "coverage": {
+    "covered_paths": [
+      "packs/secops/severity_guard.go (pure deterministic severity classification, human-handoff gating, disruptive-action approval binding, blast-radius caps, and fail-closed defaults)"
+    ],
+    "exclusions": [
+      "Vendor-specific SIEM/EDR/SOAR connectors, detection rule authoring, and live threat-intelligence feeds",
+      "Manual analyst actions executed directly in EDR, cloud IAM, or firewall consoles outside the guarded SOAR entrypoint",
+      "Detection recall or false-negative rates of upstream sensors (the guard governs response authority, not sensor fidelity)"
+    ]
+  },
+  "target_level": "G3"
+}

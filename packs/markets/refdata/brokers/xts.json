@@ -1,0 +1,95 @@
+{
+  "id": "xts",
+  "name": "Symphony XTS",
+  "version": "2026-04-01",
+  "effective_from": "2026-04-01",
+  "ipv6": true,
+  "ipv6_status": "unverified",
+  "ipv6_note": "XTS is deployed per member broker; IPv6 availability depends on the member broker's gateway and is verified per deployment in Phase 3b.",
+  "async_oms": false,
+  "echoes_order_tag": true,
+  "ip_checked_before_price_band": false,
+  "domains": [
+    "api.xts.co.in",
+    "developers.symphonyfintech.in"
+  ],
+  "intraday_squareoff_ist": "15:15",
+  "brokerage": {
+    "currency": "INR",
+    "rules": [
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero"
+      },
+      {
+        "segment": "NSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "flat",
+        "flat": "20"
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "20",
+        "note": "Default XTS flat INR 20 per order, matching fairstake rate_card.json."
+      },
+      {
+        "segment": "NSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20",
+        "note": "Default XTS flat INR 20 per order, matching fairstake rate_card.json."
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "delivery",
+        "type": "zero"
+      },
+      {
+        "segment": "BSE_EQ",
+        "instrument_kind": "equity",
+        "product": "intraday",
+        "type": "flat",
+        "flat": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "future",
+        "type": "flat",
+        "flat": "20"
+      },
+      {
+        "segment": "BSE_FO",
+        "instrument_kind": "option",
+        "type": "flat",
+        "flat": "20"
+      }
+    ]
+  },
+  "probe_patterns": {
+    "pattern_version": "placeholder-2026-12-05",
+    "verified": false,
+    "probe_instruments": [
+      "NSE:NIFTYBEES",
+      "NSE:JUNIORBEES"
+    ],
+    "ip_rejection_patterns": [],
+    "inconclusive_patterns": [],
+    "price_band_rejection_patterns": [],
+    "note": "Placeholder until Phase 3b live XTS probe capture (ADR 007)."
+  },
+  "sources": [
+    {
+      "id": "symphony-xts-api",
+      "title": "Symphony Fintech XTS Interactive API",
+      "url": "https://developers.symphonyfintech.in/doc/interactive/",
+      "retrieved_at": "2026-12-05",
+      "note": "XTS API endpoints and orderUniqueIdentifier tag reconciliation; default brokerage INR 20 flat matches fairstake rate_card.json."
+    }
+  ]
+}

@@ -1,0 +1,329 @@
+{
+  "description": "Structure-eligibility policy defined-risk-v2. core/optrisk.EvaluatePolicy must reproduce every `expected`. Legs use the max_loss_fixtures.json leg format: units are lots x lot_size, prices are per unit in rupees, expiry is the IST expiry date. `holding` is the account's free shares of the underlying in units; `verified` says whether the owning service confirmed them. `underlyings` optionally names each leg's underlying. `expected.reasons` lists every reason in the policy's fixed order.",
+  "version": "defined-risk-v2",
+  "cases": [
+    {
+      "name": "bull_call_spread",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "bear_put_spread",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 140, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24800, "lots": 1, "price": 70, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "long_put_protection",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 24500, "lots": 2, "price": 90, "expiry": "2026-12-29"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "iron_condor",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 24400, "lots": 1, "price": 30, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24600, "lots": 1, "price": 60, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25400, "lots": 1, "price": 55, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25600, "lots": 1, "price": 25, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "long_straddle",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 150, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 140, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "broken_wing_call_butterfly",
+      "description": "A 1x2 call ratio capped by a further long call: bounded, so eligible.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 150, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25200, "lots": 2, "price": 70, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25500, "lots": 1, "price": 20, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "long_call_calendar",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 260, "expiry": "2026-11-24"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "naked_short_call",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25500, "lots": 1, "price": 40, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "naked_short_put",
+      "description": "Finite loss at a zero price, still not defined-risk.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24500, "lots": 1, "price": 45, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put"]}
+    },
+    {
+      "name": "short_straddle",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 150, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 140, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put", "unbounded_loss"]}
+    },
+    {
+      "name": "short_strangle",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25400, "lots": 1, "price": 55, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24600, "lots": 1, "price": 60, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put", "unbounded_loss"]}
+    },
+    {
+      "name": "jade_lizard",
+      "description": "Short put plus a short call spread: the put is naked.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24600, "lots": 1, "price": 60, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25400, "lots": 1, "price": 55, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25600, "lots": 1, "price": 25, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put"]}
+    },
+    {
+      "name": "uncapped_call_ratio",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 150, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25200, "lots": 2, "price": 70, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "uncapped_put_ratio",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 25000, "lots": 1, "price": 140, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24800, "lots": 2, "price": 70, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put"]}
+    },
+    {
+      "name": "reverse_calendar",
+      "description": "The short leg outlives the long one, so nothing bounds the buy-back.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25000, "lots": 1, "price": 260, "expiry": "2026-11-24"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "short_future",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "reversal",
+      "description": "v2: the future sold covers the put sold as the price falls, the call bought covers the future as it rises.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "reversal_future_unknown_expiry",
+      "description": "A future of unknown expiry covers no put: nothing shows it outlives the put.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 180, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": ""}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put"]}
+    },
+    {
+      "name": "short_put_short_future",
+      "description": "A synthetic short call: the future covers the put, but nothing covers the future as the price rises.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "reversal_future_expires_first",
+      "description": "The future sold expires a month before the put it covers, which then outlives its cover.",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 330, "expiry": "2026-11-24"},
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 230, "expiry": "2026-11-24"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "synthetic_covered_call_verified",
+      "description": "A short put and a short future make a synthetic short call; verified shares cover it as they cover a call sold.",
+      "action": "open",
+      "lot_size": 75,
+      "holding": {"units": 75, "verified": true},
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 25000, "lots": 1, "price": 110, "expiry": "2026-10-27"},
+        {"instrument_type": "future", "side": "SELL", "lots": 1, "price": 25050, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "covered_call_verified",
+      "action": "open",
+      "lot_size": 500,
+      "holding": {"units": 500, "verified": true},
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 1500, "lots": 1, "price": 12, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "covered_call_unverified",
+      "description": "A client-supplied holding illustrates the structure but cannot make it executable.",
+      "action": "open",
+      "lot_size": 500,
+      "holding": {"units": 500, "verified": false},
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 1500, "lots": 1, "price": 12, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "indicative", "reasons": ["unverified_holding_cover"]}
+    },
+    {
+      "name": "covered_call_short_of_shares",
+      "action": "open",
+      "lot_size": 500,
+      "holding": {"units": 300, "verified": true},
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 1500, "lots": 1, "price": 12, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unbounded_loss"]}
+    },
+    {
+      "name": "collar_verified",
+      "action": "open",
+      "lot_size": 500,
+      "holding": {"units": 500, "verified": true},
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "BUY", "strike": 1350, "lots": 1, "price": 15, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 1500, "lots": 1, "price": 12, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "holding_does_not_cover_short_put",
+      "action": "open",
+      "lot_size": 500,
+      "holding": {"units": 500, "verified": true},
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 1350, "lots": 1, "price": 15, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["naked_short_put"]}
+    },
+    {
+      "name": "unpriced_leg",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": null, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["unpriced_leg"]}
+    },
+    {
+      "name": "mixed_underlyings",
+      "action": "open",
+      "lot_size": 75,
+      "underlyings": ["NIFTY", "BANKNIFTY"],
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25000, "lots": 1, "price": 120, "expiry": "2026-10-27"},
+        {"instrument_type": "option", "option_type": "CE", "side": "SELL", "strike": 25100, "lots": 1, "price": 80, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "ineligible", "reasons": ["mixed_underlying"]}
+    },
+    {
+      "name": "no_legs",
+      "action": "open",
+      "lot_size": 75,
+      "legs": [],
+      "expected": {"status": "ineligible", "reasons": ["no_legs"]}
+    },
+    {
+      "name": "reduce_naked_short_call",
+      "description": "Buying back a naked short call reduces risk and is always eligible.",
+      "action": "reduce",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "CE", "side": "BUY", "strike": 25500, "lots": 1, "price": 40, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    },
+    {
+      "name": "reduce_even_when_unpriced",
+      "description": "A close with no quote is still a close; the policy never blocks taking risk off.",
+      "action": "reduce",
+      "lot_size": 75,
+      "legs": [
+        {"instrument_type": "option", "option_type": "PE", "side": "SELL", "strike": 24500, "lots": 1, "price": null, "expiry": "2026-10-27"}
+      ],
+      "expected": {"status": "eligible", "reasons": []}
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "commerce",
+  "prohibited": [
+    {"term": "fraud-proof", "pattern": "(?i)\\bfraud[-\\s]+proof\\b"},
+    {"term": "fraud-free", "pattern": "(?i)\\bfraud[-\\s]+free\\b"},
+    {"term": "chargeback-proof", "pattern": "(?i)\\bchargeback[-\\s]+proof\\b"},
+    {"term": "certified safe", "pattern": "(?i)\\bcertified\\s+safe\\b"},
+    {"term": "guaranteed conversion", "pattern": "(?i)\\bguaranteed\\s+conversion\\b"},
+    {"term": "guaranteed", "pattern": "(?i)\\bguarantee[ds]?\\b"}
+  ],
+  "exempt_patterns": [],
+  "targets": [
+    "README.md",
+    "docs",
+    "examples",
+    "app/cmd",
+    "app/internal/report",
+    "app/internal/initwizard",
+    "app/internal/console",
+    "adapters/protocols/mcp"
+  ],
+  "allowlist": [
+    "docs/compliance.md",
+    "docs/adr/",
+    "docs/threat-model.md",
+    "docs/plan.md",
+    "docs/product.md",
+    "docs/Deferred.md",
+    "docs/Explanation.md",
+    "tools/cmd/wordcheck/"
+  ]
+}
