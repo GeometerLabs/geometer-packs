@@ -53,8 +53,8 @@ Merging two financial arithmetic kernels with subtly different scale, rounding, 
 `templates/` unifies the entire Apache-2.0 agent template catalog and single-binary Go runtime stack under one tree:
 
 - **Catalog (`templates/{commerce,education,support,public,community}/`)** — Preserves the `<domain>/<template>/` layout consumed directly by documentation pipelines (e.g. `geometer-docs/scripts/pull-agents.mjs`) and Streetlist operator tooling.
-- **Single-binary Go runtimes (`templates/go/`)** — Compiles 12 zero-CGO shop desk binaries (`cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, `cmd/mandi`) backed by SQLite and deterministic clocks.
-- **Shared modules, price sheets, and deploy bundle (`templates/{modules,prices,bundle}/`)** — Provide stand-in services for offline local testing, transparent cost sheets for localized operator guides (`en`, `hi`, `ml`, `kn`), and turnkey deployment/backup CLIs.
+- **Single-binary Go runtimes (`go/`)** — Compiles 12 zero-CGO shop desk binaries (`cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, `cmd/mandi`) backed by SQLite and deterministic clocks.
+- **Shared modules, price sheets, demo scripts, and deploy bundle (`modules/`, `prices/`, `scripts/`, `bundle/`)** — Sibling directories matching every template's relative TypeScript module imports (`../../../../modules/...`), hosting stand-in services for offline local testing, transparent cost sheets (`en`, `hi`, `ml`, `kn`), browser demo builds (`scripts/build-demo.ts`), and turnkey deployment/backup CLIs.
 
 ---
 
@@ -62,7 +62,7 @@ Merging two financial arithmetic kernels with subtly different scale, rounding, 
 
 Each domain pack's `explore/` module is an isolated Go module so exploration harnesses never pollute production binaries or pure-core `go.mod` files:
 
-- **`packs/payments/explore/`** — Wires `geometer-sdk/go` (`geoadapter`, `geocontracts`) directly onto `templates/go` (`../../../templates/go`) for `refunddesk`, `bookings`, and `orders-jobs` DPOR lost-ack and timer races.
+- **`packs/payments/explore/`** — Wires `geometer-sdk/go` (`geoadapter`, `geocontracts`) directly onto `go/` (`../../../go`) for `refunddesk`, `bookings`, and `orders-jobs` DPOR lost-ack and timer races.
 - **`packs/commerce/explore/`** — Wires `geometer-sdk/go` and `packs/commerce/{core,lint}` together with `geometer-enterprise/verticals/commerce-app` (`explorebridge` & `adapters/ports`) for `promo-arbitrage` and `checkout-race` worlds.
 - **`packs/markets/explore/`** — Wires `geometer-sdk/go` and `packs/markets/core` together with `geometer-enterprise/verticals/markets-app` (`stresscheck`) for the Markets pre-trade risk DPOR world.
 

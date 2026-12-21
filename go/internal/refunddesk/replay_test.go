@@ -12,7 +12,7 @@ import (
 )
 
 const (
-	replayTemplateDir = "../../../support/policy-refund-desk/"
+	replayTemplateDir = "../../../templates/support/policy-refund-desk/"
 )
 
 func loadReplaySample(t *testing.T) (SettingsFile, []ReplayRow) {

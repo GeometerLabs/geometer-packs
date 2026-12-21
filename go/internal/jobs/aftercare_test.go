@@ -255,7 +255,7 @@ func TestAftercareWarrantyQuestionOffByDefault(t *testing.T) {
 
 // The shipped example must stay valid for the Go runtime, with the aftercare block on.
 func TestAftercareExampleSettingsParse(t *testing.T) {
-	raw, err := os.ReadFile("../../../commerce/jobs/settings/coolcare-ac-repair.example.json")
+	raw, err := os.ReadFile("../../../templates/commerce/jobs/settings/coolcare-ac-repair.example.json")
 	if err != nil {
 		t.Fatal(err)
 	}

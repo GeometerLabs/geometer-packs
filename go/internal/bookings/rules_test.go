@@ -26,7 +26,7 @@ func readVectors(t *testing.T, name string, into any) {
 
 func exampleSettings(t *testing.T) *Settings {
 	t.Helper()
-	raw, err := os.ReadFile(filepath.Join("..", "..", "..", "commerce", "bookings", "settings", "glow-salon.example.json"))
+	raw, err := os.ReadFile(filepath.Join("..", "..", "..", "templates", "commerce", "bookings", "settings", "glow-salon.example.json"))
 	if err != nil {
 		t.Fatal(err)
 	}

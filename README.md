@@ -11,7 +11,7 @@ Everything in `geometer-packs` is licensed under the **Apache License 2.0**, des
 | Area | Path | Purpose | Quick Verification |
 | --- | --- | --- | --- |
 | **Industry Domain Packs** | [`packs/`](packs/) | Pure-Go deterministic policy kernels, `geometer.charter/1` boundaries, `geo/2` exploration worlds, crash scenarios, reference data, SDKs, and examples across Commerce, Markets, Payments, and SecOps. | See Pack Catalog below |
-| **Open-Source Agent Templates** | [`templates/`](templates/README.md) | All **16 Apache-2.0 Agent Templates** for both global Builders and local Streetlist Operators, **12 single-binary Go Shop Desk runtimes** (`templates/go/cmd/...`), shared `modules/`, `prices/`, and turnkey `bundle/`. | `(cd templates/go && GOWORK=off go build ./cmd/... && GOWORK=off go test -count=1 ./...)` |
+| **Open-Source Agent Templates** | [`templates/`](templates/README.md) | All **16 Apache-2.0 Agent Templates** for both global Builders and local Streetlist Operators, backed by **12 single-binary Go Shop Desk runtimes** (`go/cmd/...`), shared `modules/`, `prices/`, `scripts/`, and turnkey `bundle/`. | `(cd go && GOWORK=off go build ./cmd/... && GOWORK=off go test -count=1 ./...)` |
 | **Unified Build-Governance Tools** | [`tools/`](tools/README.md) | Pure stdlib Go CI tools: `layercheck`, `licensecheck`, and `wordcheck` (`github.com/GeometerLabs/geometer-packs/tools`). | `(cd tools && GOWORK=off go test -count=1 ./...)` |
 
 ---
@@ -24,7 +24,7 @@ Every pure-Go core kernel in `packs/` is deterministic and offline-testable — 
 | --- | --- | :---: | --- | --- |
 | [`packs/commerce`](packs/commerce/) | `commerce.bounded-money-ops` | `G4` | Pure-Go `core/` (decimal, money, catalog, cart, promo, guard, mandate, claim, attest), `lint/` (ACP/UCP validator), `vectors/`, `explore/` (`geo/2` worlds), `scenarios/`, `refdata/`, `examples/`, `docs/`, `geometer.charter.json` | `(cd packs/commerce/core && GOWORK=off go test -count=1 ./...) && (cd packs/commerce/lint && GOWORK=off go test -count=1 ./...) && (cd packs/commerce/explore && GOWORK=off go test -count=1 ./...)` |
 | [`packs/markets`](packs/markets/) | `markets.order-guard` | `G4` | Pure-Go `core/` (decimal, money, risk, optrisk, optionchain, costs/india, order, ledger, sim, backtest, gauntlet, attest), `scenarios/` (13 crash scenarios), `refdata/` (NSE/BSE/broker data), `sdk/python/`, `explore/` (`geo/2` world), `examples/`, `docs/`, `geometer.charter.json` | `(cd packs/markets/core && GOWORK=off go test -count=1 ./...) && (cd packs/markets/explore && GOWORK=off go test -count=1 ./...)` |
-| [`packs/payments`](packs/payments/) | `payments.at-most-once-payout` | `G4` | `geometer.charter.json` & `explore/` (`geo/2` DPOR worlds for `refunddesk`, `bookings`, and `orders-jobs` lost-reply & timer races wired directly to `templates/go`) | `(cd packs/payments/explore && GOWORK=off go test -count=1 ./...)` |
+| [`packs/payments`](packs/payments/) | `payments.at-most-once-payout` | `G4` | `geometer.charter.json` & `explore/` (`geo/2` DPOR worlds for `refunddesk`, `bookings`, and `orders-jobs` lost-reply & timer races wired directly to `go/`) | `(cd packs/payments/explore && GOWORK=off go test -count=1 ./...)` |
 | [`packs/secops`](packs/secops/) | `secops.alert-triage` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `severity_guard.go` implementing High/Critical human-handoff & disruptive containment gating | `(cd packs/secops && GOWORK=off go test -count=1 ./...)` |
 
 ---
@@ -38,13 +38,13 @@ Every pure-Go core kernel in `packs/` is deterministic and offline-testable — 
   2. *Jobs, bookings, and orders*: Repair & alteration job card, Bookings, Orders (incl. bakery batch sheet), Stock orders, Shop of several parts, Free Streetlist listings.
   3. *Cohorts and support desks*: Policy-and-refund desk, Enrolment and access desk.
   4. *Village, community, and public-access learning*: Community fund book, Official letter & document checklist desk, Study explainer (Wikipedia & NCERT), Everyday English practice, Bill/warranty vault, Mandi net-price tracker.
-- **12 Single-Binary Go Shop Desk Runtimes (`templates/go/`)** — `cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, `cmd/mandi`.
-- **Shared Runtime Modules (`templates/modules/`)**, **Price Lists (`templates/prices/`)**, and **Turnkey Deploy Bundle (`templates/bundle/`)**.
+- **12 Single-Binary Go Shop Desk Runtimes (`go/`)** — `cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, `cmd/mandi`.
+- **Shared Runtime Modules (`modules/`)**, **Price Lists (`prices/`)**, **Hosted Demo Scripts (`scripts/`)**, and **Turnkey Deploy Bundle (`bundle/`)**.
 
 2-command local quickstart (zero paid accounts):
 
 ```sh
-(cd templates/go && GOWORK=off go build -o bin/ ./cmd/...)
+(cd go && GOWORK=off go build -o bin/ ./cmd/...)
 node --test templates/commerce/jobs/test/ && node templates/commerce/jobs/scripts/hand-check.ts
 ```
 

@@ -33,8 +33,8 @@ require (
 )
 
 replace (
-	// Production Go Shop Desk runtimes live in this repo under templates/go.
-	github.com/GeometerLabs/agents/go => ../../../templates/go
+	// Production Go Shop Desk runtimes live in this repo under go/.
+	github.com/GeometerLabs/agents/go => ../../../go
 	// Canonical geo/2 adapter & contract SDK lives in sibling geometer-sdk repo.
 	github.com/GeometerLabs/geometer-sdk/go => ../../../../geometer-sdk/go
 )

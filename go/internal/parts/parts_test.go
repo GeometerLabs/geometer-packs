@@ -18,10 +18,10 @@ import (
 	"github.com/GeometerLabs/agents/go/internal/stockorders"
 )
 
-const example = "../../../commerce/parts/settings/ganesh-electricals-starter.example.json"
+const example = "../../../templates/commerce/parts/settings/ganesh-electricals-starter.example.json"
 
 func TestVersionIsThePackages(t *testing.T) {
-	raw, err := os.ReadFile("../../../commerce/parts/package.json")
+	raw, err := os.ReadFile("../../../templates/commerce/parts/package.json")
 	if err != nil {
 		t.Fatal(err)
 	}

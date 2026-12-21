@@ -15,7 +15,7 @@ import (
 
 func loadBakerySettings(t *testing.T) *Settings {
 	t.Helper()
-	path := filepath.Join("..", "..", "..", "commerce", "orders", "settings", "sweet-crumb-bakery.example.json")
+	path := filepath.Join("..", "..", "..", "templates", "commerce", "orders", "settings", "sweet-crumb-bakery.example.json")
 	raw, err := os.ReadFile(path)
 	if err != nil {
 		t.Fatalf("read example settings: %v", err)
@@ -43,7 +43,7 @@ func TestSweetCrumbBakerySettingsValid(t *testing.T) {
 	}
 
 	// Invalid batchSheet settings are refused in plain words.
-	path := filepath.Join("..", "..", "..", "commerce", "orders", "settings", "sweet-crumb-bakery.example.json")
+	path := filepath.Join("..", "..", "..", "templates", "commerce", "orders", "settings", "sweet-crumb-bakery.example.json")
 	raw, _ := os.ReadFile(path)
 	var base map[string]any
 	_ = json.Unmarshal(raw, &base)

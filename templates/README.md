@@ -7,10 +7,11 @@ A **template** is a ready, tested agent for one recurring real-world job, tailor
 This directory is the single canonical open-source home for:
 
 - **16 Agent Templates** across four categories (`commerce/`, `education/`, `support/`, `public/`, plus open design specs in `community/`).
-- **12 Single-Binary Go Shop Desk Runtimes** in [`go/`](go/README.md): `cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, and `cmd/mandi`.
-- **Shared Runtime Modules** in [`modules/`](modules/README.md) (accounting, approvals, channels, limits, payments, record, signing, stand-ins, voice).
-- **Transparent Price Sheets** in [`prices/`](prices/README.md) used to render localized operator sell guides (`en`, `hi`, `ml`, `kn`).
-- **Turnkey Deployment Bundle** in [`bundle/`](bundle/README.md) for local and VPS deployments.
+- **12 Single-Binary Go Shop Desk Runtimes** in [`../go/`](../go/README.md): `cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, and `cmd/mandi`.
+- **Shared Runtime Modules** in [`../modules/`](../modules/README.md) (accounting, approvals, channels, limits, payments, record, signing, stand-ins, voice).
+- **Transparent Price Sheets** in [`../prices/`](../prices/README.md) used to render localized operator sell guides (`en`, `hi`, `ml`, `kn`).
+- **Hosted Demo & Utility Scripts** in [`../scripts/`](../scripts/) (`build-demo.ts`, `demo-page.js`, `web-modules.ts`, `sync-terms.py`).
+- **Turnkey Deployment Bundle** in [`../bundle/`](../bundle/README.md) for local and VPS deployments.
 
 ---
 
@@ -22,7 +23,7 @@ Every template runs offline on your own machine against local stand-in services 
 
 ```sh
 # 1. Build all single-binary Go Shop Desk runtimes
-(cd templates/go && GOWORK=off go build -o bin/ ./cmd/...)
+(cd go && GOWORK=off go build -o bin/ ./cmd/...)
 
 # 2. Run any template's tests and compiled-binary hand-check (example: Repair & alteration job card)
 node --test templates/commerce/jobs/test/ && node templates/commerce/jobs/scripts/hand-check.ts
@@ -30,14 +31,14 @@ node --test templates/commerce/jobs/test/ && node templates/commerce/jobs/script
 
 ### For Streetlist Operators (inspect & deploy a shop desk)
 
-Use the included [`bundle/`](bundle/README.md), [`SELL-GUIDE.md`](SELL-GUIDE.md), and localized [`sell/guide.en.md`](commerce/jobs/sell/guide.en.md) guides to configure and deploy any desk for a local shop, coaching center, clinic, committee, or farm:
+Use the included [`../bundle/`](../bundle/README.md), [`SELL-GUIDE.md`](SELL-GUIDE.md), and localized [`sell/guide.en.md`](commerce/jobs/sell/guide.en.md) guides to configure and deploy any desk for a local shop, coaching center, clinic, committee, or farm:
 
 ```sh
 # 1. Build the Go binary for the desk you are deploying (example: Bookings desk)
-(cd templates/go && GOWORK=off go build -o bin/bookings ./cmd/bookings)
+(cd go && GOWORK=off go build -o bin/bookings ./cmd/bookings)
 
 # 2. Review the example settings & operator guide, then apply via bundle/
-cat templates/commerce/bookings/settings/*.example.json && cat templates/bundle/README.md | head -n 60
+cat templates/commerce/bookings/settings/*.example.json && cat bundle/README.md | head -n 60
 ```
 
 ---
@@ -86,10 +87,11 @@ Low-cost templates designed for villages, small towns, committees, families, far
 ## Directory Layout & Contributing
 
 - [`SELL-GUIDE.md`](SELL-GUIDE.md) — Spec every template follows for its local selling and operator deployment guide.
-- [`go/`](go/README.md) — The Go Shop Desk runtime source (`go.mod`: `github.com/GeometerLabs/agents/go`). Verify with `(cd templates/go && GOWORK=off go test -count=1 ./...)`.
-- [`modules/`](modules/README.md) — Shared TypeScript/spec runtime modules and stand-ins.
-- [`prices/`](prices/README.md) — Dated price lists and renderer for localized operator guides.
-- [`bundle/`](bundle/README.md) — Deployment CLI, operator control panel, backup, and update tooling.
+- [`../go/`](../go/README.md) — The Go Shop Desk runtime source (`go.mod`: `github.com/GeometerLabs/agents/go`). Verify with `(cd go && GOWORK=off go test -count=1 ./...)`.
+- [`../modules/`](../modules/README.md) — Shared TypeScript/spec runtime modules and stand-ins.
+- [`../prices/`](../prices/README.md) — Dated price lists and renderer for localized operator guides.
+- [`../scripts/`](../scripts/) — Hosted browser demo builder (`build-demo.ts`, `web-modules.ts`, `demo-page.js`) and terms sync (`sync-terms.py`).
+- [`../bundle/`](../bundle/README.md) — Deployment CLI, operator control panel, backup, and update tooling.
 - Note: The `refunddesk`, `bookings`, and `orders-jobs` `geo/2` state-space exploration worlds live alongside the Payments charter in [`../packs/payments/explore/`](../packs/payments/explore/).
 
 Every runnable template follows the same layout: `package.json`, `template.json`, `README.md`, `Explanation.md`, `Deferred.md`, `settings/*.example.json`, `scripts/hand-check.ts`, `scripts/guard-spec.ts`, `sell/guide.en.md`, and `test/`.
