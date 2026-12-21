@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-jobs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Repair & alteration job card template (T09 + boutique preset): Go runtime, versioned estimates, staff-gated readiness, SQLite store. No dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts"
+  }
+}

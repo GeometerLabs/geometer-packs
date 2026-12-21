@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "fund-book",
+  "setup": "fund-book",
+  "steps": ["committee", "approvers", "languages", "accounts", "checks"],
+  "accounts": ["whatsapp"],
+  "settingsExample": "settings/gram-utsav-committee.example.json",
+  "runtime": "go",
+  "program": "fees"
+}

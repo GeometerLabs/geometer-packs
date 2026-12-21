@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "policy-refund-desk",
+  "setup": "builder",
+  "accounts": ["payment"],
+  "settingsExample": "settings/acme-saas.example.json",
+  "runtime": "go",
+  "program": "refund-desk"
+}

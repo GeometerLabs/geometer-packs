@@ -1,0 +1,410 @@
+[
+  {
+    "name": "jobs_estimate_approval",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Estimate for job {{1}} ({{2}}) at {{3}}: {{4}}. Exact total: {{5}}. Reply Approve or Decline before work starts.",
+        "example": {
+          "body_text": [
+            ["j-14", "est-v1", "CoolCare AC & Appliance Repair", "Capacitor + service labour", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_approval",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{3}} पर जॉब {{1}} ({{2}}) का एस्टिमेट: {{4}}। कुल राशि: {{5}}। काम शुरू करने से पहले कृपया Approve या Decline लिखें।",
+        "example": {
+          "body_text": [
+            ["j-14", "est-v1", "CoolCare AC & Appliance Repair", "कैपेसिटर + सर्विस", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_approval",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{3}}-ൽ ജോബ് {{1}} ({{2}}) എസ്റ്റിമേറ്റ്: {{4}}. ആകെ തുക: {{5}}. പണി തുടങ്ങുന്നതിന് മുമ്പ് Approve അല്ലെങ്കിൽ Decline അയക്കൂ.",
+        "example": {
+          "body_text": [
+            ["j-14", "est-v1", "CoolCare AC & Appliance Repair", "കപ്പാസിറ്റർ + സർവീസ്", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_approval",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{3}} ನಲ್ಲಿ ಜಾಬ್ {{1}} ({{2}}) ಅಂದಾಜು: {{4}}. ಒಟ್ಟು ಮೊತ್ತ: {{5}}. ಕೆಲಸ ಪ್ರಾರಂಭಿಸುವ ಮೊದಲು Approve ಅಥವಾ Decline ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            ["j-14", "est-v1", "CoolCare AC & Appliance Repair", "ಕೆಪಾಸಿಟರ್ + ಸರ್ವೀಸ್", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder from {{1}}: estimate {{2}} for job {{3}} (exact total {{4}}) is waiting for your approval. This is our only reminder.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "est-v1", "j-14", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} से अनुस्मारक: जॉब {{3}} का एस्टिमेट {{2}} (कुल {{4}}) आपकी मंज़ूरी के लिए रुका है। यह एकमात्र रिमाइंडर है।",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "est-v1", "j-14", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} ഓർമ്മപ്പെടുത്തൽ: ജോബ് {{3}}-ന്റെ എസ്റ്റിമേറ്റ് {{2}} (ആകെ {{4}}) നിങ്ങളുടെ അനുമതിക്കായി കാത്തിരിക്കുന്നു. ഇത് ഒരേയൊരു ഓർമ്മപ്പെടുത്തലാണ്.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "est-v1", "j-14", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_estimate_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} ನೆನಪಿಸುವಿಕೆ: ಜಾಬ್ {{3}} ರ ಅಂದಾಜು {{2}} (ಒಟ್ಟು {{4}}) ನಿಮ್ಮ ಅನುಮೋದನೆಗಾಗಿ ಕಾಯುತ್ತಿದೆ. ಇದು ಒಂದೇ ನೆನಪಿಸುವಿಕೆ.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "est-v1", "j-14", "₹1,800"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_trial",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: Job {{2}} is ready for trial ({{3}}). Please visit during shop hours.",
+        "example": {
+          "body_text": [
+            ["Meera Boutique & Alterations", "j-8", "2026-12-14"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_trial",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: जॉब {{2}} ट्रायल के लिए तैयार है ({{3}})। कृपया दुकान के समय में आएं।",
+        "example": {
+          "body_text": [
+            ["Meera Boutique & Alterations", "j-8", "2026-12-14"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_trial",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: ജോബ് {{2}} ട്രയലിന് തയ്യാറാണ് ({{3}}). ഷോപ്പ് സമയത്ത് വരിക.",
+        "example": {
+          "body_text": [
+            ["Meera Boutique & Alterations", "j-8", "2026-12-14"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_trial",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: ಜಾಬ್ {{2}} ಟ್ರಯಲ್‌ಗೆ ಸಿದ್ಧವಾಗಿದೆ ({{3}}). ಅಂಗಡಿ ಸಮಯದಲ್ಲಿ ಬನ್ನಿ.",
+        "example": {
+          "body_text": [
+            ["Meera Boutique & Alterations", "j-8", "2026-12-14"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_pickup",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: Job {{2}} is ready for pickup! {{3}}",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "j-14", "Balance due: ₹1,500."]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_pickup",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: जॉब {{2}} पिकअप के लिए तैयार है! {{3}}",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "j-14", "बकाया राशि: ₹1,500।"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_pickup",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: ജോബ് {{2}} പിക്കപ്പിന് തയ്യാറാണ്! {{3}}",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "j-14", "ബാക്കി തുക: ₹1,500."]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_ready_for_pickup",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}: ಜಾಬ್ {{2}} ಪಿಕಪ್‌ಗೆ ಸಿದ್ಧವಾಗಿದೆ! {{3}}",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "j-14", "ಬಾಕಿ ಮೊತ್ತ: ₹1,500."]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_warranty_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder from {{1}}: the repair warranty on your {{2}} (job {{3}}) ends on {{4}}. If there is any problem, please reply before then.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG AC", "j-14", "10 Mar 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_warranty_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} की ओर से याद दिलाना: आपके {{2}} (जॉब {{3}}) की रिपेयर वारंटी {{4}} को खत्म हो रही है। कोई समस्या हो तो कृपया तब तक जवाब दें।",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG एसी", "j-14", "10 Mar 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_warranty_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}-ൽ നിന്നുള്ള ഓർമ്മപ്പെടുത്തൽ: നിങ്ങളുടെ {{2}} (ജോബ് {{3}}) റിപ്പയർ വാറന്റി {{4}}-ന് അവസാനിക്കും. എന്തെങ്കിലും പ്രശ്നമുണ്ടെങ്കിൽ അതിനുമുമ്പ് മറുപടി അയക്കൂ.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG എസി", "j-14", "10 Mar 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_warranty_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} ಕಡೆಯಿಂದ ನೆನಪಿಸುವಿಕೆ: ನಿಮ್ಮ {{2}} (ಜಾಬ್ {{3}}) ರಿಪೇರಿ ವಾರಂಟಿ {{4}} ರಂದು ಮುಗಿಯುತ್ತದೆ. ಏನಾದರೂ ಸಮಸ್ಯೆ ಇದ್ದರೆ ಅದಕ್ಕಿಂತ ಮೊದಲು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG ಎಸಿ", "j-14", "10 Mar 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_service_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder from {{1}}: your {{2}} (job {{3}}) is due for service on {{4}}. Reply to this message to book a visit.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG AC", "j-14", "10 Jun 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_service_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} की ओर से याद दिलाना: आपके {{2}} (जॉब {{3}}) की सर्विस {{4}} को देय है। विज़िट बुक करने के लिए इस संदेश का जवाब दें।",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG एसी", "j-14", "10 Jun 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_service_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}}-ൽ നിന്നുള്ള ഓർമ്മപ്പെടുത്തൽ: നിങ്ങളുടെ {{2}} (ജോബ് {{3}}) സർവീസ് {{4}}-ന് ആണ്. സന്ദർശനം ബുക്ക് ചെയ്യാൻ ഈ സന്ദേശത്തിന് മറുപടി അയക്കൂ.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG എസി", "j-14", "10 Jun 2027"]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "jobs_service_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "{{1}} ಕಡೆಯಿಂದ ನೆನಪಿಸುವಿಕೆ: ನಿಮ್ಮ {{2}} (ಜಾಬ್ {{3}}) ಸರ್ವೀಸ್ {{4}} ರಂದು ಬಾಕಿ ಇದೆ. ಭೇಟಿ ಬುಕ್ ಮಾಡಲು ಈ ಸಂದೇಶಕ್ಕೆ ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            ["CoolCare AC & Appliance Repair", "LG ಎಸಿ", "j-14", "10 Jun 2027"]
+          ]
+        }
+      }
+    ]
+  }
+]

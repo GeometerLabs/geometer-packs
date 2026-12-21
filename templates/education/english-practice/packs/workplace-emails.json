@@ -1,0 +1,235 @@
+{
+  "id": "workplace-emails",
+  "version": "1.0.0",
+  "title": "Workplace Emails",
+  "goal": "Write clear, polite work emails, leave requests, and follow-ups",
+  "updatedDate": "2026-12-01",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Clear subject lines and polite requests",
+      "prompts": [
+        {
+          "index": 1,
+          "type": "mcq",
+          "scenario": {
+            "en": "Writing an email subject for a one-day leave request",
+            "hi": "एक दिन की छुट्टी के ईमेल का विषय (Subject) लिखना",
+            "kn": "ಒಂದು ದಿನದ ರಜೆ ಅರ್ಜಿಯ ಇಮೇಲ್ ವಿಷಯ ಬರೆಯುವುದು",
+            "ml": "ഒരു ദിവസത്തെ അവധി അപേക്ഷയുടെ ഇമെയിൽ വിഷയം എഴുതുന്നത്"
+          },
+          "question": "Which subject line is clearest?",
+          "options": [
+            { "id": "A", "text": { "en": "Leave request: 14 Dec – Ramesh", "hi": "Leave request: 14 Dec – Ramesh", "kn": "Leave request: 14 Dec – Ramesh", "ml": "Leave request: 14 Dec – Ramesh" } },
+            { "id": "B", "text": { "en": "Urgent hi", "hi": "Urgent hi", "kn": "Urgent hi", "ml": "Urgent hi" } },
+            { "id": "C", "text": { "en": "Please open fast", "hi": "Please open fast", "kn": "Please open fast", "ml": "Please open fast" } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Put the purpose, date, and your name in the subject line.",
+            "hi": "विषय में उद्देश्य, तारीख और अपना नाम स्पष्ट लिखें।",
+            "kn": "ವಿಷಯದಲ್ಲಿ ಉದ್ದೇಶ, ದಿನಾಂಕ ಮತ್ತು ನಿಮ್ಮ ಹೆಸರನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆಯಿರಿ.",
+            "ml": "വിഷയത്തിൽ ഉദ്ദേശ്യം, തീയതി, നിങ്ങളുടെ പേര് എന്നിവ വ്യക്തമായി എഴുതുക."
+          }
+        },
+        {
+          "index": 2,
+          "type": "mcq",
+          "scenario": {
+            "en": "Asking a colleague for a spreadsheet",
+            "hi": "सहकर्मी से स्प्रेडशीट फाइल माँगना",
+            "kn": "ಸಹೋದ್ಯೋಗಿಯಿಂದ ಸ್ಪ್ರೆಡ್‌ಶೀಟ್ ಕೇಳುವುದು",
+            "ml": "സഹപ്രവർത്തകനോട് സ്പ്രെഡ്ഷീറ്റ് ചോദിക്കുന്നത്"
+          },
+          "question": "Which sentence is polite and specific?",
+          "options": [
+            { "id": "A", "text": { "en": "Could you please share the sales sheet by 4 PM?", "hi": "Could you please share the sales sheet by 4 PM?", "kn": "Could you please share the sales sheet by 4 PM?", "ml": "Could you please share the sales sheet by 4 PM?" } },
+            { "id": "B", "text": { "en": "Send sheet fast", "hi": "Send sheet fast", "kn": "Send sheet fast", "ml": "Send sheet fast" } },
+            { "id": "C", "text": { "en": "Why didn't you send yet?", "hi": "Why didn't you send yet?", "kn": "Why didn't you send yet?", "ml": "Why didn't you send yet?" } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Use 'Could you please...' and state the exact time needed.",
+            "hi": "'Could you please...' का उपयोग करें और सही समय बताएँ।",
+            "kn": "'Could you please...' ಬಳಸಿ ಮತ್ತು ಸರಿಯಾದ ಸಮಯವನ್ನು ತಿಳಿಸಿ.",
+            "ml": "'Could you please...' ഉപയോഗിച്ച് കൃത്യമായ സമയം പറയുക."
+          }
+        },
+        {
+          "index": 3,
+          "type": "mcq",
+          "scenario": {
+            "en": "Confirming you received an invoice email",
+            "hi": "बिल का ईमेल मिलने की पुष्टि करना",
+            "kn": "ಬಿಲ್ ಇಮೇಲ್ ಬಂದಿರುವುದನ್ನು ದೃಢಪಡಿಸುವುದು",
+            "ml": "ഇൻവോയ്സ് ഇമെയിൽ ലഭിച്ചതായി സ്ഥിരീകരിക്കുന്നത്"
+          },
+          "question": "Which reply is most helpful?",
+          "options": [
+            { "id": "A", "text": { "en": "Thank you, I have received the invoice and will check it today.", "hi": "Thank you, I have received the invoice and will check it today.", "kn": "Thank you, I have received the invoice and will check it today.", "ml": "Thank you, I have received the invoice and will check it today." } },
+            { "id": "B", "text": { "en": "Ok seen", "hi": "Ok seen", "kn": "Ok seen", "ml": "Ok seen" } },
+            { "id": "C", "text": { "en": "Got it bye", "hi": "Got it bye", "kn": "Got it bye", "ml": "Got it bye" } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Confirm what you received and mention your next step.",
+            "hi": "बताएँ कि क्या मिला है और आपका अगला कदम क्या होगा।",
+            "kn": "ಏನು ತಲುಪಿದೆ ಮತ್ತು ಮುಂದಿನ ಕ್ರಮವೇನು ಎಂದು ತಿಳಿಸಿ.",
+            "ml": "ലഭിച്ച വിവരവും അടുത്ത നടപടിയും വ്യക്തമാക്കുക."
+          }
+        },
+        {
+          "index": 4,
+          "type": "mcq",
+          "scenario": {
+            "en": "Ending a formal work email",
+            "hi": "औपचारिक काम के ईमेल का समापन",
+            "kn": "ಔಪಚಾರಿಕ ಕೆಲಸದ ಇಮೇಲ್ ಮುಕ್ತಾಯಗೊಳಿಸುವುದು",
+            "ml": "ഔപചാരിക ഇമെയിൽ അവസാനിപ്പിക്കുന്നത്"
+          },
+          "question": "Which closing fits a workplace email?",
+          "options": [
+            { "id": "A", "text": { "en": "Best regards, Ananya", "hi": "Best regards, Ananya", "kn": "Best regards, Ananya", "ml": "Best regards, Ananya" } },
+            { "id": "B", "text": { "en": "Bye bro", "hi": "Bye bro", "kn": "Bye bro", "ml": "Bye bro" } },
+            { "id": "C", "text": { "en": "TTYL", "hi": "TTYL", "kn": "TTYL", "ml": "TTYL" } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "'Best regards,' followed by your name works across most workplace emails.",
+            "hi": "'Best regards,' के बाद अपना नाम लिखना अधिकांश काम के ईमेल में उपयुक्त है।",
+            "kn": "'Best regards,' ನಂತರ ನಿಮ್ಮ ಹೆಸರನ್ನು ಬರೆಯುವುದು ಉತ್ತಮ.",
+            "ml": "'Best regards,' കഴിഞ്ഞ് നിങ്ങളുടെ പേര് എഴുതുന്നത് അനുയോജ്യമാണ്."
+          }
+        },
+        {
+          "index": 5,
+          "type": "rewrite",
+          "scenario": {
+            "en": "Sending a polite reminder for a report",
+            "hi": "रिपोर्ट के लिए विनम्र रिमाइंडर भेजना",
+            "kn": "ವರದಿಗಾಗಿ ವಿನಮ್ರ ನೆನಪಿಸುವ ಸಂದೇಶ ಕಳುಹಿಸುವುದು",
+            "ml": "റിപ്പോർട്ടിനായി മാന്യമായ ഓർമ്മപ്പെടുത്തൽ അയയ്ക്കുന്നത്"
+          },
+          "question": "Rewrite this in one polite workplace sentence:",
+          "rewritePrompt": "Make 'Send me the report fast today' polite and clear.",
+          "sampleDraft": "Send me the report fast today",
+          "cleanVersion": "Could you please share the report by 5 PM today?",
+          "rule": "Replace 'fast' with 'Could you please...' and give a clear time."
+        }
+      ]
+    },
+    {
+      "lessonNumber": 2,
+      "title": "Attachments and polite rescheduling",
+      "prompts": [
+        {
+          "index": 1,
+          "type": "mcq",
+          "scenario": {
+            "en": "Sending an attached quotation PDF",
+            "hi": "कोटेशन PDF संलग्न करके भेजना",
+            "kn": "ಕೊಟೇಶನ್ PDF ಲಗತ್ತಿಸಿ ಕಳುಹಿಸುವುದು",
+            "ml": "ക്വട്ടേഷൻ PDF അറ്റാച്ച് ചെയ്ത് അയയ്ക്കുന്നത്"
+          },
+          "question": "Which sentence sounds natural?",
+          "options": [
+            { "id": "A", "text": { "en": "Please find the updated quotation attached.", "hi": "Please find the updated quotation attached.", "kn": "Please find the updated quotation attached.", "ml": "Please find the updated quotation attached." } },
+            { "id": "B", "text": { "en": "I attach down here look.", "hi": "I attach down here look.", "kn": "I attach down here look.", "ml": "I attach down here look." } },
+            { "id": "C", "text": { "en": "File inside open.", "hi": "File inside open.", "kn": "File inside open.", "ml": "File inside open." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "'Please find ... attached' is brief and widely understood.",
+            "hi": "'Please find ... attached' संक्षिप्त और मानक वाक्य है।",
+            "kn": "'Please find ... attached' ಸ್ಪಷ್ಟ ಮತ್ತು ಪ್ರಮಾಣಿತ ವಾಕ್ಯವಾಗಿದೆ.",
+            "ml": "'Please find ... attached' വ്യക്തവും സാധാരണവുമായ പ്രയോഗമാണ്."
+          }
+        },
+        {
+          "index": 2,
+          "type": "mcq",
+          "scenario": {
+            "en": "Asking to move a 3 PM meeting",
+            "hi": "3 बजे की मीटिंग का समय बदलने का अनुरोध",
+            "kn": "3 ಗಂಟೆಯ ಸಭೆಯ ಸಮಯ ಬದಲಿಸಲು ಕೇಳುವುದು",
+            "ml": "3 മണിക്കുള്ള മീറ്റിംഗ് സമയം മാറ്റാൻ ചോദിക്കുന്നത്"
+          },
+          "question": "Which message is clearest?",
+          "options": [
+            { "id": "A", "text": { "en": "Could we move our 3 PM call to 4:30 PM today?", "hi": "Could we move our 3 PM call to 4:30 PM today?", "kn": "Could we move our 3 PM call to 4:30 PM today?", "ml": "Could we move our 3 PM call to 4:30 PM today?" } },
+            { "id": "B", "text": { "en": "Not possible 3 PM.", "hi": "Not possible 3 PM.", "kn": "Not possible 3 PM.", "ml": "Not possible 3 PM." } },
+            { "id": "C", "text": { "en": "Call some other time.", "hi": "Call some other time.", "kn": "Call some other time.", "ml": "Call some other time." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Suggest a specific alternative time whenever you reschedule.",
+            "hi": "समय बदलते समय हमेशा नया स्पष्ट समय सुझाएँ।",
+            "kn": "ಸಮಯ ಬದಲಿಸುವಾಗ ಯಾವಾಗಲೂ ಹೊಸ ಸ್ಪಷ್ಟ ಸಮಯವನ್ನು ಸೂಚಿಸಿ.",
+            "ml": "സമയം മാറ്റുമ്പോൾ എപ്പോഴും പുതിയൊരു വ്യക്തമായ സമയം നിർദ്ദേശിക്കുക."
+          }
+        },
+        {
+          "index": 3,
+          "type": "mcq",
+          "scenario": {
+            "en": "Thanking a team member after a short delay",
+            "hi": "थोड़ी देरी के बाद धैर्य के लिए धन्यवाद देना",
+            "kn": "ಸ್ವಲ್ಪ ವಿಳಂಬದ ನಂತರ ತಾಳ್ಮೆಗೆ ಧನ್ಯವಾದ ಹೇಳುವುದು",
+            "ml": "ചെറിയ താമസത്തിനുശേഷം ക്ഷമയ്ക്ക് നന്ദി പറയുന്നത്"
+          },
+          "question": "Which line is most professional?",
+          "options": [
+            { "id": "A", "text": { "en": "Thank you for your patience. Here is the revised schedule.", "hi": "Thank you for your patience. Here is the revised schedule.", "kn": "Thank you for your patience. Here is the revised schedule.", "ml": "Thank you for your patience. Here is the revised schedule." } },
+            { "id": "B", "text": { "en": "Sorry I forgot completely.", "hi": "Sorry I forgot completely.", "kn": "Sorry I forgot completely.", "ml": "Sorry I forgot completely." } },
+            { "id": "C", "text": { "en": "Late because busy.", "hi": "Late because busy.", "kn": "Late because busy.", "ml": "Late because busy." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Thank the reader for waiting and provide the file immediately.",
+            "hi": "प्रतीक्षा के लिए धन्यवाद दें और तुरंत जानकारी साझा करें।",
+            "kn": "ಕಾದಿದ್ದಕ್ಕಾಗಿ ಧನ್ಯವಾದ ತಿಳಿಸಿ ಮತ್ತು ತಕ್ಷಣ ಮಾಹಿತಿಯನ್ನು ನೀಡಿ.",
+            "ml": "കാത്തിരുന്നതിന് നന്ദി പറഞ്ഞ് ഉടൻ തന്നെ വിവരം നൽകുക."
+          }
+        },
+        {
+          "index": 4,
+          "type": "mcq",
+          "scenario": {
+            "en": "Following up after two days with no reply",
+            "hi": "दो दिन बाद विनम्र फॉलो-अप ईमेल भेजना",
+            "kn": "ಎರಡು ದಿನಗಳ ನಂತರ ವಿನಮ್ರ ಫಾಲೋ-ಅಪ್ ಕಳುಹಿಸುವುದು",
+            "ml": "രണ്ടു ദിവസത്തിനുശേഷം മാന്യമായ ഫോളോ-അപ്പ് അയയ്ക്കുന്നത്"
+          },
+          "question": "Which follow-up keeps a good tone?",
+          "options": [
+            { "id": "A", "text": { "en": "Just following up on my email below—please let me know if you need any details.", "hi": "Just following up on my email below—please let me know if you need any details.", "kn": "Just following up on my email below—please let me know if you need any details.", "ml": "Just following up on my email below—please let me know if you need any details." } },
+            { "id": "B", "text": { "en": "Why are you ignoring me?", "hi": "Why are you ignoring me?", "kn": "Why are you ignoring me?", "ml": "Why are you ignoring me?" } },
+            { "id": "C", "text": { "en": "Answer right now.", "hi": "Answer right now.", "kn": "Answer right now.", "ml": "Answer right now." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Offer to help rather than sounding annoyed.",
+            "hi": "नाराज होने के बजाय मदद की पेशकश के साथ याद दिलाएँ।",
+            "kn": "ಕೋಪದ ಬದಲು ಸಹಾಯ ಮಾಡುವ ಧ್ವನಿಯಲ್ಲಿ ನೆನಪಿಸಿ.",
+            "ml": "ദേഷ്യപ്പെടാതെ സഹായിക്കാനുള്ള മനോഭാവത്തോടെ ഓർമ്മിപ്പിക്കുക."
+          }
+        },
+        {
+          "index": 5,
+          "type": "rewrite",
+          "scenario": {
+            "en": "Pointing out a missing phone number on a form",
+            "hi": "फॉर्म में छूटे हुए फोन नंबर के बारे में विनम्रता से बताना",
+            "kn": "ಅರ್ಜಿಯಲ್ಲಿ ಬಿಟ್ಟುಹೋದ ಫೋನ್ ಸಂಖ್ಯೆಯನ್ನು ವಿನಮ್ರವಾಗಿ ತಿಳಿಸುವುದು",
+            "ml": "ഫോമിൽ വിട്ടുപോയ ഫോൺ നമ്പർ മാന്യമായി ചൂണ്ടിക്കാണിക്കുന്നത്"
+          },
+          "question": "Rewrite politely:",
+          "rewritePrompt": "Make 'Your form has mistake fix it' polite and specific.",
+          "sampleDraft": "Your form has mistake fix it",
+          "cleanVersion": "Could you please add your phone number on the form and send the updated copy?",
+          "rule": "Name the exact missing item politely instead of saying 'has mistake'."
+        }
+      ]
+    }
+  ]
+}

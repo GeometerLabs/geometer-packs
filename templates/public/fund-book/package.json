@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-fund-book",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Community & committee fund book on the Geometer Fees Go runtime: append-only contributions & bill-photo expense ledger, dual approval by 2 distinct committee approvers above limit (no self-approval), HMAC-SHA256 tamper-evident signed balance statements, STOP opt-out, never holds or moves money. Zero npm dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts --settings settings/gram-utsav-committee.example.json --tenant gram-utsav --reviewed-by builder"
+  }
+}

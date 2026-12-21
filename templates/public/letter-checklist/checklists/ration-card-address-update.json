@@ -1,0 +1,96 @@
+{
+  "id": "ration-card-address-update",
+  "version": "1.0.0",
+  "title": "Ration Card Address Update / Correction",
+  "titles": {
+    "en": "Ration Card Address Update / Correction",
+    "hi": "राशन कार्ड पता संशोधन / अद्यतन",
+    "kn": "ರೇಷನ್ ಕಾರ್ಡ್ ವಿಳಾಸ ತಿದ್ದುಪಡಿ / ನವೀಕರಣ",
+    "ml": "റേഷൻ കാർഡ് വിലാസം തിരുത്തൽ / പുതുക്കൽ"
+  },
+  "state": "Uttar Pradesh (Food & Civil Supplies — NFSA)",
+  "office": "District Supply Officer (DSO) / Tehsil Supply Inspector",
+  "offices": {
+    "en": "District Supply Officer (DSO) / Tehsil Supply Inspector",
+    "hi": "जिला पूर्ति अधिकारी (DSO) / तहसील पूर्ति निरीक्षक",
+    "kn": "ಜಿಲ್ಲಾ ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಅಧಿಕಾರಿ (DSO)",
+    "ml": "താലൂക്ക് സപ്ലൈ ഓഫീസർ (TSO) / സിവിൽ സപ്ലൈസ് ഓഫീസ്"
+  },
+  "source_url": "https://fcs.up.gov.in/",
+  "last_verified_date": "2026-12-01",
+  "keywords": [
+    "ration card",
+    "ration card address",
+    "ration card correction",
+    "nfsa address",
+    "राशन कार्ड पता",
+    "राशन कार्ड सुधार",
+    "ರೇಷನ್ ಕಾರ್ಡ್ ವಿಳಾಸ",
+    "റേഷൻ കാർഡ് വിലാസം"
+  ],
+  "required_docs": [
+    {
+      "id": "ration_card_copy",
+      "name": "Existing Ration Card Copy (with Ration Card Number)",
+      "names": {
+        "en": "Existing Ration Card Copy (with Ration Card Number)",
+        "hi": "वर्तमान राशन कार्ड की प्रति (राशन कार्ड संख्या सहित)",
+        "kn": "ಪ್ರಸ್ತುತ ರೇಷನ್ ಕಾರ್ಡ್ ಪ್ರತಿ (ಕಾರ್ಡ್ ಸಂಖ್ಯೆಯೊಂದಿಗೆ)",
+        "ml": "നിലവിലെ റേഷൻ കാർഡിന്റെ പകർപ്പ് (കാർഡ് നമ്പർ സഹിതം)"
+      },
+      "mandatory": true,
+      "notes": "Ensure all family member names and card number are clearly legible."
+    },
+    {
+      "id": "new_address_proof",
+      "name": "New Residence Address Proof (Updated Aadhaar / Electricity Bill / Rent Agreement / Gram Pradhan Residence Certificate)",
+      "names": {
+        "en": "New Residence Address Proof (Updated Aadhaar / Electricity Bill / Rent Agreement / Gram Pradhan Residence Certificate)",
+        "hi": "नए निवास पते का प्रमाण (अद्यतन आधार / बिजली बिल / किरायानामा / निवास प्रमाण पत्र)",
+        "kn": "ಹೊಸ ವಿಳಾಸದ ಪುರಾವೆ (ನವೀಕರಿಸಿದ ಆಧಾರ್ / ವಿದ್ಯುತ್ ಬಿಲ್ / ಬಾಡಿಗೆ ಒಪ್ಪಂದ)",
+        "ml": "പുതിയ വിലാസത്തിന്റെ രേഖ (പുതുക്കിയ ആധാർ / വൈദ്യുതി ബിൽ / വാടക കരാർ)"
+      },
+      "mandatory": true,
+      "notes": "Carry original and 1 self-attested copy."
+    },
+    {
+      "id": "head_id_proof",
+      "name": "Head of Family Identity Proof (Aadhaar Card)",
+      "names": {
+        "en": "Head of Family Identity Proof (Aadhaar Card)",
+        "hi": "परिवार के मुखिया का पहचान प्रमाण (आधार कार्ड)",
+        "kn": "ಕುಟುಂಬದ ಮುಖ್ಯಸ್ಥರ ಗುರುತಿನ ಚೀಟಿ (ಆಧಾರ್ ಕಾರ್ಡ್)",
+        "ml": "കുടുംബനാഥയുടെ/കുടുംബനാഥന്റെ തിരിച്ചറിയൽ രേഖ (ആധാർ കാർഡ്)"
+      },
+      "mandatory": true,
+      "notes": "Mobile number linked with Aadhaar may be required at CSC / Jan Seva Kendra."
+    }
+  ],
+  "required_fields": ["applicant_name", "ration_card_number", "old_address", "new_address", "phone"],
+  "letter_template": {
+    "subject": {
+      "en": "Application for Address Update in Ration Card {{ration_card_number}}",
+      "hi": "राशन कार्ड संख्या {{ration_card_number}} में पता संशोधन हेतु आवेदन",
+      "kn": "ರೇಷನ್ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ {{ration_card_number}} ರಲ್ಲಿ ವಿಳಾಸ ನವೀಕರಣಕ್ಕಾಗಿ ಅರ್ಜಿ",
+      "ml": "റേഷൻ കാർഡ് നമ്പർ {{ration_card_number}}-ൽ വിലാസം പുതുക്കുന്നതിനുള്ള അപേക്ഷ"
+    },
+    "salutation": {
+      "en": "Respected Supply Officer,",
+      "hi": "आदरणीय पूर्ति अधिकारी महोदय/महोदया,",
+      "kn": "ಗೌರವಾನ್ವಿತ ಆಹಾರ ಮತ್ತು ನಾಗರಿಕ ಸರಬರಾಜು ಅಧಿಕಾರಿಗಳೇ,",
+      "ml": "ബഹുമാനപ്പെട്ട സപ്ലൈ ഓഫീസർ അവർകൾക്ക്,"
+    },
+    "body": {
+      "en": "I, {{applicant_name}}, am the holder of Ration Card Number {{ration_card_number}}. My family has shifted residence and I request updating the registered address on our ration card as follows:\n\nPrevious Address: {{old_address}}\nNew Address: {{new_address}}\n\nSelf-attested copies of the supporting documents are enclosed:\n{{enclosed_docs}}\n\nKindly update the address in the NFSA ration card record for card number {{ration_card_number}} and issue an acknowledgement receipt.\n\nContact Phone: {{phone}}",
+      "hi": "मैं, {{applicant_name}}, राशन कार्ड संख्या {{ration_card_number}} का/की धारक हूँ। हमारे परिवार का निवास स्थान बदल गया है, अतः अनुरोध है कि राशन कार्ड में पता निम्नानुसार अद्यतन किया जाए:\n\nपुराना पता: {{old_address}}\nनया पता: {{new_address}}\n\nनिम्नलिखित स्व-सत्यापित दस्तावेज़ संलग्न हैं:\n{{enclosed_docs}}\n\nकृपया राशन कार्ड संख्या {{ration_card_number}} में नया पता दर्ज कर पावती रसीद प्रदान करने की कृपा करें।\n\nसंपर्क नंबर: {{phone}}",
+      "kn": "ನಾನು, {{applicant_name}}, ರೇಷನ್ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ {{ration_card_number}} ರ ಹೊಂದಾಣಿಕೆದಾರನಾಗಿದ್ದೇನೆ. ನಮ್ಮ ಕುಟುಂಬವು ಹೊಸ ವಿಳಾಸಕ್ಕೆ ಸ್ಥಳಾಂತರಗೊಂಡಿರುವುದರಿಂದ ವಿಳಾಸವನ್ನು ಈ ಕೆಳಗಿನಂತೆ ನವೀಕರಿಸಲು ವಿನಂತಿಸುತ್ತೇನೆ:\n\nಹಳೆಯ ವಿಳಾಸ: {{old_address}}\nಹೊಸ ವಿಳಾಸ: {{new_address}}\n\nಲಗತ್ತಿಸಲಾದ ದಾಖಲೆಗಳು:\n{{enclosed_docs}}\n\nದಯವಿಟ್ಟು ರೇಷನ್ ಕಾರ್ಡ್ ಸಂಖ್ಯೆ {{ration_card_number}} ರಲ್ಲಿ ವಿಳಾಸವನ್ನು ನವೀಕರಿಸಿ ಸ್ವೀಕೃತಿ ರಸೀದಿ ನೀಡಬೇಕಾಗಿ ವಿನಂತಿ.\n\nದೂರವಾಣಿ ಸಂಖ್ಯೆ: {{phone}}",
+      "ml": "ഞാൻ, {{applicant_name}}, റേഷൻ കാർഡ് നമ്പർ {{ration_card_number}}-ന്റെ ഉടമയാണ്. ഞങ്ങളുടെ കുടുംബം പുതിയ വിലാസത്തിലേക്ക് മാറിയതിനാൽ റേഷൻ കാർഡിലെ വിലാസം താഴെ പറയുന്ന പ്രകാരം പുതുക്കി നൽകണമെന്ന് അപേക്ഷിക്കുന്നു:\n\nപഴയ വിലാസം: {{old_address}}\nപുതിയ വിലാസം: {{new_address}}\n\nഇതിനോടൊപ്പം സമർപ്പിക്കുന്ന രേഖകൾ:\n{{enclosed_docs}}\n\nദയവായി റേഷൻ കാർഡ് നമ്പർ {{ration_card_number}}-ൽ പുതിയ വിലാസം ചേർത്ത് അക്നോളഡ്ജ്മെന്റ് രസീത് നൽകണമെന്ന് അഭ്യർത്ഥിക്കുന്നു.\n\nഫോൺ നമ്പർ: {{phone}}"
+    },
+    "closing": {
+      "en": "Yours faithfully,",
+      "hi": "भवदीय/भवदीया,",
+      "kn": "ತಮ್ಮ ವಿಶ್ವಾಸಿ,",
+      "ml": "വിശ്വസ്തതയോടെ,"
+    }
+  }
+}

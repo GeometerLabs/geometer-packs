@@ -1,0 +1,115 @@
+{
+  "id": "ncert-class10-electricity",
+  "kind": "ncert",
+  "title": "Electricity: Ohm's Law and Resistance",
+  "topicKeywords": ["electricity", "ohm's law", "ohms law", "resistance", "current", "voltage", "विद्युत"],
+  "gradeMin": 8,
+  "gradeMax": 12,
+  "sourceRef": "NCERT Science Class 10 Open Textbook, Chapter 11: Electricity",
+  "revisionDate": "2026-04-01",
+  "license": "NCERT Open Educational Resource",
+  "summary": "Ohm's Law states that at constant temperature, the electric current through a metallic conductor is directly proportional to the potential difference across its ends: V = I * R.",
+  "keyTerms": [
+    {
+      "term": "Ohm's Law",
+      "simpleMeaning": {
+        "en": "Relation V = I × R at constant temperature",
+        "hi": "स्थिर तापमान पर विभवांतर और धारा का संबंध: V = I × R",
+        "kn": "ಸ್ಥಿರ ತಾಪಮಾನದಲ್ಲಿ V = I × R ಸಂಬಂಧ",
+        "ml": "സ്ഥിരമായ താപനിലയിൽ V = I × R എന്ന ബന്ധം"
+      }
+    },
+    {
+      "term": "Resistance",
+      "simpleMeaning": {
+        "en": "Property of a conductor that opposes the flow of electric current (unit: ohm, Ω)",
+        "hi": "चालक का गुण जो विद्युत धारा के प्रवाह का विरोध करता है (इकाई: ohm, Ω)",
+        "kn": "ವಿದ್ಯುತ್ ಪ್ರವಾಹವನ್ನು ತಡೆಯುವ ವಾಹಕದ ಗುಣ (ಏಕಮಾನ: ohm, Ω)",
+        "ml": "വൈദ്യുതപ്രവാഹത്തെ എതിർക്കുന്ന ചാലകത്തിന്റെ ഗുണം (യൂണിറ്റ്: ohm, Ω)"
+      }
+    }
+  ],
+  "explanations": {
+    "en": {
+      "8-10": "According to Ohm's Law, if temperature stays constant, the Voltage (V) across a wire increases in direct proportion to the Current (I) flowing through it: V = I × R, where R is Resistance measured in ohms (Ω).",
+      "11-12": "For an ohmic conductor at constant temperature, potential difference V is proportional to current I (V = IR). Resistance R depends on material resistivity, length, and cross-sectional area."
+    },
+    "hi": {
+      "8-10": "Ohm's Law के अनुसार, स्थिर तापमान पर किसी तार के सिरों का Voltage (V) उसमें बहने वाली Current (I) के सीधे अनुक्रमानुपाती होता है: V = I × R, जहाँ R को Resistance कहते हैं और इसकी इकाई ohm (Ω) है।",
+      "11-12": "स्थिर ताप पर किसी ओमीय चालक के लिए V = IR लागू होता है। Resistance (R) चालक की लंबाई, अनुप्रस्थ काट के क्षेत्रफल और पदार्थ की प्रकृति पर निर्भर करता है।"
+    },
+    "kn": {
+      "8-10": "Ohm's Law ಪ್ರಕಾರ, ಸ್ಥಿರ ತಾಪಮಾನದಲ್ಲಿ ವಾಹಕದ Voltage (V) ಅದರಲ್ಲಿ ಹರಿಯುವ Current (I) ಗೆ ನೇರ ಅನುಪಾತದಲ್ಲಿರುತ್ತದೆ: V = I × R. ಇಲ್ಲಿ R ಎಂದರೆ Resistance (ಏಕಮಾನ: ohm, Ω).",
+      "11-12": "ಸ್ಥಿರ ತಾಪಮಾನದಲ್ಲಿ V = IR ಅನ್ವಯಿಸುತ್ತದೆ. Resistance (R) ವಾಹಕದ ಉದ್ದ, ಅಡ್ಡಕೊಯ್ತದ ವಿಸ್ತೀರ್ಣ ಮತ್ತು ವಸ್ತುವಿನ ಗುಣದ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ."
+    },
+    "ml": {
+      "8-10": "Ohm's Law പ്രകാരം, താപനില സ്ഥിരമായിരിക്കുമ്പോൾ ഒരു ചാലകത്തിലെ Voltage (V) അതിലൂടെ ഒഴുകുന്ന Current (I)-ന് നേർ അനുപാതത്തിലാണ്: V = I × R. ഇവിടെ R ആണ് Resistance (യൂണിറ്റ്: ohm, Ω).",
+      "11-12": "സ്ഥിരതാപനിലയിൽ V = IR ബാധകമാണ്. Resistance (R) ചാലകത്തിന്റെ നീളം, ഛേദതല വിസ്തീർണ്ണം, പദാർത്ഥത്തിന്റെ സ്വഭാവം എന്നിവയെ ആശ്രയിച്ചിരിക്കുന്നു."
+    }
+  },
+  "checkQuestions": [
+    {
+      "index": 1,
+      "prompt": {
+        "en": "Which formula represents Ohm's Law?",
+        "hi": "Ohm's Law का सही सूत्र कौन सा है?",
+        "kn": "Ohm's Law ಸೂಚಿಸುವ ಸರಿಯಾದ ಸೂತ್ರ ಯಾವುದು?",
+        "ml": "Ohm's Law കാണിക്കുന്ന ശരിയായ സൂത്രവാക്യം ഏതാണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "V = I × R", "hi": "V = I × R", "kn": "V = I × R", "ml": "V = I × R" } },
+        { "id": "B", "text": { "en": "V = I + R", "hi": "V = I + R", "kn": "V = I + R", "ml": "V = I + R" } },
+        { "id": "C", "text": { "en": "V = R - I", "hi": "V = R - I", "kn": "V = R - I", "ml": "V = R - I" } }
+      ],
+      "correctOption": "A",
+      "explanation": {
+        "en": "Ohm's Law states V = I × R (Voltage equals Current times Resistance).",
+        "hi": "Ohm's Law का सूत्र V = I × R है।",
+        "kn": "Ohm's Law ಸೂತ್ರ V = I × R ಆಗಿದೆ.",
+        "ml": "V = I × R എന്നതാണ് Ohm's Law സൂത്രവാക്യം."
+      }
+    },
+    {
+      "index": 2,
+      "prompt": {
+        "en": "What is the SI unit of Resistance?",
+        "hi": "Resistance की SI इकाई क्या है?",
+        "kn": "Resistance ನ SI ಏಕಮಾನ ಯಾವುದು?",
+        "ml": "Resistance-ന്റെ SI യൂണിറ്റ് എന്താണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Metre", "hi": "Metre", "kn": "Metre", "ml": "Metre" } },
+        { "id": "B", "text": { "en": "Ohm (Ω)", "hi": "Ohm (Ω)", "kn": "Ohm (Ω)", "ml": "Ohm (Ω)" } },
+        { "id": "C", "text": { "en": "Kilogram", "hi": "Kilogram", "kn": "Kilogram", "ml": "Kilogram" } }
+      ],
+      "correctOption": "B",
+      "explanation": {
+        "en": "Resistance is measured in ohms (Ω).",
+        "hi": "Resistance को ohm (Ω) में मापा जाता है।",
+        "kn": "Resistance ಅನ್ನು ohm (Ω) ನಲ್ಲಿ ಅಳೆಯಲಾಗುತ್ತದೆ.",
+        "ml": "Resistance അളക്കുന്നത് ohm (Ω) എന്ന യൂണിറ്റിലാണ്."
+      }
+    },
+    {
+      "index": 3,
+      "prompt": {
+        "en": "Ohm's Law applies directly to a metallic wire when which condition stays constant?",
+        "hi": "धातु के तार के लिए Ohm's Law तब लागू होता है जब क्या स्थिर रहे?",
+        "kn": "ಲೋಹದ ತಂತಿಗೆ Ohm's Law ಅನ್ವಯಿಸಲು ಯಾವುದು ಸ್ಥಿರವಾಗಿರಬೇಕು?",
+        "ml": "ലോഹക്കമ്പിയിൽ Ohm's Law ബാധകമാകാൻ എന്ത് സ്ഥിരമായിരിക്കണം?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Colour of the room", "hi": "कमरे का रंग", "kn": "ಕೊಠಡಿಯ ಬಣ್ಣ", "ml": "മുറിയുടെ നിറം" } },
+        { "id": "B", "text": { "en": "Time of day", "hi": "दिन का समय", "kn": "ದಿನದ ಸಮಯ", "ml": "ദിവസത്തിലെ സമയം" } },
+        { "id": "C", "text": { "en": "Temperature", "hi": "तापमान (Temperature)", "kn": "ತಾಪಮಾನ (Temperature)", "ml": "താപനില (Temperature)" } }
+      ],
+      "correctOption": "C",
+      "explanation": {
+        "en": "Temperature must remain constant because Resistance changes as a conductor heats up.",
+        "hi": "तापमान स्थिर रहना चाहिए क्योंकि गर्म होने पर Resistance बदलता है।",
+        "kn": "ತಾಪಮಾನ ಸ್ಥಿರವಾಗಿರಬೇಕು, ಏಕೆಂದರೆ ಬಿಸಿಯಾದಾಗ Resistance ಬದಲಾಗುತ್ತದೆ.",
+        "ml": "താപനില സ്ഥിരമായിരിക്കണം; ചൂടാകുമ്പോൾ Resistance മാറും."
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "study-explainer",
+  "setup": "builder",
+  "steps": ["service", "sources", "languages", "accounts", "consent", "checks"],
+  "accounts": ["whatsapp"],
+  "settingsExample": "settings/village-library.example.json",
+  "runtime": "go",
+  "program": "study"
+}

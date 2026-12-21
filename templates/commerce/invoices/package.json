@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-invoices",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Outstanding B2B invoice follow-up on the Geometer Fees Go runtime: daily owner-approved reminder batches, CSV intake with line-numbered errors, dispute hold, partial payments, verified-payment stop, STOP opt-out, and Guard-held overpayment refunds. Zero npm dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts --settings settings/sharma-electricals-b2b.example.json --tenant sharma-electricals --reviewed-by builder"
+  }
+}

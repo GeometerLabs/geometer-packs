@@ -1,0 +1,6274 @@
+[
+  {
+    "name": "fee_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। {{2}} की {{3}} की {{4}} की फीस {{5}} है, देय तारीख {{6}}। यहाँ भुगतान करें: {{7}} ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200",
+              "गुरुवार, 5 नवंबर",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. {{2}}'s {{3}} fee for {{4}} is {{5}}, due on {{6}}. Pay here: {{7}} Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "₹1,200",
+              "Thu 5 Nov",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} {{4}} ഫീസ് {{5}} ആണ്, അടയ്ക്കേണ്ട തീയതി {{6}}. ഇവിടെ അടയ്ക്കാം: {{7}} ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200",
+              "വ്യാഴം, 5 നവംബർ",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕ {{5}}, ಕೊನೆಯ ದಿನಾಂಕ {{6}}. ಇಲ್ಲಿ ಪಾವತಿಸಿ: {{7}} ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "ಗುರುವಾರ, 5 ನವೆಂಬರ್",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। {{2}} की {{3}} की {{4}} की फीस {{5}} तक देनी थी। {{6}} अभी बाकी है: {{7}} ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "गुरुवार, 5 नवंबर",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. {{2}}'s {{3}} fee for {{4}} was due on {{5}}. {{6}} is still to pay: {{7}} Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "Thu 5 Nov",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} {{4}} ഫീസ് {{5}}-ന് അടയ്ക്കേണ്ടതായിരുന്നു. {{6}} ഇനിയും അടയ്ക്കാനുണ്ട്: {{7}} ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "വ്യാഴം, 5 നവംബർ",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕವನ್ನು {{5}}ರಂದು ಪಾವತಿಸಬೇಕಿತ್ತು. {{6}} ಇನ್ನೂ ಬಾಕಿ ಇದೆ: {{7}} ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "ಗುರುವಾರ, 5 ನವೆಂಬರ್",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। {{2}} की {{3}} की {{4}} की फीस {{5}} तक देनी थी। {{6}} की देर की फीस जुड़ गई है, इसलिए {{7}} अभी बाकी है: {{8}} ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "गुरुवार, 5 नवंबर",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. {{2}}'s {{3}} fee for {{4}} was due on {{5}}. A late fee of {{6}} has been added, so {{7}} is still to pay: {{8}} Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "Thu 5 Nov",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} {{4}} ഫീസ് {{5}}-ന് അടയ്ക്കേണ്ടതായിരുന്നു. {{6}} വൈകിയ ഫീസ് ചേർത്തിട്ടുണ്ട്, അതിനാൽ {{7}} ഇനിയും അടയ്ക്കാനുണ്ട്: {{8}} ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "വ്യാഴം, 5 നവംബർ",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕವನ್ನು {{5}}ರಂದು ಪಾವತಿಸಬೇಕಿತ್ತು. {{6}} ತಡ ಶುಲ್ಕ ಸೇರಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ {{7}} ಇನ್ನೂ ಬಾಕಿ ಇದೆ: {{8}} ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "ಗುರುವಾರ, 5 ನವೆಂಬರ್",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_page",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। {{2}} की {{3}} की {{4}} की फीस {{5}} है, देय तारीख {{6}}। यहाँ भुगतान करें: {{7}} अपने बच्चों की फीस अपने निजी पेज पर देखें: {{8}} कृपया इसे किसी से साझा न करें। ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200",
+              "गुरुवार, 5 नवंबर",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_page",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. {{2}}'s {{3}} fee for {{4}} is {{5}}, due on {{6}}. Pay here: {{7}} See your children's fees on your private page: {{8}} Please do not share it. Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "₹1,200",
+              "Thu 5 Nov",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_page",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} {{4}} ഫീസ് {{5}} ആണ്, അടയ്ക്കേണ്ട തീയതി {{6}}. ഇവിടെ അടയ്ക്കാം: {{7}} നിങ്ങളുടെ കുട്ടികളുടെ ഫീസ് നിങ്ങളുടെ സ്വകാര്യ പേജിൽ കാണാം: {{8}} ദയവായി ഇത് ആരുമായും പങ്കുവയ്ക്കരുത്. ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200",
+              "വ്യാഴം, 5 നവംബർ",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_page",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕ {{5}}, ಕೊನೆಯ ದಿನಾಂಕ {{6}}. ಇಲ್ಲಿ ಪಾವತಿಸಿ: {{7}} ನಿಮ್ಮ ಮಕ್ಕಳ ಶುಲ್ಕವನ್ನು ನಿಮ್ಮ ಖಾಸಗಿ ಪುಟದಲ್ಲಿ ನೋಡಿ: {{8}} ದಯವಿಟ್ಟು ಇದನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "ಗುರುವಾರ, 5 ನವೆಂಬರ್",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_page",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। {{2}} की {{3}} की {{4}} की फीस {{5}} तक देनी थी। {{6}} अभी बाकी है: {{7}} अपने बच्चों की फीस अपने निजी पेज पर देखें: {{8}} कृपया इसे किसी से साझा न करें। ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "गुरुवार, 5 नवंबर",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_page",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. {{2}}'s {{3}} fee for {{4}} was due on {{5}}. {{6}} is still to pay: {{7}} See your children's fees on your private page: {{8}} Please do not share it. Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "Thu 5 Nov",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_page",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} {{4}} ഫീസ് {{5}}-ന് അടയ്ക്കേണ്ടതായിരുന്നു. {{6}} ഇനിയും അടയ്ക്കാനുണ്ട്: {{7}} നിങ്ങളുടെ കുട്ടികളുടെ ഫീസ് നിങ്ങളുടെ സ്വകാര്യ പേജിൽ കാണാം: {{8}} ദയവായി ഇത് ആരുമായും പങ്കുവയ്ക്കരുത്. ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "വ്യാഴം, 5 നവംബർ",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_page",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕವನ್ನು {{5}}ರಂದು ಪಾವತಿಸಬೇಕಿತ್ತು. {{6}} ಇನ್ನೂ ಬಾಕಿ ಇದೆ: {{7}} ನಿಮ್ಮ ಮಕ್ಕಳ ಶುಲ್ಕವನ್ನು ನಿಮ್ಮ ಖಾಸಗಿ ಪುಟದಲ್ಲಿ ನೋಡಿ: {{8}} ದಯವಿಟ್ಟು ಇದನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "ಗುರುವಾರ, 5 ನವೆಂಬರ್",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late_page",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। {{2}} की {{3}} की {{4}} की फीस {{5}} तक देनी थी। {{6}} की देर की फीस जुड़ गई है, इसलिए {{7}} अभी बाकी है: {{8}} अपने बच्चों की फीस अपने निजी पेज पर देखें: {{9}} कृपया इसे किसी से साझा न करें। ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "गुरुवार, 5 नवंबर",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late_page",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. {{2}}'s {{3}} fee for {{4}} was due on {{5}}. A late fee of {{6}} has been added, so {{7}} is still to pay: {{8}} See your children's fees on your private page: {{9}} Please do not share it. Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "Thu 5 Nov",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late_page",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} {{4}} ഫീസ് {{5}}-ന് അടയ്ക്കേണ്ടതായിരുന്നു. {{6}} വൈകിയ ഫീസ് ചേർത്തിട്ടുണ്ട്, അതിനാൽ {{7}} ഇനിയും അടയ്ക്കാനുണ്ട്: {{8}} നിങ്ങളുടെ കുട്ടികളുടെ ഫീസ് നിങ്ങളുടെ സ്വകാര്യ പേജിൽ കാണാം: {{9}} ദയവായി ഇത് ആരുമായും പങ്കുവയ്ക്കരുത്. ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "വ്യാഴം, 5 നവംബർ",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_overdue_late_page",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕವನ್ನು {{5}}ರಂದು ಪಾವತಿಸಬೇಕಿತ್ತು. {{6}} ತಡ ಶುಲ್ಕ ಸೇರಿಸಲಾಗಿದೆ, ಆದ್ದರಿಂದ {{7}} ಇನ್ನೂ ಬಾಕಿ ಇದೆ: {{8}} ನಿಮ್ಮ ಮಕ್ಕಳ ಶುಲ್ಕವನ್ನು ನಿಮ್ಮ ಖಾಸಗಿ ಪುಟದಲ್ಲಿ ನೋಡಿ: {{9}} ದಯವಿಟ್ಟು ಇದನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "ಗುರುವಾರ, 5 ನವೆಂಬರ್",
+              "₹100",
+              "₹1,200",
+              "https://rzp.io/i/example",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_page_link",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका निजी फीस पेज ({{1}}): {{2}} इसमें आपके बच्चों की फीस और भुगतान का तरीक़ा है। कृपया इसे किसी से साझा न करें। ये संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_page_link",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your private fees page at {{1}}: {{2}} It shows your children's fees and how to pay them. Please do not share it. Reply STOP if you do not want these messages.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_page_link",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ സ്വകാര്യ ഫീസ് പേജ് ({{1}}): {{2}} ഇതിൽ നിങ്ങളുടെ കുട്ടികളുടെ ഫീസും അടയ്ക്കേണ്ട വിധവും ഉണ്ട്. ദയവായി ഇത് ആരുമായും പങ്കുവയ്ക്കരുത്. ഈ സന്ദേശങ്ങൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_page_link",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ ಖಾಸಗಿ ಶುಲ್ಕ ಪುಟ ({{1}}): {{2}} ಇದರಲ್ಲಿ ನಿಮ್ಮ ಮಕ್ಕಳ ಶುಲ್ಕ ಮತ್ತು ಪಾವತಿಸುವ ವಿಧಾನ ಇದೆ. ದಯವಿಟ್ಟು ಇದನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ಸಂದೇಶಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। बाकी फीस: {{2}}। ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, कक्षा 8, नवंबर 2026: ₹1,200, देय तारीख गुरुवार, 5 नवंबर, यहाँ भुगतान करें: https://rzp.io/i/example | Anaya Sharma, कक्षा 8, अक्टूबर 2026: ₹1,200, देय तारीख सोमवार, 5 अक्टूबर, यहाँ भुगतान करें: https://rzp.io/i/example2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. Open fees: {{2}}. Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, class 8, Nov 2026: ₹1,200, due Thu 5 Nov, pay here: https://rzp.io/i/example | Anaya Sharma, class 8, Oct 2026: ₹1,200, due Mon 5 Oct, pay here: https://rzp.io/i/example2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. അടയ്ക്കാനുള്ള ഫീസുകൾ: {{2}}. ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, എട്ടാം ക്ലാസ്, നവംബർ 2026: ₹1,200, അടയ്ക്കേണ്ട തീയതി വ്യാഴം, 5 നവംബർ, ഇവിടെ അടയ്ക്കാം: https://rzp.io/i/example | Anaya Sharma, എട്ടാം ക്ലാസ്, ഒക്ടോബർ 2026: ₹1,200, അടയ്ക്കേണ്ട തീയതി തിങ്കൾ, 5 ഒക്ടോബർ, ഇവിടെ അടയ്ക്കാം: https://rzp.io/i/example2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. ಬಾಕಿ ಶುಲ್ಕಗಳು: {{2}}. ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, 8ನೇ ತರಗತಿ, ನವೆಂಬರ್ 2026: ₹1,200, ಕೊನೆಯ ದಿನಾಂಕ ಗುರುವಾರ, 5 ನವೆಂಬರ್, ಇಲ್ಲಿ ಪಾವತಿಸಿ: https://rzp.io/i/example | Anaya Sharma, 8ನೇ ತರಗತಿ, ಅಕ್ಟೋಬರ್ 2026: ₹1,200, ಕೊನೆಯ ದಿನಾಂಕ ಸೋಮವಾರ, 5 ಅಕ್ಟೋಬರ್, ಇಲ್ಲಿ ಪಾವತಿಸಿ: https://rzp.io/i/example2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family_page",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "फीस की याद: {{1}}। बाकी फीस: {{2}}। आपका निजी फीस पेज सब दिखाता है: {{3}} कृपया इसे किसी से साझा न करें। ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, कक्षा 8, नवंबर 2026: ₹1,200, देय तारीख गुरुवार, 5 नवंबर, यहाँ भुगतान करें: https://rzp.io/i/example | Anaya Sharma, कक्षा 8, अक्टूबर 2026: ₹1,200, देय तारीख सोमवार, 5 अक्टूबर, यहाँ भुगतान करें: https://rzp.io/i/example2",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family_page",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Fee reminder from {{1}}. Open fees: {{2}}. Your private fees page shows them all: {{3}} Please do not share it. Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, class 8, Nov 2026: ₹1,200, due Thu 5 Nov, pay here: https://rzp.io/i/example | Anaya Sharma, class 8, Oct 2026: ₹1,200, due Mon 5 Oct, pay here: https://rzp.io/i/example2",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family_page",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഫീസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. അടയ്ക്കാനുള്ള ഫീസുകൾ: {{2}}. നിങ്ങളുടെ സ്വകാര്യ ഫീസ് പേജ് എല്ലാം കാണിക്കുന്നു: {{3}} ദയവായി ഇത് ആരുമായും പങ്കുവയ്ക്കരുത്. ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, എട്ടാം ക്ലാസ്, നവംബർ 2026: ₹1,200, അടയ്ക്കേണ്ട തീയതി വ്യാഴം, 5 നവംബർ, ഇവിടെ അടയ്ക്കാം: https://rzp.io/i/example | Anaya Sharma, എട്ടാം ക്ലാസ്, ഒക്ടോബർ 2026: ₹1,200, അടയ്ക്കേണ്ട തീയതി തിങ്കൾ, 5 ഒക്ടോബർ, ഇവിടെ അടയ്ക്കാം: https://rzp.io/i/example2",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_reminder_family_page",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಶುಲ್ಕದ ನೆನಪು: {{1}}. ಬಾಕಿ ಶುಲ್ಕಗಳು: {{2}}. ನಿಮ್ಮ ಖಾಸಗಿ ಶುಲ್ಕ ಪುಟ ಎಲ್ಲವನ್ನೂ ತೋರಿಸುತ್ತದೆ: {{3}} ದಯವಿಟ್ಟು ಇದನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma, 8ನೇ ತರಗತಿ, ನವೆಂಬರ್ 2026: ₹1,200, ಕೊನೆಯ ದಿನಾಂಕ ಗುರುವಾರ, 5 ನವೆಂಬರ್, ಇಲ್ಲಿ ಪಾವತಿಸಿ: https://rzp.io/i/example | Anaya Sharma, 8ನೇ ತರಗತಿ, ಅಕ್ಟೋಬರ್ 2026: ₹1,200, ಕೊನೆಯ ದಿನಾಂಕ ಸೋಮವಾರ, 5 ಅಕ್ಟೋಬರ್, ಇಲ್ಲಿ ಪಾವತಿಸಿ: https://rzp.io/i/example2",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_received",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "धन्यवाद! {{1}} को {{2}} की {{3}} की {{4}} की फीस के {{5}} मिल गए। अब कुछ बाकी नहीं है। आपकी रसीद संख्या {{6}} है।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_received",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Thank you! {{1}} has received {{2}} for {{3}}'s {{4}} fee for {{5}}. Nothing more is due. Your receipt number is {{6}}.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "₹1,200",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_received",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നന്ദി! {{1}}-ന്റെ {{2}} {{3}} ഫീസിന്റെ {{4}} {{5}}-ന് ലഭിച്ചു. ഇനി ഒന്നും അടയ്ക്കാനില്ല. നിങ്ങളുടെ രസീത് നമ്പർ {{6}} ആണ്.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200",
+              "Bright Tuition Centre",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_received",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಧನ್ಯವಾದ! {{1}} ಅವರ {{2}} {{3}} ಶುಲ್ಕದ {{4}} {{5}}-ಗೆ ಸಿಕ್ಕಿದೆ. ಇನ್ನೇನೂ ಬಾಕಿ ಇಲ್ಲ. ನಿಮ್ಮ ರಸೀದಿ ಸಂಖ್ಯೆ {{6}}.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "Bright Tuition Centre",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_part_received",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "धन्यवाद! {{1}} को {{2}} की {{3}} की {{4}} की फीस के {{5}} मिल गए। {{6}} अभी बाकी है। बाकी यहाँ भरें: {{7}} ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_part_received",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Thank you! {{1}} has received {{2}} for {{3}}'s {{4}} fee for {{5}}. {{6}} is still to pay. Pay the rest here: {{7}} Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "₹1,200",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_part_received",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നന്ദി! {{1}}-ന്റെ {{2}} {{3}} ഫീസിന്റെ {{4}} {{5}}-ന് ലഭിച്ചു. {{6}} ഇനിയും അടയ്ക്കാനുണ്ട്. ബാക്കി ഇവിടെ അടയ്ക്കാം: {{7}} ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_part_received",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಧನ್ಯವಾದ! {{1}} ಅವರ {{2}} {{3}} ಶುಲ್ಕದ {{4}} {{5}}-ಗೆ ಸಿಕ್ಕಿದೆ. {{6}} ಇನ್ನೂ ಬಾಕಿ ಇದೆ. ಉಳಿದದ್ದನ್ನು ಇಲ್ಲಿ ಪಾವತಿಸಿ: {{7}} ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_asks",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी चाहिए: {{1}} ने {{2}} की {{3}} की {{4}} की फीस से {{5}} कम करने को कहा है। फीस {{6}} है और अभी {{7}} भरने हैं। \"approve {{8}}\" या \"deny {{9}}\" लिखकर जवाब दें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹100",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_asks",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Approval needed: {{1}} asks to take {{2}} off {{3}}'s {{4}} fee for {{5}}. The fee is {{6}} and {{7}} is to pay now. Reply \"approve {{8}}\" or \"deny {{9}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹100",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_asks",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതി വേണം: {{1}} {{2}}-ന്റെ {{3}} {{4}} ഫീസിൽ നിന്ന് {{5}} കുറയ്ക്കാൻ ആവശ്യപ്പെടുന്നു. ഫീസ് {{6}} ആണ്, ഇപ്പോൾ {{7}} അടയ്ക്കാനുണ്ട്. \"approve {{8}}\" അല്ലെങ്കിൽ \"deny {{9}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹100",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_asks",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅನುಮತಿ ಬೇಕು: {{1}} ಅವರು {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕದಿಂದ {{5}} ಕಡಿಮೆ ಮಾಡಲು ಕೇಳಿದ್ದಾರೆ. ಶುಲ್ಕ {{6}}, ಈಗ {{7}} ಪಾವತಿಸಬೇಕು. \"approve {{8}}\" ಅಥವಾ \"deny {{9}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹100",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_done",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपकी {{1}} की सीमा के अंदर हो गया: {{2}} की {{3}} की {{4}} की फीस से {{5}} कम किए ({{6}})। अब {{7}} भरने हैं।",
+        "example": {
+          "body_text": [
+            [
+              "₹100",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹100",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_done",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Done within your {{1}} limit: {{2}} taken off {{3}}'s {{4}} fee for {{5}} ({{6}}). {{7}} is now to pay.",
+        "example": {
+          "body_text": [
+            [
+              "₹100",
+              "₹100",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_done",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പരിധിക്കുള്ളിൽ ചെയ്തു: {{2}}-ന്റെ {{3}} {{4}} ഫീസിൽ നിന്ന് {{5}} കുറച്ചു ({{6}}). ഇനി {{7}} അടയ്ക്കണം.",
+        "example": {
+          "body_text": [
+            [
+              "₹100",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹100",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_waiver_done",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಮಿತಿಯೊಳಗೆ ಮಾಡಲಾಗಿದೆ: {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕದಿಂದ {{5}} ಕಡಿಮೆ ಮಾಡಲಾಗಿದೆ ({{6}}). ಈಗ {{7}} ಪಾವತಿಸಬೇಕು.",
+        "example": {
+          "body_text": [
+            [
+              "₹100",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹100",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_asks",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी चाहिए: {{1}} ने {{2}} की {{3}} की {{4}} की फीस के भरे {{5}} में से {{6}} वापस माँगे हैं। \"approve {{7}}\" या \"deny {{8}}\" लिखकर जवाब दें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_asks",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Approval needed: {{1}} asks for {{2}} back of the {{3}} paid for {{4}}'s {{5}} fee for {{6}}. Reply \"approve {{7}}\" or \"deny {{8}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200",
+              "₹1,200",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_asks",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതി വേണം: {{1}} {{2}}-ന്റെ {{3}} {{4}} ഫീസായി അടച്ച {{5}}-ൽ നിന്ന് {{6}} തിരികെ ചോദിക്കുന്നു. \"approve {{7}}\" അല്ലെങ്കിൽ \"deny {{8}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_asks",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅನುಮತಿ ಬೇಕು: {{1}} ಅವರು {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕವಾಗಿ ಪಾವತಿಸಿದ {{5}}ರಲ್ಲಿ {{6}} ಹಿಂತಿರುಗಿ ಕೇಳಿದ್ದಾರೆ. \"approve {{7}}\" ಅಥವಾ \"deny {{8}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_asked",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "अभिभावक {{1}} ने {{2}} की {{3}} की {{4}} की फीस ({{5}}) पर छूट माँगी, पर कितनी यह नहीं बताया। कृपया उन्हें संदेश भेजें। कुछ बदला नहीं गया।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_asked",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Parent {{1}} asked for a discount on {{2}}'s {{3}} fee for {{4}} ({{5}}) without saying how much. Please message them. Nothing was changed.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_asked",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രക്ഷിതാവ് {{1}} {{2}}-ന്റെ {{3}} {{4}} ഫീസിൽ ({{5}}) ഇളവ് ചോദിച്ചു, എത്രയെന്ന് പറഞ്ഞില്ല. ദയവായി അവർക്ക് സന്ദേശം അയയ്ക്കൂ. ഒന്നും മാറ്റിയിട്ടില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_asked",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೋಷಕರು {{1}} ಅವರು {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕದ ({{5}}) ಮೇಲೆ ರಿಯಾಯಿತಿ ಕೇಳಿದ್ದಾರೆ, ಎಷ್ಟು ಎಂದು ಹೇಳಿಲ್ಲ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ. ಏನನ್ನೂ ಬದಲಾಯಿಸಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_claimed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "अभिभावक {{1}} कहते हैं कि उन्होंने {{2}} की {{3}} की {{4}} की फीस ({{5}}) भर दी है, पर भुगतान रिकॉर्ड में {{6}} दिख रहे हैं। कृपया जाँचकर उन्हें संदेश भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "नवंबर 2026",
+              "₹1,200",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_claimed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Parent {{1}} says they paid {{2}}'s {{3}} fee for {{4}} ({{5}}), but the payment record shows {{6}}. Please check and message them.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "class 8",
+              "Nov 2026",
+              "₹1,200",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_claimed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രക്ഷിതാവ് {{1}} {{2}}-ന്റെ {{3}} {{4}} ഫീസ് ({{5}}) അടച്ചു എന്ന് പറയുന്നു, പക്ഷേ പേയ്മെന്റ് രേഖയിൽ {{6}} മാത്രമാണ് കാണുന്നത്. ദയവായി പരിശോധിച്ച് അവർക്ക് സന്ദേശം അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "നവംബർ 2026",
+              "₹1,200",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_claimed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೋಷಕರು {{1}} ಅವರು {{2}} ಅವರ {{3}} {{4}} ಶುಲ್ಕ ({{5}}) ಪಾವತಿಸಿದ್ದೇನೆ ಎನ್ನುತ್ತಾರೆ, ಆದರೆ ಪಾವತಿ ದಾಖಲೆಯಲ್ಲಿ {{6}} ಮಾತ್ರ ಕಾಣಿಸುತ್ತಿದೆ. ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_overpaid",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "अभिभावक {{1}} ने {{2}} की {{3}} की फीस से ज़्यादा भर दिया। फालतू {{4}} लौटाए जा रहे हैं।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "नवंबर 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_overpaid",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Parent {{1}} paid more than was due for {{2}}'s fee for {{3}}. The extra {{4}} is being refunded.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "Nov 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_overpaid",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രക്ഷിതാവ് {{1}} {{2}}-ന്റെ {{3}} ഫീസിനേക്കാൾ കൂടുതൽ അടച്ചു. അധികമായ {{4}} തിരികെ നൽകുന്നു.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "നവംബർ 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_overpaid",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೋಷಕರು {{1}} ಅವರು {{2}} ಅವರ {{3}} ಶುಲ್ಕಕ್ಕಿಂತ ಹೆಚ್ಚು ಪಾವತಿಸಿದ್ದಾರೆ. ಹೆಚ್ಚುವರಿ {{4}} ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_link_failed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भुगतान लिंक नहीं बन पाया: {{1}} की {{2}} की फीस ({{3}}), इसलिए अभिभावक को लिंक नहीं भेजा गया। अगले याद दिलाने वाले संदेश पर, या अभिभावक के फिर पूछने पर, लिंक दोबारा बनाने की कोशिश होगी। अगर ऐसा बार-बार हो, तो अपना पेमेंट अकाउंट देखें या आपका एजेंट सेट करने वाले व्यक्ति को बताएँ।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "नवंबर 2026",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_link_failed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Could not make the payment link for {{1}}'s fee for {{2}} ({{3}}), so the parent has not been sent it. It is tried again at the next reminder, or when the parent asks again. If this keeps happening, check your payment account or tell the person who set up your agent.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Nov 2026",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_link_failed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പേയ്മെന്റ് ലിങ്ക് ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല: {{1}}-ന്റെ {{2}} ഫീസ് ({{3}}), അതിനാൽ രക്ഷിതാവിന് ലിങ്ക് അയച്ചിട്ടില്ല. അടുത്ത ഓർമ്മപ്പെടുത്തലിലോ രക്ഷിതാവ് വീണ്ടും ചോദിക്കുമ്പോഴോ വീണ്ടും ശ്രമിക്കും. ഇത് ആവർത്തിച്ചാൽ, നിങ്ങളുടെ പേയ്മെന്റ് അക്കൗണ്ട് പരിശോധിക്കൂ, അല്ലെങ്കിൽ നിങ്ങളുടെ ഏജന്റ് സജ്ജമാക്കിയ ആളെ അറിയിക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "നവംബർ 2026",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_link_failed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪಾವತಿ ಲಿಂಕ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ: {{1}} ಅವರ {{2}} ಶುಲ್ಕ ({{3}}), ಆದ್ದರಿಂದ ಪೋಷಕರಿಗೆ ಲಿಂಕ್ ಕಳುಹಿಸಿಲ್ಲ. ಮುಂದಿನ ನೆನಪಿನ ಸಂದೇಶದಲ್ಲಿ ಅಥವಾ ಪೋಷಕರು ಮತ್ತೆ ಕೇಳಿದಾಗ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲಾಗುತ್ತದೆ. ಇದು ಮತ್ತೆ ಮತ್ತೆ ಆದರೆ, ನಿಮ್ಮ ಪಾವತಿ ಖಾತೆಯನ್ನು ಪರಿಶೀಲಿಸಿ ಅಥವಾ ನಿಮ್ಮ ಏಜೆಂಟ್ ಅನ್ನು ಸಿದ್ಧಪಡಿಸಿದವರಿಗೆ ತಿಳಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "ನವೆಂಬರ್ 2026",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_message_held",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: {{1}} को जाने वाला एक संदेश रोक दिया गया क्योंकि वह फीस के रिकॉर्ड से मेल नहीं खाता था। कुछ भेजा नहीं गया।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_message_held",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A message to {{1}} was held back because it did not match the fee record. Nothing was sent.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_message_held",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ശ്രദ്ധിക്കുക: {{1}}-ന് അയയ്ക്കേണ്ടിയിരുന്ന ഒരു സന്ദേശം ഫീസ് രേഖയുമായി പൊരുത്തപ്പെടാത്തതിനാൽ തടഞ്ഞുവച്ചു. ഒന്നും അയച്ചിട്ടില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_message_held",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರಿಗೆ ಹೋಗಬೇಕಿದ್ದ ಒಂದು ಸಂದೇಶ ಶುಲ್ಕದ ದಾಖಲೆಗೆ ಹೊಂದಿಕೆಯಾಗದ ಕಾರಣ ತಡೆಹಿಡಿಯಲಾಗಿದೆ. ಏನನ್ನೂ ಕಳುಹಿಸಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_wants_you",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "अभिभावक {{1}} आपसे बात करना चाहते हैं। कृपया उन्हें संदेश भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_wants_you",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Parent {{1}} would like to talk to you. Please message them.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_wants_you",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രക്ഷിതാവ് {{1}} നിങ്ങളോട് സംസാരിക്കാൻ ആഗ്രഹിക്കുന്നു. ദയവായി അവർക്ക് സന്ദേശം അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_wants_you",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೋಷಕರು {{1}} ಅವರು ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ಬಯಸುತ್ತಾರೆ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "अभिभावक {{1}} ने STOP भेजा है। अब उन्हें कोई संदेश नहीं जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Parent {{1}} sent STOP. No more messages will go to them.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രക്ഷിതാവ് {{1}} STOP അയച്ചു. ഇനി അവർക്ക് സന്ദേശങ്ങൾ അയയ്ക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_parent_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೋಷಕರು {{1}} ಅವರು STOP ಕಳುಹಿಸಿದ್ದಾರೆ. ಇನ್ನು ಅವರಿಗೆ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_request",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी चाहिए: {{1}} ({{2}}, {{3}}) को {{4}} का रिफंड। {{5}} घंटे के अंदर \"approve {{6}}\" या \"deny {{7}}\" लिखकर जवाब दें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "नवंबर 2026",
+              "₹1,200",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_request",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Approval needed: refund {{1}} for {{2}} ({{3}}, {{4}}). Reply \"approve {{5}}\" or \"deny {{6}}\" within {{7}} hours.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "+919811111111",
+              "Aarav Sharma",
+              "Nov 2026",
+              "K7M2QX",
+              "K7M2QX",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_request",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതി വേണം: {{1}} ({{2}}, {{3}}) എന്നവർക്ക് {{4}} റീഫണ്ട്. {{5}} മണിക്കൂറിനുള്ളിൽ \"approve {{6}}\" അല്ലെങ്കിൽ \"deny {{7}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "നവംബർ 2026",
+              "₹1,200",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_request",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅನುಮತಿ ಬೇಕು: {{1}} ({{2}}, {{3}}) ಅವರಿಗೆ {{4}} ರೀಫಂಡ್. {{5}} ಗಂಟೆಯೊಳಗೆ \"approve {{6}}\" ಅಥವಾ \"deny {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "ನವೆಂಬರ್ 2026",
+              "₹1,200",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_refund_settled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रिफंड हो गया: {{1}} को {{2}}। आपका एजेंट सेट करने वाले व्यक्ति ने इसे जाँचकर पूरा हुआ दर्ज किया है, इसलिए यह दोबारा नहीं भेजा जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_refund_settled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund done: {{1}} for {{2}}. The person who set up your agent checked it and marked it as made, so it is not sent a second time.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_refund_settled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "റീഫണ്ട് പൂർത്തിയായി: {{1}}-ന്റെ {{2}}. നിങ്ങളുടെ ഏജന്റ് സജ്ജമാക്കിയ ആൾ ഇത് പരിശോധിച്ച് നടന്നതായി രേഖപ്പെടുത്തി, അതിനാൽ ഇത് വീണ്ടും അയയ്ക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_refund_settled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ರೀಫಂಡ್ ಆಗಿದೆ: {{1}} ಅವರ {{2}}. ನಿಮ್ಮ ಏಜೆಂಟ್ ಅನ್ನು ಸಿದ್ಧಪಡಿಸಿದವರು ಇದನ್ನು ಪರಿಶೀಲಿಸಿ ಆಗಿದೆ ಎಂದು ದಾಖಲಿಸಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಇದನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_closed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} के {{2}} के रिफंड को दूसरों ने मंज़ूरी दे दी है, इसलिए अब आपके जवाब की ज़रूरत नहीं है। धन्यवाद।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_closed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The {{1}} refund for {{2}} has been approved by the others, so your answer is no longer needed. Thank you.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_closed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ {{2}} റീഫണ്ടിന് മറ്റുള്ളവർ അനുമതി നൽകി, അതിനാൽ ഇനി നിങ്ങളുടെ മറുപടി ആവശ്യമില്ല. നന്ദി.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_closed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}} ಅವರ {{2}} ರೀಫಂಡ್‌ಗೆ ಇತರರು ಅನುಮತಿ ನೀಡಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಈಗ ನಿಮ್ಮ ಉತ್ತರ ಬೇಕಿಲ್ಲ. ಧನ್ಯವಾದ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_refused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} के {{2}} के रिफंड को मंज़ूरी देने वालों में से एक ने मना कर दिया है, इसलिए यह नहीं भेजा जाएगा, और उन्हें बता दिया जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_refused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The {{1}} refund for {{2}} was refused by one of the people who approve refunds, so it will not be sent, and they will be told.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_refused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ {{2}} റീഫണ്ട് അനുമതി നൽകുന്നവരിൽ ഒരാൾ നിരസിച്ചു, അതിനാൽ ഇത് അയയ്ക്കില്ല, അവരെ അറിയിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_approval_refused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}} ಅವರ {{2}} ರೀಫಂಡ್ ಅನ್ನು ಅನುಮತಿ ನೀಡುವವರಲ್ಲಿ ಒಬ್ಬರು ನಿರಾಕರಿಸಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಇದನ್ನು ಕಳುಹಿಸುವುದಿಲ್ಲ, ಅವರಿಗೆ ತಿಳಿಸಲಾಗುವುದು.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_check",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "जाँचने के लिए UPI भुगतान: अभिभावक {{1}} से {{2}} की {{3}} की फीस ({{4}}) के {{5}} माँगे गए हैं। जब यह आपके UPI ऐप में दिखे, तो \"मिल गया\" दबाएँ या \"received {{6}}\" लिखकर भेजें। अगर कोई और रकम आई है, तो \"received {{7}}\" के बाद रकम लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "नवंबर 2026",
+              "f-3",
+              "₹1,200",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_check",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "UPI payment to check: parent {{1}} has been asked for {{2}} for {{3}}'s {{4}} fee (fee {{5}}). When it shows in your UPI app, tap Received or reply \"received {{6}}\". If a different amount came, reply \"received {{7}}\" and the amount.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹1,200",
+              "Aarav Sharma",
+              "Nov 2026",
+              "f-3",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_check",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പരിശോധിക്കാനുള്ള UPI പണമടവ്: രക്ഷിതാവ് {{1}}-നോട് {{2}}-ന്റെ {{3}} ഫീസിനായി ({{4}}) {{5}} ചോദിച്ചിട്ടുണ്ട്. നിങ്ങളുടെ UPI ആപ്പിൽ കാണുമ്പോൾ \"കിട്ടി\" അമർത്തുക, അല്ലെങ്കിൽ \"received {{6}}\" എന്ന് മറുപടി അയക്കുക. മറ്റൊരു തുക ആണ് വന്നതെങ്കിൽ \"received {{7}}\" എന്നതിന് ശേഷം തുക എഴുതുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "നവംബർ 2026",
+              "f-3",
+              "₹1,200",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_check",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪರಿಶೀಲಿಸಬೇಕಾದ UPI ಪಾವತಿ: ಪೋಷಕರು {{1}} ಅವರಿಗೆ {{2}} ಅವರ {{3}} ಶುಲ್ಕಕ್ಕಾಗಿ ({{4}}) {{5}} ಕೇಳಲಾಗಿದೆ. ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಂಡಾಗ \"ಬಂದಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"received {{6}}\" ಎಂದು ಉತ್ತರಿಸಿ. ಬೇರೆ ಮೊತ್ತ ಬಂದಿದ್ದರೆ \"received {{7}}\" ನಂತರ ಮೊತ್ತ ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "ನವೆಂಬರ್ 2026",
+              "f-3",
+              "₹1,200",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_parent_says_paid",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "अभिभावक {{1}} कह रहे हैं कि उन्होंने {{2}} की {{3}} की फीस ({{4}}) भर दी है। स्क्रीनशॉट सबूत नहीं है: अपना UPI ऐप देखें। पैसे दिखें तो \"मिल गया\" दबाएँ या \"received {{5}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "नवंबर 2026",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_parent_says_paid",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Parent {{1}} says they have paid {{2}}'s {{3}} fee (fee {{4}}). A screenshot is not proof: check your UPI app. When it is there, tap Received or reply \"received {{5}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "Nov 2026",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_parent_says_paid",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രക്ഷിതാവ് {{1}} പറയുന്നു: {{2}}-ന്റെ {{3}} ഫീസ് ({{4}}) അടച്ചു. സ്ക്രീൻഷോട്ട് തെളിവല്ല: നിങ്ങളുടെ UPI ആപ്പ് നോക്കുക. പണം ഉണ്ടെങ്കിൽ \"കിട്ടി\" അമർത്തുക, അല്ലെങ്കിൽ \"received {{5}}\" എന്ന് മറുപടി അയക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "നവംബർ 2026",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_parent_says_paid",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೋಷಕರು {{1}} ಹೇಳುತ್ತಿದ್ದಾರೆ: {{2}} ಅವರ {{3}} ಶುಲ್ಕ ({{4}}) ಪಾವತಿಸಿದ್ದೇವೆ. ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪುರಾವೆ ಅಲ್ಲ: ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ. ಹಣ ಇದ್ದರೆ \"ಬಂದಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"received {{5}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "Aarav Sharma",
+              "ನವೆಂಬರ್ 2026",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_to_account",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "वापस भेजना है: {{1}}, उस खाते में जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ (अभिभावक {{5}}, फीस {{6}})। अपने UPI ऐप में वह भुगतान ढूँढें और उसी खाते में वापस भेजें। एजेंट कभी पैसे नहीं भेजता। भेजने के बाद \"रिफंड भेज दिया\" दबाएँ या \"refunded {{7}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "मंगलवार, 3 नवंबर",
+              "₹1,200",
+              "f-3.1",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_to_account",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund to send: {{1}} back to the account that paid you {{2}} on {{3}} with the note {{4}} (parent {{5}}, fee {{6}}). Find that payment in your UPI app and send it back to that account. The agent never sends money. When you have sent it, tap Refund sent or reply \"refunded {{7}}\".",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "₹1,200",
+              "Tue 3 Nov",
+              "f-3.1",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_to_account",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "തിരികെ അയക്കേണ്ടത്: {{1}}, {{2}} തീയതിയിൽ {{3}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{4}} അയച്ച അക്കൗണ്ടിലേക്ക് (രക്ഷിതാവ് {{5}}, ഫീസ് {{6}}). നിങ്ങളുടെ UPI ആപ്പിൽ ആ പേയ്മെന്റ് കണ്ടെത്തി അതേ അക്കൗണ്ടിലേക്ക് തിരികെ അയക്കുക. ഏജന്റ് ഒരിക്കലും പണം അയക്കില്ല. അയച്ച ശേഷം \"റീഫണ്ട് അയച്ചു\" അമർത്തുക, അല്ലെങ്കിൽ \"refunded {{7}}\" എന്ന് മറുപടി അയക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "ചൊവ്വ, 3 നവംബർ",
+              "f-3.1",
+              "₹1,200",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_to_account",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮರಳಿ ಕಳುಹಿಸಬೇಕು: {{1}}, {{2}} ರಂದು {{3}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{4}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ (ಪೋಷಕರು {{5}}, ಶುಲ್ಕ {{6}}). ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಆ ಪಾವತಿಯನ್ನು ಹುಡುಕಿ ಅದೇ ಖಾತೆಗೆ ಮರಳಿ ಕಳುಹಿಸಿ. ಏಜೆಂಟ್ ಎಂದಿಗೂ ಹಣ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಕಳುಹಿಸಿದ ನಂತರ \"ರೀಫಂಡ್ ಕಳುಹಿಸಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"refunded {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "f-3.1",
+              "₹1,200",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_account_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "याद दिलाना: {{1}} अभी भी उस खाते में वापस भेजना है जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ (अभिभावक {{5}}, फीस {{6}})। UPI से भेजने के बाद \"रिफंड भेज दिया\" दबाएँ या \"refunded {{7}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "मंगलवार, 3 नवंबर",
+              "₹1,200",
+              "f-3.1",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_account_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder: {{1}} is still owed back to the account that paid you {{2}} on {{3}} with the note {{4}} (parent {{5}}, fee {{6}}). When you have sent it by UPI, tap Refund sent or reply \"refunded {{7}}\".",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "₹1,200",
+              "Tue 3 Nov",
+              "f-3.1",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_account_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർമ്മപ്പെടുത്തൽ: {{1}} തീയതിയിൽ {{2}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{3}} അയച്ച അക്കൗണ്ടിലേക്ക് {{4}} ഇനിയും തിരികെ നൽകാനുണ്ട് (രക്ഷിതാവ് {{5}}, ഫീസ് {{6}}). UPI വഴി അയച്ച ശേഷം \"റീഫണ്ട് അയച്ചു\" അമർത്തുക, അല്ലെങ്കിൽ \"refunded {{7}}\" എന്ന് മറുപടി അയക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "ചൊവ്വ, 3 നവംബർ",
+              "f-3.1",
+              "₹1,200",
+              "₹1,200",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_upi_refund_account_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೆನಪಿಸುವುದು: {{1}} ರಂದು {{2}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{3}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ {{4}} ಇನ್ನೂ ಮರಳಿ ಕೊಡಬೇಕಿದೆ (ಪೋಷಕರು {{5}}, ಶುಲ್ಕ {{6}}). UPI ಮೂಲಕ ಕಳುಹಿಸಿದ ನಂತರ \"ರೀಫಂಡ್ ಕಳುಹಿಸಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"refunded {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "f-3.1",
+              "₹1,200",
+              "₹1,200",
+              "+919811111111",
+              "f-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_asked_elsewhere",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "कोई {{1}} से फीस {{2}} के बारे में पूछ रहा है (अभिभावक {{3}})। मदद करने से पहले जाँच लें।",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_asked_elsewhere",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Someone at {{1}} asks about fee {{2}} (parent {{3}}). Check before you help.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_asked_elsewhere",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒരാൾ {{1}} എന്ന നമ്പറിൽ നിന്ന് ഫീസ് {{2}} നെക്കുറിച്ച് ചോദിക്കുന്നു (രക്ഷിതാവ് {{3}}). സഹായിക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_asked_elsewhere",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಯಾರೋ {{1}} ನಂಬರ್‌ನಿಂದ ಶುಲ್ಕ {{2}} ಬಗ್ಗೆ ಕೇಳುತ್ತಿದ್ದಾರೆ (ಪೋಷಕರು {{3}}). ಸಹಾಯ ಮಾಡುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_coming",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक {{1}} की फीस के {{2}} UPI से आपको वापस भेजेंगे। जब वे इसे भेजा हुआ दर्ज करेंगे, मैं आपको संदेश भेजूँगा।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_coming",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner will send {{1}} back to you by UPI for {{2}}'s fee. I'll message you when they mark it sent.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_coming",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉടമ {{1}}-ന്റെ ഫീസിൽ നിന്ന് {{2}} UPI വഴി നിങ്ങൾക്ക് തിരികെ അയക്കും. അയച്ചതായി ഉടമ രേഖപ്പെടുത്തുമ്പോൾ ഞാൻ സന്ദേശം അയക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_coming",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮಾಲೀಕರು {{1}} ಅವರ ಶುಲ್ಕದ {{2}} ಅನ್ನು UPI ಮೂಲಕ ನಿಮಗೆ ಮರಳಿ ಕಳುಹಿಸುತ್ತಾರೆ. ಕಳುಹಿಸಿದೆ ಎಂದು ಅವರು ದಾಖಲಿಸಿದಾಗ ನಾನು ನಿಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_marked_sent",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने {{1}} की फीस ({{2}}) का आपका {{3}} रिफंड UPI से भेजा हुआ दर्ज किया है। कृपया अपना UPI ऐप देखें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "f-3",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_marked_sent",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner has marked your {{1}} refund for {{2}}'s fee ({{3}}) as sent by UPI. Please check your UPI app.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Aarav Sharma",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_marked_sent",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉടമ {{1}}-ന്റെ ഫീസിന്റെ ({{2}}) നിങ്ങളുടെ {{3}} റീഫണ്ട് UPI വഴി അയച്ചതായി രേഖപ്പെടുത്തി. ദയവായി നിങ്ങളുടെ UPI ആപ്പ് നോക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "f-3",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_upi_refund_marked_sent",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮಾಲೀಕರು {{1}} ಅವರ ಶುಲ್ಕದ ({{2}}) ನಿಮ್ಮ {{3}} ರೀಫಂಡ್ ಅನ್ನು UPI ಮೂಲಕ ಕಳುಹಿಸಲಾಗಿದೆ ಎಂದು ದಾಖಲಿಸಿದ್ದಾರೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "f-3",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके {{1}} के रिफंड की पुष्टि हो गई है। यह आपको वापस भेजा जा रहा है।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} refund is confirmed and is on its way back to you.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} റീഫണ്ട് ഉറപ്പായി. അത് തിരികെ വരുന്നുണ്ട്.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ರೀಫಂಡ್ ಖಚಿತವಾಗಿದೆ. ಅದು ಮರಳಿ ಬರುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_done",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके {{1}} आपको लौटाए जा रहे हैं।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_done",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} is being refunded to you.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_done",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങൾക്ക് {{1}} തിരികെ നൽകുന്നു.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_done",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮಗೆ {{1}} ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_pending",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक जल्दी ही आपके {{1}} के रिफंड की पुष्टि करेंगे।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_pending",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner will confirm your {{1}} refund shortly.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_pending",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} റീഫണ്ട് ഉടമ ഉടൻ സ്ഥിരീകരിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_pending",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ರೀಫಂಡ್ ಅನ್ನು ಮಾಲೀಕರು ಶೀಘ್ರದಲ್ಲೇ ದೃಢೀಕರಿಸುತ್ತಾರೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_approved",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने आपका रिफंड मंज़ूर कर दिया है। {{1}} रास्ते में हैं।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_approved",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner approved your refund. {{1}} is on its way.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_approved",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉടമ നിങ്ങളുടെ റീഫണ്ട് അംഗീകരിച്ചു. {{1}} വഴിയിലാണ്.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_approved",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮಾಲೀಕರು ನಿಮ್ಮ ರೀಫಂಡ್ ಅನ್ನು ಒಪ್ಪಿದ್ದಾರೆ. {{1}} ದಾರಿಯಲ್ಲಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_denied",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने इस भुगतान को वापस न करने का फ़ैसला किया है।",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_denied",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner has decided not to refund this payment.",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_denied",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഈ പേയ്മെന്റ് തിരികെ നൽകേണ്ടതില്ലെന്ന് ഉടമ തീരുമാനിച്ചു.",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_denied",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಈ ಪಾವತಿಯನ್ನು ಹಿಂತಿರುಗಿಸದಿರಲು ಮಾಲೀಕರು ತೀರ್ಮಾನಿಸಿದ್ದಾರೆ.",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_expired",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने आपके {{1}} के रिफंड पर समय पर जवाब नहीं दिया, इसलिए वह नहीं भेजा गया। कृपया {{2}} से सीधे संपर्क करें।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_expired",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner did not answer in time about your {{1}} refund, so it has not been sent. Please contact {{2}} directly.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_expired",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} റീഫണ്ടിനെക്കുറിച്ച് ഉടമ സമയത്തിനുള്ളിൽ മറുപടി നൽകിയില്ല, അതിനാൽ അത് അയച്ചിട്ടില്ല. ദയവായി {{2}}-നെ നേരിട്ട് ബന്ധപ്പെടുക.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_refund_expired",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ರೀಫಂಡ್ ಬಗ್ಗೆ ಮಾಲೀಕರು ಸಮಯಕ್ಕೆ ಉತ್ತರಿಸಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಅದನ್ನು ಕಳುಹಿಸಿಲ್ಲ. ದಯವಿಟ್ಟು {{2}}-ನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_paused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} का ऑनलाइन फ़ीस भुगतान अभी रुका हुआ है। जमा हो चुकी फ़ीस और रिफंड पहले की तरह चलते रहेंगे। इस बारे में कृपया {{2}} से संपर्क करें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_paused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Notice: online fee payment for {{1}} is paused for now. Fees already paid, and refunds, still go through. Please contact {{2}}.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_paused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ ഓൺലൈൻ ഫീസ് അടയ്ക്കൽ തൽക്കാലം നിർത്തിവച്ചിരിക്കുന്നു. അടച്ച ഫീസും റീഫണ്ടുകളും തുടർന്നും നടക്കും. ഇതിനെക്കുറിച്ച് ദയവായി {{2}}-നെ ബന്ധപ്പെടൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_paused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}}-ನ ಆನ್‌ಲೈನ್ ಶುಲ್ಕ ಪಾವತಿ ಸದ್ಯಕ್ಕೆ ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಈಗಾಗಲೇ ಪಾವತಿಸಿದ ಶುಲ್ಕಗಳು ಮತ್ತು ರೀಫಂಡ್‌ಗಳು ಮುಂದುವರಿಯುತ್ತವೆ. ಈ ಬಗ್ಗೆ ದಯವಿಟ್ಟು {{2}} ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} की ऑनलाइन फ़ीस वसूली बंद हो गई है, क्योंकि {{2}} की सेवा समाप्त हो गई है। आपके विद्यार्थियों की बाकी फ़ीस: {{3}}। इसे किसी दूसरे स्थानीय पार्टनर के साथ जारी रखने के लिए hello@geometer.dev पर लिखें, Geometer आपको जोड़ देगा।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Notice: online fee collection for {{1}} has stopped, because the service from {{2}} has ended. Fees from your students still open: {{3}}. To keep it running with another local partner, write to hello@geometer.dev and Geometer will connect you.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ ഓൺലൈൻ ഫീസ് പിരിവ് നിർത്തി, കാരണം {{2}} നൽകിയിരുന്ന സേവനം അവസാനിച്ചു. നിങ്ങളുടെ വിദ്യാർത്ഥികളുടെ ബാക്കിയുള്ള ഫീസുകൾ: {{3}}. മറ്റൊരു പ്രാദേശിക പാർട്ണറുമായി ഇത് തുടരാൻ hello@geometer.dev എന്ന വിലാസത്തിലേക്ക് എഴുതൂ, Geometer നിങ്ങളെ ബന്ധിപ്പിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_fee_service_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}}-ನ ಆನ್‌ಲೈನ್ ಶುಲ್ಕ ಸಂಗ್ರಹ ನಿಂತಿದೆ, ಏಕೆಂದರೆ {{2}} ನೀಡುತ್ತಿದ್ದ ಸೇವೆ ಮುಗಿದಿದೆ. ನಿಮ್ಮ ವಿದ್ಯಾರ್ಥಿಗಳ ಬಾಕಿ ಶುಲ್ಕಗಳು: {{3}}. ಇನ್ನೊಬ್ಬ ಸ್ಥಳೀಯ ಪಾರ್ಟ್ನರ್ ಜೊತೆ ಇದನ್ನು ಮುಂದುವರಿಸಲು hello@geometer.dev ವಿಳಾಸಕ್ಕೆ ಬರೆಯಿರಿ, Geometer ನಿಮ್ಮನ್ನು ಜೋಡಿಸುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_consent_ask",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नमस्ते, {{1}} की ओर से। {{2}} {{3}} की क्लास में है। क्या हम {{4}} के लिए क्लास के लिंक और पढ़ने की सामग्री इसी नंबर पर भेज सकते हैं? अनुमति के लिए हाँ दबाएँ, मना करने के लिए नहीं। हम विद्यार्थियों पर नज़र नहीं रखते, उनकी प्रोफ़ाइल नहीं बनाते और विज्ञापन नहीं भेजते। सारे संदेश बंद करने के लिए कभी भी STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_consent_ask",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello from {{1}}. {{2}} is in {{3}}. May we send class links and reading material for {{4}} to this number? Tap Yes to allow or No to refuse. We do not track, profile or advertise to students. Reply STOP at any time to stop all messages.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_consent_ask",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ക്ലാസ് വിവരം: {{1}}. {{2}} {{3}} ക്ലാസിലാണ്. {{4}}-ന്റെ ക്ലാസ് ലിങ്കുകളും പഠന സാമഗ്രികളും ഈ നമ്പറിലേക്ക് അയയ്ക്കാമോ? അനുവദിക്കാൻ അതെ അമർത്തുക, വേണ്ടെങ്കിൽ അല്ല. ഞങ്ങൾ വിദ്യാർത്ഥികളെ നിരീക്ഷിക്കുകയോ പ്രൊഫൈൽ ഉണ്ടാക്കുകയോ പരസ്യം അയയ്ക്കുകയോ ചെയ്യില്ല. എല്ലാ സന്ദേശങ്ങളും നിർത്താൻ എപ്പോൾ വേണമെങ്കിലും STOP എന്ന് എഴുതുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_consent_ask",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ತರಗತಿ ಮಾಹಿತಿ: {{1}}. {{2}} {{3}} ತರಗತಿಯಲ್ಲಿದ್ದಾರೆ. {{4}} ಅವರ ತರಗತಿ ಲಿಂಕ್‌ಗಳನ್ನು ಮತ್ತು ಓದುವ ಸಾಮಗ್ರಿಯನ್ನು ಈ ನಂಬರ್‌ಗೆ ಕಳುಹಿಸಬಹುದೇ? ಒಪ್ಪಿಗೆಗೆ ಹೌದು ಒತ್ತಿ, ಬೇಡವಾದರೆ ಇಲ್ಲ ಒತ್ತಿ. ನಾವು ವಿದ್ಯಾರ್ಥಿಗಳ ಮೇಲೆ ನಿಗಾ ಇಡುವುದಿಲ್ಲ, ಅವರ ಪ್ರೊಫೈಲ್ ಮಾಡುವುದಿಲ್ಲ, ಜಾಹೀರಾತು ಕಳುಹಿಸುವುದಿಲ್ಲ. ಎಲ್ಲ ಸಂದೇಶಗಳನ್ನು ನಿಲ್ಲಿಸಲು ಯಾವಾಗ ಬೇಕಾದರೂ STOP ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_link",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "क्लास की याद: {{1}}। {{2}} की {{3}} की क्लास {{4}} को {{5}} है। यहाँ से जुड़ें: {{6}} कृपया यह लिंक किसी से साझा न करें। ये संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "सोमवार, 9 नवंबर",
+              "शाम 5:00 बजे",
+              "https://meet.google.com/abc-defg-hij"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_link",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Class reminder from {{1}}. {{2}}'s class ({{3}}) is on {{4}} at {{5}}. Join here: {{6}} Please do not share this link. Reply STOP if you do not want these messages.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Mon 9 Nov",
+              "5:00 pm",
+              "https://meet.google.com/abc-defg-hij"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_link",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ക്ലാസ് ഓർമ്മപ്പെടുത്തൽ: {{1}}. {{2}}-ന്റെ {{3}} ക്ലാസ് {{4}}, {{5}}-ന് ആണ്. ഇവിടെ ചേരുക: {{6}} ദയവായി ഈ ലിങ്ക് ആരുമായും പങ്കുവയ്ക്കരുത്. ഈ സന്ദേശങ്ങൾ വേണ്ടെങ്കിൽ STOP എന്ന് എഴുതുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "തിങ്കൾ, 9 നവംബർ",
+              "വൈകുന്നേരം 5:00",
+              "https://meet.google.com/abc-defg-hij"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_link",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ತರಗತಿಯ ನೆನಪು: {{1}}. {{2}} ಅವರ {{3}} ತರಗತಿ {{4}}, {{5}} ಕ್ಕೆ ಇದೆ. ಇಲ್ಲಿ ಸೇರಿ: {{6}} ದಯವಿಟ್ಟು ಈ ಲಿಂಕ್ ಅನ್ನು ಯಾರೊಂದಿಗೂ ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ಸಂದೇಶಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "ಸೋಮವಾರ, 9 ನವೆಂಬರ್",
+              "ಸಂಜೆ 5:00",
+              "https://meet.google.com/abc-defg-hij"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_missed_note",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "क्लास की सूचना: {{1}}। {{2}} को {{3}} को {{4}} की {{5}} की क्लास में उपस्थित नहीं लिखा गया। अगर यह गलती है तो कृपया मालिक को बताएँ। ये संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "सोमवार, 9 नवंबर",
+              "शाम 5:00 बजे",
+              "कक्षा 8"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_missed_note",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Class note from {{1}}. {{2}} was not marked present in the class ({{3}}) on {{4}} at {{5}}. If this is a mistake, please tell the owner. Reply STOP if you do not want these messages.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "Mon 9 Nov",
+              "5:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_missed_note",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ക്ലാസ് അറിയിപ്പ്: {{1}}. {{2}}, {{3}}-ന് നടന്ന {{4}} ക്ലാസിൽ {{5}} ഹാജരായതായി രേഖപ്പെടുത്തിയിട്ടില്ല. ഇത് തെറ്റാണെങ്കിൽ ദയവായി ഉടമയെ അറിയിക്കൂ. ഈ സന്ദേശങ്ങൾ വേണ്ടെങ്കിൽ STOP എന്ന് എഴുതുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "തിങ്കൾ, 9 നവംബർ",
+              "വൈകുന്നേരം 5:00",
+              "എട്ടാം ക്ലാസ്",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_missed_note",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ತರಗತಿ ಸೂಚನೆ: {{1}}. {{2}}, {{3}} ಕ್ಕೆ ನಡೆದ {{4}} ತರಗತಿಯಲ್ಲಿ {{5}} ಹಾಜರಾಗಿದ್ದಾರೆ ಎಂದು ಗುರುತಿಸಲಾಗಿಲ್ಲ. ಇದು ತಪ್ಪಾಗಿದ್ದರೆ ದಯವಿಟ್ಟು ಮಾಲೀಕರಿಗೆ ತಿಳಿಸಿ. ಈ ಸಂದೇಶಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "ಸೋಮವಾರ, 9 ನವೆಂಬರ್",
+              "ಸಂಜೆ 5:00",
+              "8ನೇ ತರಗತಿ",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_material_link",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "पढ़ने की सामग्री: {{1}}। {{2}} की {{3}} की सामग्री यहाँ खोलें: {{4}} यह तभी खुलती है जब {{5}} इस क्लास में हो और फीस भरी हो या छूट के दिनों के भीतर हो। कृपया इसे साझा न करें। ये संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "कक्षा 8",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq/m/class-10",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_material_link",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reading material from {{1}} for {{2}} ({{3}}): {{4}} It opens only while {{5}} is in this class and the fee is paid or within its grace days. Please do not share it. Reply STOP if you do not want these messages.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "class 8",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq/m/class-10",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_material_link",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പഠന സാമഗ്രികൾ: {{1}}. {{2}}-ന്റെ {{3}}-നുള്ള സാമഗ്രികൾ ഇവിടെ തുറക്കുക: {{4}} {{5}} ഈ ക്ലാസിലുള്ളപ്പോഴും ഫീസ് അടച്ചിരിക്കുമ്പോഴോ ഇളവ് ദിവസങ്ങൾക്കുള്ളിലോ മാത്രമേ ഇത് തുറക്കൂ. ദയവായി ഇത് പങ്കുവയ്ക്കരുത്. ഈ സന്ദേശങ്ങൾ വേണ്ടെങ്കിൽ STOP എന്ന് എഴുതുക.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "എട്ടാം ക്ലാസ്",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq/m/class-10",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "class_material_link",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಓದುವ ಸಾಮಗ್ರಿ: {{1}}. {{2}} ಅವರ {{3}} ಸಾಮಗ್ರಿಯನ್ನು ಇಲ್ಲಿ ತೆರೆಯಿರಿ: {{4}} {{5}} ಈ ತರಗತಿಯಲ್ಲಿದ್ದು ಶುಲ್ಕ ಪಾವತಿಸಿದ್ದರೆ ಅಥವಾ ರಿಯಾಯಿತಿ ದಿನಗಳ ಒಳಗಿದ್ದರೆ ಮಾತ್ರ ಇದು ತೆರೆಯುತ್ತದೆ. ದಯವಿಟ್ಟು ಇದನ್ನು ಹಂಚಿಕೊಳ್ಳಬೇಡಿ. ಈ ಸಂದೇಶಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "Aarav Sharma",
+              "8ನೇ ತರಗತಿ",
+              "https://pages.example/bright-tuition/f/Abc123Def456Ghi789Jkl012Mno345Pq/m/class-10",
+              "Aarav Sharma"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_attendance",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "उपस्थिति चाहिए: {{1}} में {{2}} की {{3}} को {{4}} की क्लास खत्म हो गई। सब आए हों तो \"present\" लिखें, या किसने क्लास छोड़ी यह चुनने के लिए \"class\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "कक्षा 8",
+              "सोमवार, 9 नवंबर",
+              "शाम 5:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_attendance",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Attendance needed at {{1}}: the class for {{2}} on {{3}} at {{4}} is over. Reply \"present\" if everyone came, or reply \"class\" to mark who missed.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "class 8",
+              "Mon 9 Nov",
+              "5:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_attendance",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഹാജർ വേണം: {{1}}-ൽ {{2}}, {{3}}-ന് ഉള്ള {{4}} ക്ലാസ് കഴിഞ്ഞു. എല്ലാവരും വന്നെങ്കിൽ \"present\" എന്ന് എഴുതൂ, അല്ലെങ്കിൽ ആരൊക്കെ വന്നില്ല എന്ന് അടയാളപ്പെടുത്താൻ \"class\" എന്ന് എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "തിങ്കൾ, 9 നവംബർ",
+              "വൈകുന്നേരം 5:00",
+              "എട്ടാം ക്ലാസ്"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_attendance",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಹಾಜರಾತಿ ಬೇಕು: {{1}} ನಲ್ಲಿ {{2}}, {{3}} ಕ್ಕೆ ನಡೆದ {{4}} ತರಗತಿ ಮುಗಿದಿದೆ. ಎಲ್ಲರೂ ಬಂದಿದ್ದರೆ \"present\" ಎಂದು ಬರೆಯಿರಿ, ಅಥವಾ ಯಾರು ಬರಲಿಲ್ಲ ಎಂದು ಗುರುತಿಸಲು \"class\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "ಸೋಮವಾರ, 9 ನವೆಂಬರ್",
+              "ಸಂಜೆ 5:00",
+              "8ನೇ ತರಗತಿ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_no_link",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "क्लास लिंक चाहिए: {{1}} में {{2}} की {{3}} को {{4}} की क्लास का कोई लिंक नहीं है। \"link\", बैच का नाम और पूरा लिंक लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "कक्षा 8",
+              "सोमवार, 9 नवंबर",
+              "शाम 5:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_no_link",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Class link needed at {{1}}: no link is set for the class for {{2}} on {{3}} at {{4}}. Reply \"link\", the batch name and the full link.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "class 8",
+              "Mon 9 Nov",
+              "5:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_no_link",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ക്ലാസ് ലിങ്ക് വേണം: {{1}}-ൽ {{2}}, {{3}}-ന് ഉള്ള {{4}} ക്ലാസിന് ലിങ്ക് ഒന്നും സജ്ജമാക്കിയിട്ടില്ല. \"link\", ബാച്ചിന്റെ പേര്, പൂർണ്ണ ലിങ്ക് എന്നിവ എഴുതി അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "തിങ്കൾ, 9 നവംബർ",
+              "വൈകുന്നേരം 5:00",
+              "എട്ടാം ക്ലാസ്"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_no_link",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ತರಗತಿ ಲಿಂಕ್ ಬೇಕು: {{1}} ನಲ್ಲಿ {{2}}, {{3}} ಕ್ಕೆ ನಡೆಯುವ {{4}} ತರಗತಿಗೆ ಲಿಂಕ್ ಹೊಂದಿಸಿಲ್ಲ. \"link\", ಬ್ಯಾಚ್‌ನ ಹೆಸರು ಮತ್ತು ಪೂರ್ಣ ಲಿಂಕ್ ಬರೆದು ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "ಸೋಮವಾರ, 9 ನವೆಂಬರ್",
+              "ಸಂಜೆ 5:00",
+              "8ನೇ ತರಗತಿ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_doubts_waiting",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "डाउट इंतज़ार में: {{1}}, {{2}} की क्लास से {{3}}। पढ़ने के लिए \"doubts\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "कक्षा 8",
+              "2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_doubts_waiting",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Doubts waiting at {{1}}: {{2}} from {{3}}. Reply \"doubts\" to read them.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "2",
+              "class 8"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_doubts_waiting",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "സംശയങ്ങൾ കാത്തിരിക്കുന്നു: {{1}}, {{2}} ക്ലാസിൽ നിന്ന് {{3}}. വായിക്കാൻ \"doubts\" എന്ന് എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "എട്ടാം ക്ലാസ്",
+              "2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_class_doubts_waiting",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸಂದೇಹಗಳು ಕಾಯುತ್ತಿವೆ: {{1}}, {{2}} ತರಗತಿಯಿಂದ {{3}}. ಓದಲು \"doubts\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "8ನೇ ತರಗತಿ",
+              "2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_consent_ask",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नमस्ते {{1}}, यह {{2}} है। हमारे खाते में आपके नाम {{3}} बाकी दिख रहे हैं। क्या हम आपको WhatsApp पर भुगतान की याद भेज सकते हैं? हाँ के लिए YES लिखें, या STOP लिखें तो हम आपको संदेश नहीं भेजेंगे।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_consent_ask",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello {{1}}, this is {{2}}. Our book shows {{3}} to pay on your account. May we send you payment reminders on WhatsApp? Reply YES, or reply STOP and we will not message you.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_consent_ask",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നമസ്കാരം {{1}}, ഇത് {{2}} ആണ്. ഞങ്ങളുടെ കണക്കിൽ നിങ്ങളുടെ അക്കൗണ്ടിൽ {{3}} അടയ്ക്കാനുണ്ട്. WhatsApp-ൽ പണമടയ്ക്കാനുള്ള ഓർമ്മപ്പെടുത്തലുകൾ അയയ്ക്കട്ടെ? YES എന്ന് മറുപടി നൽകുക, അല്ലെങ്കിൽ STOP എന്ന് മറുപടി നൽകിയാൽ ഞങ്ങൾ സന്ദേശം അയയ്ക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_consent_ask",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಮಸ್ಕಾರ {{1}}, ಇದು {{2}}. ನಮ್ಮ ಲೆಕ್ಕದಲ್ಲಿ ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ {{3}} ಪಾವತಿಸಲು ಬಾಕಿ ಇದೆ. WhatsApp-ನಲ್ಲಿ ಪಾವತಿಯ ನೆನಪುಗಳನ್ನು ಕಳುಹಿಸಬಹುದೇ? YES ಎಂದು ಉತ್ತರಿಸಿ, ಅಥವಾ STOP ಎಂದು ಉತ್ತರಿಸಿದರೆ ನಾವು ನಿಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नमस्ते {{1}}, {{2}} की ओर से याद: आपके खाते में {{3}} अभी बाकी है। यहाँ भुगतान करें: {{4}} ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello {{1}}, a reminder from {{2}}: {{3}} is still to pay on your account. Pay here: {{4}} Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നമസ്കാരം {{1}}, {{2}}-ൽ നിന്നുള്ള ഓർമ്മപ്പെടുത്തൽ: നിങ്ങളുടെ അക്കൗണ്ടിൽ {{3}} ഇനിയും അടയ്ക്കാനുണ്ട്. ഇവിടെ അടയ്ക്കാം: {{4}} ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಮಸ್ಕಾರ {{1}}, {{2}} ಕಡೆಯಿಂದ ನೆನಪು: ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ {{3}} ಇನ್ನೂ ಪಾವತಿಸಲು ಬಾಕಿ ಇದೆ. ಇಲ್ಲಿ ಪಾವತಿಸಿ: {{4}} ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_received",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "धन्यवाद! {{1}} ने आपके खाते में {{2}} का भुगतान दर्ज कर लिया है। अब कुछ बाकी नहीं है। आपकी रसीद संख्या {{3}} है।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "₹1,200",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_received",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Thank you! {{1}} has recorded {{2}} paid on your account. Nothing more is owed. Your receipt number is {{3}}.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "₹1,200",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_received",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നന്ദി! നിങ്ങളുടെ അക്കൗണ്ടിൽ {{1}} അടച്ചതായി {{2}} രേഖപ്പെടുത്തി. ഇനി ഒന്നും അടയ്ക്കാനില്ല. നിങ്ങളുടെ രസീത് നമ്പർ {{3}} ആണ്.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_received",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಧನ್ಯವಾದ! ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ {{1}} ಪಾವತಿಯಾಗಿದೆ ಎಂದು {{2}} ದಾಖಲಿಸಿದೆ. ಇನ್ನೇನೂ ಬಾಕಿ ಇಲ್ಲ. ನಿಮ್ಮ ರಸೀದಿ ಸಂಖ್ಯೆ {{3}}.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre",
+              "f-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_part_received",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "धन्यवाद! {{1}} ने आपके खाते में {{2}} का भुगतान दर्ज कर लिया है। {{3}} अभी बाकी है: {{4}} ये याद दिलाने वाले संदेश नहीं चाहिए तो STOP लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "₹1,200",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_part_received",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Thank you! {{1}} has recorded {{2}} paid on your account. {{3}} is still to pay: {{4}} Reply STOP if you do not want these reminders.",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre",
+              "₹1,200",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_part_received",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നന്ദി! നിങ്ങളുടെ അക്കൗണ്ടിൽ {{1}} അടച്ചതായി {{2}} രേഖപ്പെടുത്തി. {{3}} ഇനിയും അടയ്ക്കാനുണ്ട്: {{4}} ഈ ഓർമ്മപ്പെടുത്തലുകൾ വേണ്ടെങ്കിൽ STOP എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "credit_part_received",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಧನ್ಯವಾದ! ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ {{1}} ಪಾವತಿಯಾಗಿದೆ ಎಂದು {{2}} ದಾಖಲಿಸಿದೆ. {{3}} ಇನ್ನೂ ಬಾಕಿ ಇದೆ: {{4}} ಈ ನೆನಪುಗಳು ಬೇಡವಾದರೆ STOP ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "Bright Tuition Centre",
+              "₹1,200",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_said_yes",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) ने WhatsApp पर याद के लिए हाँ कहा। अगर कुछ बाकी रहा तो पहली याद कुछ दिनों में जाएगी।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_said_yes",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) said yes to WhatsApp reminders. The first goes in a few days if something is still owed.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_said_yes",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) WhatsApp ഓർമ്മപ്പെടുത്തലുകൾക്ക് സമ്മതിച്ചു. എന്തെങ്കിലും ബാക്കിയുണ്ടെങ്കിൽ ആദ്യത്തേത് കുറച്ച് ദിവസത്തിനുള്ളിൽ പോകും.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_said_yes",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) WhatsApp ನೆನಪುಗಳಿಗೆ ಒಪ್ಪಿದ್ದಾರೆ. ಏನಾದರೂ ಬಾಕಿ ಇದ್ದರೆ ಮೊದಲನೆಯದು ಕೆಲವು ದಿನಗಳಲ್ಲಿ ಹೋಗುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wrote_first",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) ने याद के लिए हाँ कहने से पहले दुकान को लिखा, इसलिए उन्हें कुछ नहीं भेजा गया। कृपया उन्हें संदेश भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wrote_first",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) wrote to the shop before saying yes to reminders, so nothing was sent to them. Please message them.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wrote_first",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: ഓർമ്മപ്പെടുത്തലുകൾക്ക് സമ്മതിക്കുന്നതിന് മുമ്പ് {{1}} ({{2}}) കടയിലേക്ക് എഴുതി, അതിനാൽ അവർക്ക് ഒന്നും അയച്ചില്ല. ദയവായി അവർക്ക് സന്ദേശം അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wrote_first",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: ನೆನಪುಗಳಿಗೆ ಒಪ್ಪುವ ಮೊದಲೇ {{1}} ({{2}}) ಅಂಗಡಿಗೆ ಬರೆದರು, ಆದ್ದರಿಂದ ಅವರಿಗೆ ಏನೂ ಕಳುಹಿಸಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_claimed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) कहते हैं कि उन्होंने भुगतान कर दिया, पर भुगतान रिकॉर्ड में {{3}} दिख रहा है। कृपया जाँचें और उन्हें संदेश भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_claimed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) says they paid, but the payment record shows {{3}}. Please check and message them.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_claimed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) അടച്ചു എന്ന് പറയുന്നു, പക്ഷേ പേയ്മെന്റ് രേഖയിൽ {{3}} ആണ് കാണുന്നത്. ദയവായി പരിശോധിച്ച് അവർക്ക് സന്ദേശം അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_claimed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) ಪಾವತಿಸಿದ್ದೇವೆ ಎನ್ನುತ್ತಾರೆ, ಆದರೆ ಪಾವತಿ ದಾಖಲೆಯಲ್ಲಿ {{3}} ಕಾಣುತ್ತಿದೆ. ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_claimed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) कहते हैं कि उन्होंने भुगतान कर दिया है। स्क्रीनशॉट सबूत नहीं है: अपना UPI ऐप देखें। भुगतान दिखे तो Received दबाएँ या \"received {{3}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_claimed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) says they have paid. A screenshot is not proof: check your UPI app. When it is there, tap Received or reply \"received {{3}}\".",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_claimed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) അടച്ചു എന്ന് പറയുന്നു. സ്ക്രീൻഷോട്ട് തെളിവല്ല: നിങ്ങളുടെ UPI ആപ്പ് നോക്കൂ. അത് അവിടെ ഉണ്ടെങ്കിൽ Received അമർത്തുക അല്ലെങ്കിൽ \"received {{3}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_claimed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) ಪಾವತಿಸಿದ್ದೇವೆ ಎನ್ನುತ್ತಾರೆ. ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪುರಾವೆ ಅಲ್ಲ: ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ. ಅಲ್ಲಿ ಕಂಡರೆ Received ಒತ್ತಿ ಅಥವಾ \"received {{3}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_check",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "जाँचने के लिए UPI भुगतान: {{1}} ({{2}}) से {{3}} माँगे गए हैं ({{4}})। आपके UPI ऐप में दिखे तो Received दबाएँ या \"received {{5}}\" लिखें। अलग रकम आई हो तो \"received {{6}}\" और रकम लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "f-3",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_check",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "UPI payment to check: {{1}} ({{2}}) has been asked for {{3}} ({{4}}). When it shows in your UPI app, tap Received or reply \"received {{5}}\". If a different amount came, reply \"received {{6}}\" and the amount.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "f-3",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_check",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പരിശോധിക്കാനുള്ള UPI പേയ്മെന്റ്: {{1}} ({{2}})-നോട് {{3}} ചോദിച്ചിട്ടുണ്ട് ({{4}}). നിങ്ങളുടെ UPI ആപ്പിൽ കാണുമ്പോൾ Received അമർത്തുക അല്ലെങ്കിൽ \"received {{5}}\" എന്ന് മറുപടി നൽകുക. മറ്റൊരു തുകയാണ് വന്നതെങ്കിൽ \"received {{6}}\" എന്നും തുകയും എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "f-3",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_upi_check",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪರಿಶೀಲಿಸಬೇಕಾದ UPI ಪಾವತಿ: {{1}} ({{2}}) ಅವರಿಂದ {{3}} ಕೇಳಲಾಗಿದೆ ({{4}}). ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಂಡಾಗ Received ಒತ್ತಿ ಅಥವಾ \"received {{5}}\" ಎಂದು ಉತ್ತರಿಸಿ. ಬೇರೆ ಮೊತ್ತ ಬಂದಿದ್ದರೆ \"received {{6}}\" ಮತ್ತು ಮೊತ್ತ ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "f-3",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_asks",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी चाहिए: {{1}} ({{2}}) अपने खाते में भरे {{3}} में से {{4}} वापस माँग रहे हैं। \"approve {{5}}\" या \"deny {{6}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_asks",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Approval needed: {{1}} ({{2}}) asks for {{3}} back of the {{4}} paid on their account. Reply \"approve {{5}}\" or \"deny {{6}}\".",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_asks",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതി വേണം: {{1}} ({{2}}) അവരുടെ അക്കൗണ്ടിൽ അടച്ച {{3}}-ൽ നിന്ന് {{4}} തിരികെ ചോദിക്കുന്നു. \"approve {{5}}\" അല്ലെങ്കിൽ \"deny {{6}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_asks",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅನುಮೋದನೆ ಬೇಕು: {{1}} ({{2}}) ತಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಪಾವತಿಸಿದ {{3}} ರಲ್ಲಿ {{4}} ಹಿಂತಿರುಗಿ ಕೇಳುತ್ತಿದ್ದಾರೆ. \"approve {{5}}\" ಅಥವಾ \"deny {{6}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200",
+              "₹1,200",
+              "q-2",
+              "q-2"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_stopped_msgs",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) ने STOP भेजा। उन्हें अब कोई संदेश नहीं जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_stopped_msgs",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) sent STOP. No more messages will go to them.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_stopped_msgs",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) STOP അയച്ചു. അവർക്ക് ഇനി സന്ദേശങ്ങൾ പോകില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_stopped_msgs",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) STOP ಕಳುಹಿಸಿದ್ದಾರೆ. ಅವರಿಗೆ ಇನ್ನು ಸಂದೇಶಗಳು ಹೋಗುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wants_you",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) आपसे बात करना चाहते हैं। कृपया उन्हें संदेश भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wants_you",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) would like to talk to you. Please message them.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wants_you",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) നിങ്ങളോട് സംസാരിക്കാൻ ആഗ്രഹിക്കുന്നു. ദയവായി അവർക്ക് സന്ദേശം അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_wants_you",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ಬಯಸುತ್ತಾರೆ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_overpaid",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) ने बाकी से ज़्यादा भर दिया। ज़्यादा {{3}} लौटाए जा रहे हैं।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_overpaid",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) paid more than was owed. The extra {{3}} is being refunded.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_overpaid",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) തരാനുള്ളതിൽ കൂടുതൽ അടച്ചു. അധികമുള്ള {{3}} തിരികെ നൽകുന്നു.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_overpaid",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) ಕೊಡಬೇಕಾದುದಕ್ಕಿಂತ ಹೆಚ್ಚು ಪಾವತಿಸಿದ್ದಾರೆ. ಹೆಚ್ಚಿನ {{3}} ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_discount_asked",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} ({{2}}) ने बाकी रकम ({{3}}) पर छूट माँगी है। कृपया उन्हें संदेश भेजें। कुछ बदला नहीं गया।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_discount_asked",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: {{1}} ({{2}}) asked for a discount on what they owe ({{3}}). Please message them. Nothing was changed.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_discount_asked",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}} ({{2}}) തരാനുള്ള തുകയിൽ ({{3}}) കിഴിവ് ചോദിച്ചു. ദയവായി അവർക്ക് സന്ദേശം അയയ്ക്കൂ. ഒന്നും മാറ്റിയിട്ടില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_discount_asked",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ({{2}}) ಕೊಡಬೇಕಾದ ಮೊತ್ತದ ({{3}}) ಮೇಲೆ ರಿಯಾಯಿತಿ ಕೇಳಿದ್ದಾರೆ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ. ಏನನ್ನೂ ಬದಲಿಸಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111",
+              "₹1,200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_to_account",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "भेजना है: {{1}}, उस खाते में जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ ({{5}}, {{6}})। अपने UPI ऐप में वह भुगतान ढूँढें और उसी खाते में लौटाएँ। एजेंट कभी पैसे नहीं भेजता। भेज दें तो Refund sent दबाएँ या \"refunded {{7}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "मंगलवार, 3 नवंबर",
+              "₹1,200",
+              "f-3.1",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_to_account",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund to send: {{1}} back to the account that paid you {{2}} on {{3}} with the note {{4}} ({{5}}, {{6}}). Find that payment in your UPI app and send it back to that account. The agent never sends money. When you have sent it, tap Refund sent or reply \"refunded {{7}}\".",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "₹1,200",
+              "Tue 3 Nov",
+              "f-3.1",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_to_account",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അയയ്ക്കാനുള്ള റീഫണ്ട്: {{1}}, {{2}} തീയതിയിൽ {{3}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{4}} അയച്ച അക്കൗണ്ടിലേക്ക് ({{5}}, {{6}}). നിങ്ങളുടെ UPI ആപ്പിൽ ആ പേയ്മെന്റ് കണ്ടെത്തി അതേ അക്കൗണ്ടിലേക്ക് തിരികെ അയയ്ക്കുക. ഏജന്റ് ഒരിക്കലും പണം അയയ്ക്കില്ല. അയച്ചു കഴിഞ്ഞാൽ Refund sent അമർത്തുക അല്ലെങ്കിൽ \"refunded {{7}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "ചൊവ്വ, 3 നവംബർ",
+              "f-3.1",
+              "₹1,200",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_to_account",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಕಳುಹಿಸಬೇಕಾದ ರೀಫಂಡ್: {{1}}, {{2}} ರಂದು {{3}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{4}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ ({{5}}, {{6}}). ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಆ ಪಾವತಿಯನ್ನು ಹುಡುಕಿ ಅದೇ ಖಾತೆಗೆ ಹಿಂತಿರುಗಿಸಿ. ಏಜೆಂಟ್ ಎಂದಿಗೂ ಹಣ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಕಳುಹಿಸಿದ ನಂತರ Refund sent ಒತ್ತಿ ಅಥವಾ \"refunded {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "f-3.1",
+              "₹1,200",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_account_due",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "याद: {{1}} अभी उस खाते में लौटाने बाकी हैं जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ ({{5}}, {{6}})। UPI से भेज दें तो Refund sent दबाएँ या \"refunded {{7}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "मंगलवार, 3 नवंबर",
+              "₹1,200",
+              "f-3.1",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_account_due",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder: {{1}} is still owed back to the account that paid you {{2}} on {{3}} with the note {{4}} ({{5}}, {{6}}). When you have sent it by UPI, tap Refund sent or reply \"refunded {{7}}\".",
+        "example": {
+          "body_text": [
+            [
+              "₹1,200",
+              "₹1,200",
+              "Tue 3 Nov",
+              "f-3.1",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_account_due",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർമ്മപ്പെടുത്തൽ: {{1}} തീയതിയിൽ {{2}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{3}} അയച്ച അക്കൗണ്ടിലേക്ക് {{4}} ഇനിയും തിരികെ നൽകാനുണ്ട് ({{5}}, {{6}}). UPI വഴി അയച്ചു കഴിഞ്ഞാൽ Refund sent അമർത്തുക അല്ലെങ്കിൽ \"refunded {{7}}\" എന്ന് മറുപടി നൽകുക.",
+        "example": {
+          "body_text": [
+            [
+              "ചൊവ്വ, 3 നവംബർ",
+              "f-3.1",
+              "₹1,200",
+              "₹1,200",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_refund_account_due",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೆನಪು: {{1}} ರಂದು {{2}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{3}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ {{4}} ಇನ್ನೂ ಹಿಂತಿರುಗಿಸಬೇಕಿದೆ ({{5}}, {{6}}). UPI ಮೂಲಕ ಕಳುಹಿಸಿದ ನಂತರ Refund sent ಒತ್ತಿ ಅಥವಾ \"refunded {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "f-3.1",
+              "₹1,200",
+              "₹1,200",
+              "Aarav Sharma",
+              "+919811111111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_asked_elsewhere",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: कोई {{1}} से {{2}} के खाते ({{3}}, {{4}}) के बारे में पूछ रहा है। मदद करने से पहले जाँच लें।",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "Aarav Sharma",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_asked_elsewhere",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Credit book: someone at {{1}} asks about {{2}}'s account ({{3}}, {{4}}). Check before you help.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "Aarav Sharma",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_asked_elsewhere",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: ഒരാൾ {{1}} എന്ന നമ്പറിൽ നിന്ന് {{2}}-ന്റെ കണക്കിനെക്കുറിച്ച് ({{3}}, {{4}}) ചോദിക്കുന്നു. സഹായിക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "Aarav Sharma",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_asked_elsewhere",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: ಯಾರೋ {{1}} ನಂಬರ್‌ನಿಂದ {{2}} ಅವರ ಲೆಕ್ಕದ ({{3}}, {{4}}) ಬಗ್ಗೆ ಕೇಳುತ್ತಿದ್ದಾರೆ. ಸಹಾಯ ಮಾಡುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "Aarav Sharma",
+              "f-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_link_failed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खाता: {{1}} के खाते ({{2}}) का भुगतान लिंक नहीं बन सका, इसलिए नहीं भेजा गया। अगली याद पर या उनके फिर पूछने पर दोबारा कोशिश होगी। ऐसा बार-बार हो तो अपना भुगतान खाता देखें या एजेंट सेट करने वाले व्यक्ति को बताएँ।",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_link_failed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Could not make the payment link for {{1}}'s account ({{2}}), so it was not sent. It is tried again at the next reminder, or when they ask again. If this keeps happening, check your payment account or tell the person who set up your agent.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_link_failed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കണക്ക്: {{1}}-ന്റെ അക്കൗണ്ടിന് ({{2}}) പേയ്മെന്റ് ലിങ്ക് ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല, അതിനാൽ അയച്ചില്ല. അടുത്ത ഓർമ്മപ്പെടുത്തലിലോ അവർ വീണ്ടും ചോദിക്കുമ്പോഴോ വീണ്ടും ശ്രമിക്കും. ഇത് ആവർത്തിച്ചാൽ നിങ്ങളുടെ പേയ്മെന്റ് അക്കൗണ്ട് നോക്കൂ, അല്ലെങ്കിൽ ഏജന്റ് സജ്ജമാക്കിയ ആളെ അറിയിക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_credit_link_failed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಲೆಕ್ಕ: {{1}} ಅವರ ಖಾತೆಗೆ ({{2}}) ಪಾವತಿ ಲಿಂಕ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ಕಳುಹಿಸಿಲ್ಲ. ಮುಂದಿನ ನೆನಪಿನಲ್ಲಿ ಅಥವಾ ಅವರು ಮತ್ತೆ ಕೇಳಿದಾಗ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲಾಗುತ್ತದೆ. ಇದು ಮತ್ತೆ ಮತ್ತೆ ಆದರೆ ನಿಮ್ಮ ಪಾವತಿ ಖಾತೆ ನೋಡಿ ಅಥವಾ ಏಜೆಂಟ್ ಹೊಂದಿಸಿದವರಿಗೆ ತಿಳಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Aarav Sharma",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nजमा हुआ: *{{2}}* · वापस किया: *{{3}}* · अभी लेना बाकी: *{{4}}*\nभेजी गई याद: *{{5}}* · फीस से घटाया: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · फरवरी 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 विद्यार्थी)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "नकद या बैंक ट्रांसफर से दी गई फीस · Razorpay के बाहर के भुगतान · असली WhatsApp · असली Razorpay · शब्दों की किसी मूल भाषी से जाँच · और 12 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nCollected: *{{2}}* · Given back: *{{3}}* · Still to collect: *{{4}}*\nReminders sent: *{{5}}* · Taken off fees: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · Feb 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 students)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "fees paid in cash or by bank transfer · payments outside Razorpay · real WhatsApp · real Razorpay · a native speaker's review of the wording · and 12 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nപിരിഞ്ഞത്: *{{2}}* · തിരികെ നൽകിയത്: *{{3}}* · ഇനിയും പിരിക്കാനുള്ളത്: *{{4}}*\nഅയച്ച ഓർമ്മപ്പെടുത്തലുകൾ: *{{5}}* · ഫീസിൽ നിന്ന് കുറച്ചത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ഫെബ്രുവരി 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 വിദ്യാർത്ഥികൾ)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "പണമായോ ബാങ്ക് ട്രാൻസ്ഫറായോ അടച്ച ഫീസ് · Razorpay-ക്ക് പുറത്തുള്ള പേയ്മെന്റുകൾ · യഥാർത്ഥ WhatsApp · യഥാർത്ഥ Razorpay · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 12 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಸಂಗ್ರಹವಾದದ್ದು: *{{2}}* · ಮರಳಿ ಕೊಟ್ಟದ್ದು: *{{3}}* · ಇನ್ನೂ ಸಂಗ್ರಹಿಸಬೇಕಾದದ್ದು: *{{4}}*\nಕಳುಹಿಸಿದ ನೆನಪುಗಳು: *{{5}}* · ಶುಲ್ಕದಿಂದ ಕಡಿಮೆ ಮಾಡಿದ್ದು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ಫೆಬ್ರವರಿ 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 ವಿದ್ಯಾರ್ಥಿಗಳು)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "ನಗದು ಅಥವಾ ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯಲ್ಲಿ ಕೊಟ್ಟ ಶುಲ್ಕ · Razorpay ಹೊರಗಿನ ಪಾವತಿಗಳು · ನಿಜವಾದ WhatsApp · ನಿಜವಾದ Razorpay · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 12 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nजमा हुआ: *{{2}}* · वापस किया: *{{3}}* · अभी लेना बाकी: *{{4}}*\nभेजी गई याद: *{{5}}* · फीस से घटाया: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · फरवरी 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 विद्यार्थी)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "नकद या बैंक ट्रांसफर से दी गई फीस · Razorpay के बाहर के भुगतान · असली WhatsApp · असली Razorpay · शब्दों की किसी मूल भाषी से जाँच · और 12 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nCollected: *{{2}}* · Given back: *{{3}}* · Still to collect: *{{4}}*\nReminders sent: *{{5}}* · Taken off fees: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · Feb 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 students)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "fees paid in cash or by bank transfer · payments outside Razorpay · real WhatsApp · real Razorpay · a native speaker's review of the wording · and 12 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nപിരിഞ്ഞത്: *{{2}}* · തിരികെ നൽകിയത്: *{{3}}* · ഇനിയും പിരിക്കാനുള്ളത്: *{{4}}*\nഅയച്ച ഓർമ്മപ്പെടുത്തലുകൾ: *{{5}}* · ഫീസിൽ നിന്ന് കുറച്ചത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ഫെബ്രുവരി 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 വിദ്യാർത്ഥികൾ)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "പണമായോ ബാങ്ക് ട്രാൻസ്ഫറായോ അടച്ച ഫീസ് · Razorpay-ക്ക് പുറത്തുള്ള പേയ്മെന്റുകൾ · യഥാർത്ഥ WhatsApp · യഥാർത്ഥ Razorpay · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 12 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಸಂಗ್ರಹವಾದದ್ದು: *{{2}}* · ಮರಳಿ ಕೊಟ್ಟದ್ದು: *{{3}}* · ಇನ್ನೂ ಸಂಗ್ರಹಿಸಬೇಕಾದದ್ದು: *{{4}}*\nಕಳುಹಿಸಿದ ನೆನಪುಗಳು: *{{5}}* · ಶುಲ್ಕದಿಂದ ಕಡಿಮೆ ಮಾಡಿದ್ದು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ಫೆಬ್ರವರಿ 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 ವಿದ್ಯಾರ್ಥಿಗಳು)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "ನಗದು ಅಥವಾ ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯಲ್ಲಿ ಕೊಟ್ಟ ಶುಲ್ಕ · Razorpay ಹೊರಗಿನ ಪಾವತಿಗಳು · ನಿಜವಾದ WhatsApp · ನಿಜವಾದ Razorpay · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 12 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nमालिक द्वारा मिला हुआ दर्ज: *{{2}}* · मालिक द्वारा भेजा हुआ दर्ज रिफंड: *{{3}}* · अभी लेना बाकी: *{{4}}*\nभेजी गई याद: *{{5}}* · फीस से घटाया: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · फरवरी 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 विद्यार्थी)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "नकद या बैंक ट्रांसफर से दी गई फीस · Razorpay के बाहर के भुगतान · असली WhatsApp · असली Razorpay · शब्दों की किसी मूल भाषी से जाँच · और 12 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nMarked paid by owner: *{{2}}* · Refunds marked sent by owner: *{{3}}* · Still to collect: *{{4}}*\nReminders sent: *{{5}}* · Taken off fees: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · Feb 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 students)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "fees paid in cash or by bank transfer · payments outside Razorpay · real WhatsApp · real Razorpay · a native speaker's review of the wording · and 12 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nഉടമ കിട്ടിയതായി രേഖപ്പെടുത്തിയത്: *{{2}}* · ഉടമ അയച്ചതായി രേഖപ്പെടുത്തിയ റീഫണ്ട്: *{{3}}* · ഇനിയും പിരിക്കാനുള്ളത്: *{{4}}*\nഅയച്ച ഓർമ്മപ്പെടുത്തലുകൾ: *{{5}}* · ഫീസിൽ നിന്ന് കുറച്ചത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ഫെബ്രുവരി 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 വിദ്യാർത്ഥികൾ)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "പണമായോ ബാങ്ക് ട്രാൻസ്ഫറായോ അടച്ച ഫീസ് · Razorpay-ക്ക് പുറത്തുള്ള പേയ്മെന്റുകൾ · യഥാർത്ഥ WhatsApp · യഥാർത്ഥ Razorpay · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 12 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಮಾಲೀಕರು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಿದ್ದು: *{{2}}* · ಮಾಲೀಕರು ಕಳುಹಿಸಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ರೀಫಂಡ್: *{{3}}* · ಇನ್ನೂ ಸಂಗ್ರಹಿಸಬೇಕಾದದ್ದು: *{{4}}*\nಕಳುಹಿಸಿದ ನೆನಪುಗಳು: *{{5}}* · ಶುಲ್ಕದಿಂದ ಕಡಿಮೆ ಮಾಡಿದ್ದು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ಫೆಬ್ರವರಿ 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 ವಿದ್ಯಾರ್ಥಿಗಳು)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "ನಗದು ಅಥವಾ ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯಲ್ಲಿ ಕೊಟ್ಟ ಶುಲ್ಕ · Razorpay ಹೊರಗಿನ ಪಾವತಿಗಳು · ನಿಜವಾದ WhatsApp · ನಿಜವಾದ Razorpay · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 12 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nमालिक द्वारा मिला हुआ दर्ज: *{{2}}* · मालिक द्वारा भेजा हुआ दर्ज रिफंड: *{{3}}* · अभी लेना बाकी: *{{4}}*\nभेजी गई याद: *{{5}}* · फीस से घटाया: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · फरवरी 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 विद्यार्थी)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "नकद या बैंक ट्रांसफर से दी गई फीस · Razorpay के बाहर के भुगतान · असली WhatsApp · असली Razorpay · शब्दों की किसी मूल भाषी से जाँच · और 12 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nMarked paid by owner: *{{2}}* · Refunds marked sent by owner: *{{3}}* · Still to collect: *{{4}}*\nReminders sent: *{{5}}* · Taken off fees: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · Feb 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 students)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "fees paid in cash or by bank transfer · payments outside Razorpay · real WhatsApp · real Razorpay · a native speaker's review of the wording · and 12 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nഉടമ കിട്ടിയതായി രേഖപ്പെടുത്തിയത്: *{{2}}* · ഉടമ അയച്ചതായി രേഖപ്പെടുത്തിയ റീഫണ്ട്: *{{3}}* · ഇനിയും പിരിക്കാനുള്ളത്: *{{4}}*\nഅയച്ച ഓർമ്മപ്പെടുത്തലുകൾ: *{{5}}* · ഫീസിൽ നിന്ന് കുറച്ചത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ഫെബ്രുവരി 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 വിദ്യാർത്ഥികൾ)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "പണമായോ ബാങ്ക് ട്രാൻസ്ഫറായോ അടച്ച ഫീസ് · Razorpay-ക്ക് പുറത്തുള്ള പേയ്മെന്റുകൾ · യഥാർത്ഥ WhatsApp · യഥാർത്ഥ Razorpay · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 12 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "fee_monthly_report_upi_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಮಾಲೀಕರು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಿದ್ದು: *{{2}}* · ಮಾಲೀಕರು ಕಳುಹಿಸಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ರೀಫಂಡ್: *{{3}}* · ಇನ್ನೂ ಸಂಗ್ರಹಿಸಬೇಕಾದದ್ದು: *{{4}}*\nಕಳುಹಿಸಿದ ನೆನಪುಗಳು: *{{5}}* · ಶುಲ್ಕದಿಂದ ಕಡಿಮೆ ಮಾಡಿದ್ದು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Bright Tuition Centre · ಫೆಬ್ರವರಿ 2027",
+              "₹1,20,000",
+              "₹1,500",
+              "₹18,000 (3 ವಿದ್ಯಾರ್ಥಿಗಳು)",
+              "96",
+              "₹2,000",
+              "3",
+              "2",
+              "1",
+              "5",
+              "ನಗದು ಅಥವಾ ಬ್ಯಾಂಕ್ ವರ್ಗಾವಣೆಯಲ್ಲಿ ಕೊಟ್ಟ ಶುಲ್ಕ · Razorpay ಹೊರಗಿನ ಪಾವತಿಗಳು · ನಿಜವಾದ WhatsApp · ನಿಜವಾದ Razorpay · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 12 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

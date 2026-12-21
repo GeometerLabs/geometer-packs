@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-study-explainer",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Grounded study explainer (Wikipedia & NCERT) in Hindi, Kannada, Malayalam, and English for Classes 5-12: offline open-textbook snapshots with zero network calls, optional Wikimedia REST lookup with mandatory revision citation, 3 deterministic check questions, parent-facing consent for minors under 18, hard daily budget cap, and zero ads or tracking. Runs on the compiled Go study binary.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts --settings settings/village-library.example.json --tenant village-library --reviewed-by builder-review"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Jan Suvidha Copy & Help Desk",
+  "town": "Mandya",
+  "state": "Karnataka",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi", "kn", "ml"],
+  "mode": "fakes",
+  "host": "127.0.0.1",
+  "port": 8785,
+  "checklistsDir": "../checklists",
+  "operator": {
+    "name": "Raghavendra K.",
+    "role": "CSC & Xerox Shop Operator",
+    "phone": "+919845000101",
+    "language": "kn"
+  },
+  "limits": {
+    "dailyModelCapPerUser": 5,
+    "maxRemindersPerToken": 1,
+    "photoAutoWipe": true,
+    "allowAutoSubmit": false
+  },
+  "disclaimer": "Checklist and draft only — the issuing office decides eligibility."
+}

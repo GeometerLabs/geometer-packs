@@ -1,0 +1,30 @@
+{
+  "description": "Realistic Kharif soybean season expenses for local testing and hand-check verification.",
+  "farmers": {
+    "ramesh": "+919820002001",
+    "kavita": "+919820002002"
+  },
+  "season": {
+    "crop": "Soybean",
+    "season_name": "Kharif 2026",
+    "acres": 4.0,
+    "yield_quintals": 4.0
+  },
+  "expenses": [
+    "Soybean seed 4800",
+    "DAP 2400",
+    "Tractor 3 hrs 1800",
+    "Labour 1200",
+    "Pesticide spray 1800",
+    "Harvesting thresher 6000"
+  ],
+  "expected": {
+    "total_cost_inr": 18000,
+    "cost_per_acre_inr": 4500,
+    "break_even_per_quintal_inr": 4500,
+    "modal_rate_inr": 4800,
+    "commission_inr": 96,
+    "total_deductions_inr": 256,
+    "mandi_net_per_quintal_inr": 4544
+  }
+}

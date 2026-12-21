@@ -1,0 +1,8 @@
+{
+  "name": "Sharma Family & Kirana Bill Vault",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi", "ml", "kn"],
+  "reminder_days_before": [15, 3],
+  "spike_threshold_pct": 40,
+  "utility_categories": ["electricity", "gas", "water", "telecom", "broadband"]
+}

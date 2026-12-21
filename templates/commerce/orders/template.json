@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "orders",
+  "setup": "orders",
+  "steps": ["business", "deposit", "languages", "accounts", "character", "checks"],
+  "accounts": ["whatsapp", "payment"],
+  "settingsExample": "settings/annapurna-tiffins.example.json",
+  "runtime": "go",
+  "program": "orders"
+}

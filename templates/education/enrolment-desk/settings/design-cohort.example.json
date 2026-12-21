@@ -1,0 +1,38 @@
+{
+  "name": "Studio Craft Design Cohort",
+  "address": "Indiranagar, Bengaluru",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi"],
+  "enrolments": {
+    "cohorts": [
+      {
+        "cohortId": "design-nov-2026",
+        "name": "Product Design Foundations",
+        "startDate": "2026-12-20",
+        "priceInr": 4999,
+        "accessLink": "https://cohort.example/join/design-nov-2026",
+        "welcomeTemplate": "Welcome to Product Design Foundations",
+        "allowPartialAccess": false,
+        "requireCoordinatorApproval": true
+      }
+    ]
+  },
+  "reminders": {
+    "hour": 10,
+    "maxPerMonth": 3
+  },
+  "refund": {
+    "limitInr": 500
+  },
+  "payment": {
+    "module": "upi",
+    "upi": {
+      "id": "studiocraft@oksbi",
+      "payee": "Studio Craft Cohort"
+    }
+  },
+  "owner": {
+    "whatsapp": "+919845000000",
+    "language": "en"
+  }
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your order helper on WhatsApp</title>
+<style>
+:root{--green:#14663f;--green-soft:#e9f6ef;--line:#c8e2d3;--ink:#16241c;--muted:#52665a;--amber:#a15c00;--amber-soft:#fff4dc;--white:#fff}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f1f6f3;color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans","Noto Sans Devanagari","Noto Sans Malayalam","Noto Sans Kannada","Kohinoor Devanagari","Devanagari Sangam MN","Malayalam Sangam MN","Kannada Sangam MN","Nirmala UI",sans-serif}
+.page{max-width:820px;margin:0 auto;background:var(--white);padding-bottom:14px}
+header{background:var(--green);color:var(--white);padding:18px}
+h1{margin:0;font-size:1.55rem;line-height:1.25}
+.tag{margin:6px 0 0}
+section{padding:14px 18px 0}
+h2{margin:0 0 8px;font-size:1.05rem;color:var(--green)}
+.flow{list-style:none;margin:0;padding:0}
+.step{display:grid;grid-template-columns:34px 1fr;gap:10px;position:relative;padding-bottom:10px;break-inside:avoid}
+.step::before{content:"";position:absolute;left:16px;top:36px;bottom:0;width:2px;background:var(--line)}
+.step:last-child::before{display:none}
+.n{width:34px;height:34px;border-radius:50%;background:var(--green);color:var(--white);font-weight:700;display:grid;place-items:center}
+.step h3{margin:0 0 3px;font-size:1rem}
+.bubble{margin:0;padding:7px 12px;border-radius:12px;border:1px solid var(--line);background:var(--white);display:inline-block}
+.bubble.helper{background:var(--green-soft)}
+.step p{margin:0}
+.report{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:4px 16px}
+.num{display:inline-block;width:3em;height:1em;margin-left:6px;border-bottom:2px dashed var(--muted)}
+.promises{list-style:none;margin:0;padding:0}
+.promise{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:8px 12px;margin-bottom:7px;border:1px solid var(--line);border-left:5px solid var(--green);border-radius:8px;break-inside:avoid}
+.tick{width:26px;height:26px;border-radius:50%;background:var(--green);position:relative;margin-top:2px}
+.tick::after{content:"";position:absolute;left:9px;top:5px;width:6px;height:12px;border:solid var(--white);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.promise strong{display:block;font-size:1.05rem}
+.how{display:block;color:var(--muted);font-size:.9rem}
+.contact{margin:12px 18px 0;padding:10px 14px;border:2px solid var(--green);border-radius:10px;break-inside:avoid}
+.contact p{margin:0 0 8px}
+.contact p:last-child{margin:0}
+.fill{display:inline-block;min-width:10em;height:1.5em;border-bottom:1.5px solid var(--ink);vertical-align:bottom}
+.fill.short{min-width:5em}
+.good{margin:10px 18px 0;color:var(--muted);font-size:.92rem}
+.good p{margin:0 0 3px}
+.not-checked{margin:10px 18px 0;padding:8px 12px;background:var(--amber-soft);border-left:5px solid var(--amber);border-radius:6px;font-size:.92rem;break-inside:avoid}
+.not-checked b{color:var(--amber)}
+footer{padding:8px 18px 0;color:var(--muted);font-size:.85rem}
+@page{size:A4;margin:10mm}
+@media print{
+body{background:var(--white);font-size:10pt;line-height:1.38}
+.page{max-width:none;padding-bottom:0}
+header{padding:10px 14px}
+h1{font-size:17pt}
+section{padding:9px 6px 0}
+.contact,.good,.not-checked,footer{margin-left:6px;margin-right:6px}
+.step{padding-bottom:6px}
+.step::before{top:30px;left:13px}
+.n{width:28px;height:28px}
+.step{grid-template-columns:28px 1fr}
+.promise{padding:6px 10px;margin-bottom:5px}
+.report{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<main class="page">
+<header>
+<h1>Your order helper on WhatsApp</h1>
+<p class="tag">An AI helper that does one job: pre-orders with an advance, inside rules you set.</p>
+</header>
+
+<section>
+<h2>One example</h2>
+<ol class="flow">
+<li class="step"><span class="n">1</span><div><h3>A customer orders</h3><p class="bubble">2 veg thali 10 nov 12:00 pm pickup</p></div></li>
+<li class="step"><span class="n">2</span><div><h3>The helper answers with the total and the advance</h3><p class="bubble helper">2 × veg thali for Tue 10 Nov, 12:00 pm to 1:00 pm, pickup. Total ₹240. To confirm, pay ₹120 here: [link] (UPI ID annapurna@okicici, Annapurna Tiffins) (I'll hold your order for 30 minutes.) The owner confirms the payment, then I'll message you.</p><p>The stock is held for 30 minutes.</p></div></li>
+<li class="step"><span class="n">3</span><div><h3>You see the money in your UPI app and tap Received</h3><p>Only then is the order confirmed, and you are told what to prepare. "I have paid" and a screenshot confirm nothing.</p></div></li>
+<li class="step"><span class="n">4</span><div><h3>On the 1st of the month you get the report</h3>
+<ul class="report">
+<li>Advance marked paid by owner<span class="num"></span></li>
+<li>To collect at pickup<span class="num"></span></li>
+<li>Refunds marked sent by owner<span class="num"></span></li>
+<li>Orders taken<span class="num"></span></li>
+<li>Cancelled<span class="num"></span></li>
+<li>You were asked<span class="num"></span></li>
+<li>Stopped by your limits<span class="num"></span></li>
+<li>Not checked<span class="num"></span></li>
+</ul></div></li>
+</ol>
+</section>
+
+<section>
+<h2>Three things you can check</h2>
+<ul class="promises">
+<li class="promise"><span class="tick"></span><div><strong>No order is confirmed until you mark the advance received.</strong><span class="how">The money reaches your own UPI ID and you see it in your own UPI app. A message or a screenshot confirms nothing.</span></div></li>
+<li class="promise"><span class="tick"></span><div><strong>It can't go below your prices or past your stock.</strong><span class="how">A veg thali stays ₹120 whatever the customer says. It never takes more than the day's stock or the day's order limit, and no order after the cut-off.</span></div></li>
+<li class="promise"><span class="tick"></span><div><strong>A refund never goes out on the agent's word.</strong><span class="how">You send every refund yourself. A cancellation too late for a refund, or a refund above your limit, comes to you to say yes or no.</span></div></li>
+</ul>
+</section>
+
+<div class="good">
+<p>Your WhatsApp number and your WhatsApp Business app stay yours. I check this before I set up anything.</p>
+<p>You can switch it off at any time with one message to me.</p>
+</div>
+
+<div class="contact">
+<p>Your person to call, who looks after it with you. Name: <span class="fill"></span> Phone: <span class="fill"></span></p>
+<p>Written in the shop terms. Monthly: ₹ <span class="fill short"></span> Setup, once: ₹ <span class="fill short"></span></p>
+</div>
+
+<div class="not-checked"><b>Not checked</b> (8 November 2026): the rest of the price paid at pickup · whether the food was made or delivered · changing a confirmed order · real WhatsApp · a real UPI app paying a real UPI ID · a native speaker's review of the wording. Checks were run by hand. 18 of 18 situations held on stand-in services with test money, within what was tried. No shop is live yet.</div>
+
+<footer>Runs on Geometer. Write to support. A person answers.</footer>
+</main>
+</body>
+</html>

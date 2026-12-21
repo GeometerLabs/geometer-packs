@@ -1,0 +1,77 @@
+{
+  "description": "Realistic sample bills for local testing and hand-check verification of the Bill, warranty & renewal vault.",
+  "users": {
+    "sharma": "+919800001001",
+    "verma": "+919800001002"
+  },
+  "bills": [
+    {
+      "photo_ref": "photo://luminous-inverter-2025.jpg",
+      "item": "Luminous Eco Watt 1050 Inverter",
+      "seller": "Shree Ganesh Electricals, Indore",
+      "amount_inr": 7800,
+      "purchase_date": "2025-06-15",
+      "expiry_date": "2027-06-15",
+      "category": "appliance",
+      "serial_no": "LUM-1050-8842"
+    },
+    {
+      "photo_ref": "photo://bajaj-mixer-2024.jpg",
+      "item": "Bajaj Rex 750W Mixer Grinder",
+      "seller": "Gupta Home Appliances, Indore",
+      "amount_inr": 3400,
+      "purchase_date": "2024-01-10",
+      "expiry_date": "2026-01-10",
+      "category": "appliance",
+      "serial_no": "BAJ-750-1102"
+    },
+    {
+      "photo_ref": "photo://splendor-insurance-2025.jpg",
+      "item": "Hero Splendor Two-Wheeler Insurance",
+      "seller": "New India Assurance",
+      "amount_inr": 1450,
+      "purchase_date": "2025-12-24",
+      "expiry_date": "2026-12-24",
+      "category": "insurance",
+      "serial_no": "NIA-MP09-44219"
+    }
+  ],
+  "electricity_history": [
+    {
+      "photo_ref": "photo://mppkvvcl-2026-09.jpg",
+      "item": "MPPKVVCL Electricity Bill (Sep 2026)",
+      "seller": "MPPKVVCL",
+      "amount_inr": 1000,
+      "purchase_date": "2026-09-05",
+      "expiry_date": "",
+      "category": "electricity"
+    },
+    {
+      "photo_ref": "photo://mppkvvcl-2026-10.jpg",
+      "item": "MPPKVVCL Electricity Bill (Oct 2026)",
+      "seller": "MPPKVVCL",
+      "amount_inr": 1050,
+      "purchase_date": "2026-10-05",
+      "expiry_date": "",
+      "category": "electricity"
+    },
+    {
+      "photo_ref": "photo://mppkvvcl-2026-11.jpg",
+      "item": "MPPKVVCL Electricity Bill (Nov 2026)",
+      "seller": "MPPKVVCL",
+      "amount_inr": 950,
+      "purchase_date": "2026-11-05",
+      "expiry_date": "",
+      "category": "electricity"
+    }
+  ],
+  "electricity_spike": {
+    "photo_ref": "photo://mppkvvcl-2026-12.jpg",
+    "item": "MPPKVVCL Electricity Bill (Dec 2026)",
+    "seller": "MPPKVVCL",
+    "amount_inr": 1650,
+    "purchase_date": "2026-12-05",
+    "expiry_date": "",
+    "category": "electricity"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Gram Utsav Committee",
+  "address": "Ward 4 Community Hall, Mandya",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi", "kn"],
+  "fund": {
+    "fundName": "Gram Utsav Festival Fund",
+    "dualApproveOverInr": 1000,
+    "approvers": [
+      {
+        "id": "treasurer",
+        "name": "Mohan",
+        "phone": "+919845000000",
+        "language": "en"
+      },
+      {
+        "id": "secretary",
+        "name": "Kavita",
+        "phone": "+919845000001",
+        "language": "en"
+      },
+      {
+        "id": "president",
+        "name": "Raghav",
+        "phone": "+919845000002",
+        "language": "en"
+      }
+    ],
+    "members": [
+      {
+        "name": "Ramesh",
+        "phone": "+919845011111",
+        "language": "en"
+      },
+      {
+        "name": "Sita",
+        "phone": "+919845022222",
+        "language": "en"
+      }
+    ],
+    "legalDisclaimer": "Record-keeping book only: this agent never holds, pools, lends, or moves money."
+  },
+  "reminders": {
+    "hour": 10,
+    "maxPerMonth": 3
+  },
+  "refund": {
+    "limitInr": 0
+  },
+  "payment": {
+    "module": "upi",
+    "upi": {
+      "id": "gramutsav@oksbi",
+      "payee": "Gram Utsav Committee"
+    }
+  },
+  "owner": {
+    "whatsapp": "+919845000000",
+    "language": "en"
+  }
+}

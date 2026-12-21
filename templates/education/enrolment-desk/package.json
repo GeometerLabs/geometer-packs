@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-enrolment-desk",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Cohort enrolment and access desk on the Geometer Fees Go runtime: reconciles cohort roster and verified payment CSVs into 4 buckets, blocks screenshot-only unlocks, requires coordinator approval to dispatch welcome/access links once, flags refunds for revocation, and respects STOP. Zero npm dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts --settings settings/design-cohort.example.json --tenant design-cohort --reviewed-by builder"
+  }
+}

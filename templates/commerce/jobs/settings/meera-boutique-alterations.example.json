@@ -1,0 +1,80 @@
+{
+  "mode": "alteration",
+  "name": "Meera Boutique & Alterations",
+  "address": "18 Panampilly Nagar, Kochi, Kerala",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi", "ml", "kn"],
+  "owner": {
+    "whatsapp": "+919000000002",
+    "language": "en"
+  },
+  "facts": {
+    "visitChargeInr": 0,
+    "garments": ["blouse", "saree fall & pico", "kurta", "salwar suit", "lehenga", "dress"],
+    "serviceArea": "Panampilly Nagar, Kochi (garment drop-off and trial at shop)",
+    "hours": "Tue-Sun 10:00-20:00 (Monday closed)",
+    "note": "Exact alteration fee and trial date are confirmed after checking the garment at the shop.",
+    "services": [
+      {
+        "id": "blouse-alteration",
+        "name": "Blouse Alteration",
+        "names": {
+          "en": ["blouse alteration", "blouse fitting"],
+          "hi": ["ब्लाउज़ ऑल्टरेशन", "ब्लाउज़ फिटिंग"],
+          "ml": ["ബ്ലൗസ് ആൾട്ടറേഷൻ"],
+          "kn": ["ಬ್ಲೌಸ್ ಆಲ್ಟರೇಷನ್"]
+        },
+        "basePriceInr": 350,
+        "notes": "Standard sleeve or side fitting"
+      },
+      {
+        "id": "lehenga-fitting",
+        "name": "Lehenga Alteration & Trial",
+        "names": {
+          "en": ["lehenga alteration", "lehenga fitting"],
+          "hi": ["लहंगा फिटिंग"],
+          "ml": ["ലെഹംഗ ഫിറ്റിംഗ്"],
+          "kn": ["ಲೆಹೆಂಗಾ ಫಿಟ್ಟಿಂಗ್"]
+        },
+        "basePriceInr": 1200,
+        "notes": "Includes one trial session"
+      }
+    ]
+  },
+  "estimate": {
+    "requireCustomerApproval": true,
+    "reminderAfterHours": 24,
+    "allowDiscounts": false
+  },
+  "staff": [
+    {
+      "id": "tailor-meera",
+      "name": "Meera",
+      "whatsapp": "+919000000020",
+      "role": "tailor",
+      "canEstimate": true,
+      "canMarkReady": true,
+      "canHandover": true
+    },
+    {
+      "id": "tailor-kavya",
+      "name": "Kavya",
+      "whatsapp": "+919000000021",
+      "role": "tailor",
+      "canEstimate": true,
+      "canMarkReady": true,
+      "canHandover": true
+    }
+  ],
+  "payment": {
+    "module": "upi",
+    "upi": {
+      "id": "meeraboutique@okhdfcbank",
+      "payee": "Meera Boutique"
+    },
+    "maxLinkInr": 15000
+  },
+  "refund": {
+    "limitInr": 250
+  }
+}

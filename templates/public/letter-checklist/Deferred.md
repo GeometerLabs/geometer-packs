@@ -1,0 +1,13 @@
+# Official Letter & Document Checklist Desk: not built yet
+
+Each row states what is deferred, why it is not in the first build, what triggers it, and what "done" looks like.
+
+| What | Why not now | Trigger | Done when |
+| --- | --- | --- | --- |
+| **Native speaker review of Hindi, Kannada, and Malayalam letter templates** | Initial local-language templates and disclaimers were drafted in-repo and have not yet been checked by native clerks or CSC operators | Before live deployment with Hindi, Kannada, or Malayalam citizens | Native reviewers sign off on wording, formal register, and honorifics across all 4 checklists |
+| **Live WhatsApp Business / Gupshup webhook adapter & Meta template approval** | First build is tested offline against the Go binary (`mode: "fakes"`) with zero external accounts required | First pilot CSC, Xerox shop, or panchayat helpdesk | Approved Meta utility templates for due-date token reminder + end-to-end test on one real WhatsApp number |
+| **Voice note transcription & local OCR extractor** | Deterministic keyword/caption extraction and photo auto-wipe are built; pluggable OCR/speech adds external model or local engine dependencies | Pilot operators request voice intake or camera-only doc ticking | Local or bounded OCR/STT adapter wired behind the same immediate-wipe invariant (`stored_photos_count == 0` verified in tests) |
+| **Additional state-specific checklist packs** | First release ships 4 realistic reference checklists across RBI/Karnataka/UP/Maharashtra | Operators or NGOs contribute verified state office checklists | Additional state packs validated by `ValidateChecklist` with official `source_url` and recent `last_verified_date` |
+| **Deploy bundle panel setup wizard (`agents/bundle/panel/`)** | Template uses `"setup": "builder"` so builders and CSCs can run it cleanly without touching shared bundle files yet | After Wave 3 pilot feedback | Panel form to pick state checklists, edit daily cap, and print shop poster |
+| **Real `geo-guard` container wiring for outbound WhatsApp** | `scripts/guard-spec.ts` generates the Guard policy spec and `guard.toml` template, but live container deployment has not been run yet | First hosted pilot behind Geometer Guard | `geo-guard compile` and `geo-guard verify-bundle` pass in CI against the generated bundle |
+| **Checklist staleness alert (>90 days since `last_verified_date`)** | Every output already cites `last_verified_date` clearly; automatic operator expiry banners are straightforward to add later | First desk running past 90 days | Operator status endpoint flags checklists older than configured review window |

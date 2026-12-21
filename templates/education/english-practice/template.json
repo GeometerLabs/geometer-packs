@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "english-practice",
+  "setup": "builder",
+  "steps": ["service", "packs", "languages", "accounts", "budget", "checks"],
+  "accounts": ["whatsapp"],
+  "settingsExample": "settings/town-learners.example.json",
+  "runtime": "go",
+  "program": "study"
+}

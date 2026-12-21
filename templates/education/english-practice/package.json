@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-english-practice",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Everyday English practice (W3.4 public-access variant): curated versioned packs (workplace-emails, job-interviews, customer-messages, everyday-phrases), 5 prompts per daily lesson (4 button MCQs + 1 short rewrite), bounded rewrite feedback with clean button-only fallback under per-user daily cap, idempotent SQLite session accounting, honest completion notes, adult-first (parent consent for minors), zero ads/tracking, and STOP opt-out. Runs on the compiled Go study binary.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts --settings settings/town-learners.example.json --tenant town-learners --reviewed-by builder-review"
+  }
+}

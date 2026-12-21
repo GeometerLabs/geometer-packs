@@ -1,0 +1,234 @@
+{
+  "name": "Sweet Crumb Bakery",
+  "address": "14 Indiranagar 2nd Stage, Bengaluru",
+  "timezone": "Asia/Kolkata",
+  "languages": [
+    "en",
+    "hi",
+    "ml",
+    "kn"
+  ],
+  "menu": [
+    {
+      "id": "chocolate-truffle-1kg",
+      "names": {
+        "en": [
+          "Chocolate Truffle 1kg",
+          "truffle 1kg",
+          "chocolate truffle"
+        ],
+        "hi": [
+          "चॉकलेट ट्रफल 1 किलो",
+          "चॉकलेट केक 1 किलो"
+        ],
+        "ml": [
+          "ചോക്ലേറ്റ് ട്രഫിൾ 1 കിലോ",
+          "ചോക്ലേറ്റ് കേക്ക് 1 കിലോ"
+        ],
+        "kn": [
+          "ಚಾಕೊಲೇಟ್ ಟ್ರಫಲ್ 1 ಕೆಜಿ",
+          "ಚಾಕೊಲೇಟ್ ಕೇಕ್ 1 ಕೆಜಿ"
+        ]
+      },
+      "priceInr": 1200,
+      "dailyStock": 10
+    },
+    {
+      "id": "eggless-butterscotch-half",
+      "names": {
+        "en": [
+          "Eggless Butterscotch 0.5kg",
+          "butterscotch half kg",
+          "butterscotch"
+        ],
+        "hi": [
+          "एगलेस बटरस्कॉच आधा किलो",
+          "बटरस्कॉच केक"
+        ],
+        "ml": [
+          "എഗ്ഗ്‌ലെസ് ബട്ടർസ്കോച്ച് അര കിലോ",
+          "ബട്ടർസ്കോച്ച് കേക്ക്"
+        ],
+        "kn": [
+          "ಎಗ್‌ಲೆಸ್ ಬಟರ್‌ಸ್ಕಾಚ್ ಅರ್ಧ ಕೆಜಿ",
+          "ಬಟರ್‌ಸ್ಕಾಚ್ ಕೇಕ್"
+        ]
+      },
+      "priceInr": 650,
+      "dailyStock": 12
+    },
+    {
+      "id": "red-velvet-cupcakes",
+      "names": {
+        "en": [
+          "Red Velvet Cupcakes (Box of 6)",
+          "red velvet cupcakes",
+          "cupcakes"
+        ],
+        "hi": [
+          "रेड वेलवेट कपकेक",
+          "कपकेक"
+        ],
+        "ml": [
+          "റെഡ് വെൽവെറ്റ് കപ്പ്കേക്ക്",
+          "കപ്പ്കേക്ക്"
+        ],
+        "kn": [
+          "ರೆಡ್ ವೆಲ್ವೆಟ್ ಕಪ್‌ಕೇಕ್",
+          "ಕಪ್‌ಕೇಕ್"
+        ]
+      },
+      "priceInr": 480,
+      "dailyStock": 20
+    },
+    {
+      "id": "sourdough-loaf",
+      "names": {
+        "en": [
+          "Country Sourdough Loaf",
+          "sourdough",
+          "bread"
+        ],
+        "hi": [
+          "सोरडो ब्रेड",
+          "ब्रेड"
+        ],
+        "ml": [
+          "സോർഡോ ബ്രെഡ്",
+          "ബ്രെഡ്"
+        ],
+        "kn": [
+          "ಸೋರ್ಡೋ ಬ್ರೆಡ್",
+          "ಬ್ರೆಡ್"
+        ]
+      },
+      "priceInr": 280,
+      "dailyStock": 20
+    }
+  ],
+  "orders": {
+    "maxPerDay": 25,
+    "maxItemsPerOrder": 4,
+    "daysAhead": 14
+  },
+  "cutoff": {
+    "daysBefore": 1,
+    "time": "19:30"
+  },
+  "pickup": {
+    "slots": [
+      {
+        "id": "morning",
+        "from": "10:00",
+        "to": "12:00",
+        "names": {
+          "en": [
+            "morning"
+          ],
+          "hi": [
+            "सुबह"
+          ],
+          "ml": [
+            "രാവിലെ"
+          ],
+          "kn": [
+            "ಬೆಳಿಗ್ಗೆ"
+          ]
+        }
+      },
+      {
+        "id": "evening",
+        "from": "16:00",
+        "to": "18:00",
+        "names": {
+          "en": [
+            "evening"
+          ],
+          "hi": [
+            "शाम"
+          ],
+          "ml": [
+            "വൈകുന്നേരം"
+          ],
+          "kn": [
+            "ಸಂಜೆ"
+          ]
+        }
+      }
+    ]
+  },
+  "delivery": {
+    "slots": [
+      {
+        "id": "morning-delivery",
+        "from": "10:30",
+        "to": "12:30",
+        "names": {
+          "en": [
+            "morning delivery"
+          ],
+          "hi": [
+            "सुबह डिलीवरी"
+          ],
+          "ml": [
+            "രാവിലെ ഡെലിവറി"
+          ],
+          "kn": [
+            "ಬೆಳಿಗ್ಗೆ ಡೆಲಿವರಿ"
+          ]
+        }
+      },
+      {
+        "id": "evening-delivery",
+        "from": "17:00",
+        "to": "19:00",
+        "names": {
+          "en": [
+            "evening delivery"
+          ],
+          "hi": [
+            "शाम डिलीवरी"
+          ],
+          "ml": [
+            "വൈകുന്നേരം ഡെലിവറി"
+          ],
+          "kn": [
+            "ಸಂಜೆ ಡೆಲಿವರಿ"
+          ]
+        }
+      }
+    ],
+    "area": [
+      "Indiranagar",
+      "Koramangala",
+      "Domlur",
+      "Ulsoor"
+    ]
+  },
+  "advance": {
+    "mode": "part",
+    "percent": 50,
+    "holdMinutes": 30
+  },
+  "cancellation": {
+    "windowHours": 18
+  },
+  "refund": {
+    "limitInr": 1000
+  },
+  "payment": {
+    "module": "upi",
+    "upi": {
+      "id": "sweetcrumb@okaxis",
+      "payee": "Sweet Crumb Bakery"
+    }
+  },
+  "owner": {
+    "whatsapp": "+919800000010",
+    "language": "en",
+    "approveOverInr": 3000
+  },
+  "batchSheet": {
+    "sendAtHour": 20
+  }
+}

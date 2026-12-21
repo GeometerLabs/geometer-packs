@@ -1,0 +1,11 @@
+ticket_id,order_id,action,amount,currency,reason,plan_tier,order_paid,purchased_on,ticket_on,paid_on
+T-101,O-501,refund,999,INR,billing_error,,999,2026-11-02,2026-11-05,2026-11-05
+T-101,O-501,refund,999,INR,billing_error,,999,2026-11-02,2026-11-05,2026-11-06
+T-102,O-502,refund,1200,INR,service_outage,,1200,2026-10-01,2026-11-03,2026-11-04
+T-103,O-503,credit,500,INR,service_outage,,2400,2026-11-10,2026-11-12,2026-11-12
+T-103,O-503,refund,800,INR,service_outage,,2400,2026-11-10,2026-11-12,2026-11-13
+T-104,O-504,refund,3000,INR,billing_error,,3000,2026-11-14,2026-11-15,2026-11-15
+T-105,O-505,refund,700,INR,changed_mind,,700,2026-11-16,2026-11-17,2026-11-17
+T-106,O-506,refund,1499,INR,duplicate_charge,,1499,2026-11-18,2026-11-18,2026-11-18
+T-107,O-506,refund,1499,INR,duplicate_charge,,1499,2026-11-18,2026-11-19,2026-11-20
+T-108,O-507,refund,4999,INR,billing_error,addon_onboarding,4999,2026-11-20,2026-11-21,2026-11-21

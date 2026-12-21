@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "letter-checklist",
+  "setup": "builder",
+  "accounts": ["whatsapp"],
+  "settingsExample": "settings/jan-suvidha-desk.example.json",
+  "runtime": "go",
+  "program": "desk"
+}

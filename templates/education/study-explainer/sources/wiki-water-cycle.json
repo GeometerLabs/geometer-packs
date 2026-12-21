@@ -1,0 +1,128 @@
+{
+  "id": "wiki-water-cycle",
+  "kind": "wikipedia",
+  "title": "Water Cycle",
+  "topicKeywords": ["water cycle", "evaporation", "condensation", "precipitation", "जल चक्र"],
+  "gradeMin": 5,
+  "gradeMax": 12,
+  "sourceRef": "https://en.wikipedia.org/wiki/Water_cycle",
+  "revisionDate": "2026-11-15",
+  "license": "CC-BY-SA 4.0",
+  "summary": "The water cycle describes the continuous movement of water on, above, and below Earth's surface through evaporation, condensation, precipitation, and collection.",
+  "keyTerms": [
+    {
+      "term": "Evaporation",
+      "simpleMeaning": {
+        "en": "Liquid water turning into water vapour when heated by the Sun",
+        "hi": "सूर्य की गर्मी से पानी का भाप (वाष्प) बनना",
+        "kn": "ಸೂರ್ಯನ ಶಾಖದಿಂದ ನೀರು ಆವಿಯಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+        "ml": "സൂര്യതാപത്താൽ വെള്ളം നീരാവിയായി മാറുന്ന പ്രക്രിയ"
+      }
+    },
+    {
+      "term": "Condensation",
+      "simpleMeaning": {
+        "en": "Water vapour cooling high in the sky to form clouds",
+        "hi": "आसमान में भाप का ठंडा होकर बादल बनना",
+        "kn": "ಆಕಾಶದಲ್ಲಿ ನೀರಾವಿ ತಣ್ಣಗಾಗಿ ಮೋಡಗಳಾಗುವ ಪ್ರಕ್ರಿಯೆ",
+        "ml": "നീരാവി തണുത്ത് മേഘങ്ങളായി മാറുന്ന പ്രക്രിയ"
+      }
+    },
+    {
+      "term": "Precipitation",
+      "simpleMeaning": {
+        "en": "Water falling back to Earth as rain, snow, or hail",
+        "hi": "बारिश, बर्फ या ओलों के रूप में पानी का धरती पर गिरना",
+        "kn": "ಮಳೆ, ಹಿಮ ಅಥವಾ ಆಲಿಕಲ್ಲಾಗಿ ನೀರು ಭೂಮಿಗೆ ಬೀಳುವುದು",
+        "ml": "മഴയായോ മഞ്ഞായോ വെള്ളം ഭൂമിയിലേക്ക് പതിക്കുന്നത്"
+      }
+    }
+  ],
+  "explanations": {
+    "en": {
+      "5-7": "The Sun warms water in ponds and seas so it rises as vapour (Evaporation). High up, it cools into clouds (Condensation) and falls back as rain (Precipitation).",
+      "8-10": "In the Water Cycle, solar heat drives Evaporation from water bodies; rising vapour cools into clouds via Condensation and returns to Earth as Precipitation, replenishing rivers and groundwater.",
+      "11-12": "The hydrological Water Cycle continuously exchanges water between oceans, atmosphere, and land through Evaporation, transpiration, Condensation, Precipitation, and surface/subsurface runoff."
+    },
+    "hi": {
+      "5-7": "सूर्य की गर्मी से तालाब और समुद्र का पानी भाप बनकर ऊपर उठता है (Evaporation)। ऊपर ठंडा होकर बादल बनता है (Condensation) और बारिश बनकर गिरता है (Precipitation)।",
+      "8-10": "Water Cycle में सूर्य की गर्मी से जल स्रोतों में Evaporation होता है। ऊपर जाकर भाप Condensation द्वारा बादल बनाती है और Precipitation (वर्षा) के रूप में वापस धरती पर आती है।",
+      "11-12": "Water Cycle महासागर, वायुमंडल और भूमि के बीच Evaporation, वाष्पोत्सर्जन, Condensation और Precipitation के माध्यम से जल का निरंतर चक्रण है।"
+    },
+    "kn": {
+      "5-7": "ಸೂರ್ಯನ ಬಿಸಿಲಿನಿಂದ ನೀರು ಆವಿಯಾಗಿ ಮೇಲಕ್ಕೆ ಏರುತ್ತದೆ (Evaporation). ಮೇಲೆ ತಣ್ಣಗಾಗಿ ಮೋಡವಾಗುತ್ತದೆ (Condensation) ಮತ್ತು ಮಳೆಯಾಗಿ ಬೀಳುತ್ತದೆ (Precipitation).",
+      "8-10": "Water Cycle ನಲ್ಲಿ ಸೂರ್ಯನ ಶಾಖದಿಂದ Evaporation ನಡೆಯುತ್ತದೆ. ನೀರಾವಿ ತಣ್ಣಗಾಗಿ Condensation ಮೂಲಕ ಮೋಡಗಳಾಗಿ Precipitation (ಮಳೆ) ರೂಪದಲ್ಲಿ ಭೂಮಿಗೆ ಮರಳುತ್ತದೆ.",
+      "11-12": "Water Cycle ಸಮುದ್ರ, ವಾತಾವರಣ ಮತ್ತು ಭೂಮಿಯ ನಡುವೆ Evaporation, Condensation ಮತ್ತು Precipitation ಮೂಲಕ ನೀರಿನ ನಿರಂತರ ಚಲನೆಯನ್ನು ವಿವರಿಸುತ್ತದೆ."
+    },
+    "ml": {
+      "5-7": "സൂര്യന്റെ ചൂടിൽ വെള്ളം നീരാവിയായി ഉയരുന്നു (Evaporation). മുകളിൽ തണുത്ത് മേഘങ്ങളാകുന്നു (Condensation), തുടർന്ന് മഴയായി താഴെ വീഴുന്നു (Precipitation).",
+      "8-10": "Water Cycle-ൽ സൂര്യതാപം മൂലം Evaporation നടക്കുന്നു. നീരാവി തണുത്ത് Condensation വഴി മേഘങ്ങളായി മാറി Precipitation (മഴ) ആയി ഭൂമിയിലേക്ക് മടങ്ങുന്നു.",
+      "11-12": "സമുദ്രം, അന്തരീക്ഷം, ഭൂമി എന്നിവയ്ക്കിടയിൽ Evaporation, Condensation, Precipitation എന്നിവയിലൂടെ നടക്കുന്ന ജലചക്രമാണ് Water Cycle."
+    }
+  },
+  "checkQuestions": [
+    {
+      "index": 1,
+      "prompt": {
+        "en": "What is the change of liquid water into water vapour called?",
+        "hi": "पानी के भाप में बदलने को क्या कहते हैं?",
+        "kn": "ನೀರು ನೀರಾವಿಯಾಗಿ ಬದಲಾಗುವುದನ್ನು ಏನೆಂದು ಕರೆಯುತ್ತಾರೆ?",
+        "ml": "വെള്ളം നീരാവിയായി മാറുന്നതിനെ എന്ത് പറയുന്നു?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Evaporation", "hi": "Evaporation", "kn": "Evaporation", "ml": "Evaporation" } },
+        { "id": "B", "text": { "en": "Freezing", "hi": "Freezing", "kn": "Freezing", "ml": "Freezing" } },
+        { "id": "C", "text": { "en": "Melting", "hi": "Melting", "kn": "Melting", "ml": "Melting" } }
+      ],
+      "correctOption": "A",
+      "explanation": {
+        "en": "Evaporation happens when heat turns liquid water into water vapour.",
+        "hi": "गर्मी से पानी का भाप बनना Evaporation कहलाता है।",
+        "kn": "ಶಾಖದಿಂದ ನೀರು ಆವಿಯಾಗುವುದನ್ನು Evaporation ಎನ್ನುತ್ತಾರೆ.",
+        "ml": "ചൂട് കൊണ്ട് വെള്ളം നീരാവിയാകുന്നതാണ് Evaporation."
+      }
+    },
+    {
+      "index": 2,
+      "prompt": {
+        "en": "Which stage forms clouds when water vapour cools?",
+        "hi": "भाप के ठंडा होकर बादल बनने की प्रक्रिया क्या है?",
+        "kn": "ನೀರಾವಿ ತಣ್ಣಗಾಗಿ ಮೋಡಗಳಾಗುವ ಹಂತ ಯಾವುದು?",
+        "ml": "നീരാവി തണുത്ത് മേഘങ്ങൾ രൂപപ്പെടുന്ന ഘട്ടം ഏതാണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Erosion", "hi": "Erosion", "kn": "Erosion", "ml": "Erosion" } },
+        { "id": "B", "text": { "en": "Condensation", "hi": "Condensation", "kn": "Condensation", "ml": "Condensation" } },
+        { "id": "C", "text": { "en": "Digestion", "hi": "Digestion", "kn": "Digestion", "ml": "Digestion" } }
+      ],
+      "correctOption": "B",
+      "explanation": {
+        "en": "Condensation cools water vapour into tiny cloud droplets.",
+        "hi": "Condensation में भाप ठंडी होकर बादल की नन्हीं बूँदें बनाती है।",
+        "kn": "Condensation ನೀರಾವಿಯನ್ನು ತಣ್ಣಗಾಗಿಸಿ ಮೋಡದ ಹನಿಗಳನ್ನಾಗಿ ಮಾಡುತ್ತದೆ.",
+        "ml": "നീരാവി തണുത്ത് മേഘത്തുള്ളികളാകുന്നതാണ് Condensation."
+      }
+    },
+    {
+      "index": 3,
+      "prompt": {
+        "en": "Rain falling back to Earth is an example of what?",
+        "hi": "बारिश का धरती पर गिरना किसका उदाहरण है?",
+        "kn": "ಮಳೆ ಭೂಮಿಗೆ ಬೀಳುವುದು ಯಾವುದರ ಉದಾಹರಣೆ?",
+        "ml": "മഴ ഭൂമിയിലേക്ക് പെയ്യുന്നത് എന്തിന്റെ ഉദാഹരണമാണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Evaporation", "hi": "Evaporation", "kn": "Evaporation", "ml": "Evaporation" } },
+        { "id": "B", "text": { "en": "Photosynthesis", "hi": "Photosynthesis", "kn": "Photosynthesis", "ml": "Photosynthesis" } },
+        { "id": "C", "text": { "en": "Precipitation", "hi": "Precipitation", "kn": "Precipitation", "ml": "Precipitation" } }
+      ],
+      "correctOption": "C",
+      "explanation": {
+        "en": "Precipitation is water returning from clouds to Earth as rain, snow, or hail.",
+        "hi": "बादलों से वर्षा या बर्फ के रूप में पानी का गिरना Precipitation है।",
+        "kn": "ಮೋಡಗಳಿಂದ ಮಳೆ ಅಥವಾ ಹಿಮವಾಗಿ ನೀರು ಬೀಳುವುದೇ Precipitation.",
+        "ml": "മേഘങ്ങളിൽ നിന്ന് മഴയായോ മഞ്ഞായോ വെള്ളം വീഴുന്നതാണ് Precipitation."
+      }
+    }
+  ]
+}

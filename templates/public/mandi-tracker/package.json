@@ -1,0 +1,12 @@
+{
+  "name": "geometer-template-mandi-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Mandi net-price & season cost tracker (W3.6 / T22): private per-farmer SQLite season input-cost ledger, exact break-even per quintal, dated official mandi modal-rate adapter (refuses stale >48h or missing feeds), and deterministic Go net-in-hand comparison against local trader offers. No external dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts"
+  }
+}

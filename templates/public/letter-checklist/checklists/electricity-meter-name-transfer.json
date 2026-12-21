@@ -1,0 +1,120 @@
+{
+  "id": "electricity-meter-name-transfer",
+  "version": "1.0.0",
+  "title": "Electricity Meter Name Transfer",
+  "titles": {
+    "en": "Electricity Meter Name Transfer",
+    "hi": "बिजली मीटर नाम परिवर्तन",
+    "kn": "ವಿದ್ಯುತ್ ಮೀಟರ್ ಹೆಸರು ಬದಲಾವಣೆ",
+    "ml": "വൈദ്യുതി മീറ്റർ പേര് മാറ്റൽ"
+  },
+  "state": "Karnataka (BESCOM / State ESCOMs)",
+  "office": "Assistant Executive Engineer (AEE) — Electricity Sub-Division Office",
+  "offices": {
+    "en": "Assistant Executive Engineer (AEE) — Electricity Sub-Division Office",
+    "hi": "सहायक कार्यकारी अभियंता — विद्युत उप-मंडल कार्यालय",
+    "kn": "ಸಹಾಯಕ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಭಿಯಂತರರು (AEE) — ವಿದ್ಯುತ್ ಉಪ-ವಿಭಾಗ ಕಚೇರಿ",
+    "ml": "അസിസ്റ്റന്റ് എക്സിക്യൂട്ടീവ് എഞ്ചിനീയർ — ഇലക്ട്രിസിറ്റി സബ്-ഡിവിഷൻ ഓഫീസ്"
+  },
+  "source_url": "https://bescom.karnataka.gov.in/info-2/Name+Change/en",
+  "last_verified_date": "2026-12-01",
+  "keywords": [
+    "electricity meter",
+    "meter name transfer",
+    "electricity name change",
+    "bescom name change",
+    "rr number transfer",
+    "बिजली मीटर नाम",
+    "ವಿದ್ಯುತ್ ಮೀಟರ್ ಹೆಸರು",
+    "വൈദ്യുതി മീറ്റർ പേര്"
+  ],
+  "required_docs": [
+    {
+      "id": "latest_bill_receipt",
+      "name": "Latest Electricity Bill & Zero-Arrears Paid Receipt",
+      "names": {
+        "en": "Latest Electricity Bill & Zero-Arrears Paid Receipt",
+        "hi": "नवीनतम बिजली बिल और पूर्ण भुगतान रसीद (बकाया शून्य)",
+        "kn": "ಇತ್ತೀಚಿನ ವಿದ್ಯುತ್ ಬಿಲ್ ಮತ್ತು ಬಾಕಿ ಇಲ್ಲದ ಪಾವತಿ ರಸೀದಿ",
+        "ml": "ഏറ്റവും പുതിയ വൈദ്യുതി ബില്ലും അടച്ച രസീതും"
+      },
+      "mandatory": true,
+      "notes": "All pending arrears on the RR/Consumer Number must be cleared before transfer."
+    },
+    {
+      "id": "ownership_proof",
+      "name": "Registered Sale Deed / Khata Extract / Tax Paid Receipt (or Legal Heir Certificate)",
+      "names": {
+        "en": "Registered Sale Deed / Khata Extract / Tax Paid Receipt (or Legal Heir Certificate)",
+        "hi": "पंजीकृत बैनामा / खतौनी / संपत्ति कर रसीद (या उत्तराधिकार प्रमाण पत्र)",
+        "kn": "ನೋಂದಾಯಿತ ಕ್ರಯಪತ್ರ / ಖಾತಾ ನಕಲು / ಆಸ್ತಿ ತೆರಿಗೆ ರಸೀದಿ (ಅಥವಾ ವಾರಸುದಾರರ ಪ್ರಮಾಣಪತ್ರ)",
+        "ml": "രജിസ്റ്റർ ചെയ്ത ആധാരം / നികുതി രസീത് (അല്ലെങ്കിൽ അവകാശ സർട്ടിഫിക്കറ്റ്)"
+      },
+      "mandatory": true,
+      "notes": "Carry original for verification and 1 self-attested copy."
+    },
+    {
+      "id": "noc_or_death_cert",
+      "name": "Signed NOC from Previous Holder (or Death Certificate if deceased)",
+      "names": {
+        "en": "Signed NOC from Previous Holder (or Death Certificate if deceased)",
+        "hi": "पूर्व उपभोक्ता से हस्ताक्षरित अनापत्ति प्रमाण पत्र (या मृत्यु प्रमाण पत्र)",
+        "kn": "ಹಿಂದಿನ ಮಾಲೀಕರ ನಿರಾಕ್ಷೇಪಣಾ ಪತ್ರ (NOC) ಅಥವಾ ಮರಣ ಪ್ರಮಾಣಪತ್ರ",
+        "ml": "മുൻ ഉടമയുടെ സമ്മതപത്രം (NOC) അല്ലെങ്കിൽ മരണ സർട്ടിഫിക്കറ്റ്"
+      },
+      "mandatory": true,
+      "notes": "Required to establish clean transfer consent or succession."
+    },
+    {
+      "id": "applicant_id",
+      "name": "Applicant Government Photo ID (Aadhaar / Voter ID)",
+      "names": {
+        "en": "Applicant Government Photo ID (Aadhaar / Voter ID)",
+        "hi": "आवेदक का सरकारी फोटो पहचान पत्र (आधार / मतदाता पहचान पत्र)",
+        "kn": "ಅರ್ಜಿದಾರರ ಸರ್ಕಾರಿ ಫೋಟೋ ಗುರುತಿನ ಚೀಟಿ (ಆಧಾರ್ / ವೋಟರ್ ಐಡಿ)",
+        "ml": "അപേക്ഷകന്റെ സർക്കാർ ഫോട്ടോ തിരിച്ചറിയൽ രേഖ (ആധാർ / വോട്ടർ ഐഡി)"
+      },
+      "mandatory": true,
+      "notes": "1 self-attested photocopy."
+    },
+    {
+      "id": "indemnity_stamp",
+      "name": "Indemnity Bond on prescribed stamp paper (if requested by sub-division)",
+      "names": {
+        "en": "Indemnity Bond on prescribed stamp paper (if requested by sub-division)",
+        "hi": "निर्धारित स्टाम्प पेपर पर क्षतिपूर्ति बंधपत्र (यदि आवश्यक हो)",
+        "kn": "ನಿಗದಿತ ಸ್ಟ್ಯಾಂಪ್ ಪೇಪರ್ ಮೇಲೆ ಹಾನಿ ತುಂಬಿಕೊಡುವ ಬಾಂಡ್ (ಅಗತ್ಯವಿದ್ದಲ್ಲಿ)",
+        "ml": "നിശ്ചിത സ്റ്റാമ്പ് പേപ്പറിലുള്ള ഇൻഡെംനിറ്റി ബോണ്ട് (ആവശ്യമെങ്കിൽ)"
+      },
+      "mandatory": false,
+      "notes": "Check exact stamp value at the sub-division counter before buying."
+    }
+  ],
+  "required_fields": ["applicant_name", "consumer_number", "old_name", "address", "phone"],
+  "letter_template": {
+    "subject": {
+      "en": "Application for Transfer of Electricity Installation {{consumer_number}} to {{applicant_name}}",
+      "hi": "विद्युत संयोजन संख्या {{consumer_number}} का नाम {{applicant_name}} के नाम हस्तांतरित करने हेतु आवेदन",
+      "kn": "ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ಸಂಖ್ಯೆ {{consumer_number}} ರ ಹೆಸರನ್ನು {{applicant_name}} ರವರಿಗೆ ವರ್ಗಾಯಿಸಲು ಅರ್ಜಿ",
+      "ml": "വൈദ്യുതി കണക്ഷൻ നമ്പർ {{consumer_number}} {{applicant_name}} എന്ന പേരിലേക്ക് മാറ്റാനുള്ള അപേക്ഷ"
+    },
+    "salutation": {
+      "en": "Respected Assistant Executive Engineer,",
+      "hi": "आदरणीय सहायक कार्यकारी अभियंता महोदय/महोदया,",
+      "kn": "ಗೌರವಾನ್ವಿತ ಸಹಾಯಕ ಕಾರ್ಯನಿರ್ವಾಹಕ ಅಭಿಯಂತರರೇ,",
+      "ml": "ബഹുമാനപ്പെട്ട അസിസ്റ്റന്റ് എക്സിക്യൂട്ടീവ് എഞ്ചിനീയർ അവർകൾക്ക്,"
+    },
+    "body": {
+      "en": "I, {{applicant_name}}, residing at {{address}}, respectfully request the name transfer of electricity installation bearing RR / Consumer Number {{consumer_number}} currently registered in the name of {{old_name}}.\n\nAll electricity dues on installation {{consumer_number}} are paid up to date. I am enclosing the following supporting documents:\n{{enclosed_docs}}\n\nKindly process the transfer of installation {{consumer_number}} into my name ({{applicant_name}}) and advise the prescribed transfer/processing fee receipt and acknowledgement number.\n\nContact Phone: {{phone}}",
+      "hi": "मैं, {{applicant_name}}, निवासी {{address}}, निवेदन करता/करती हूँ कि विद्युत संयोजन संख्या {{consumer_number}} जो वर्तमान में {{old_name}} के नाम पर पंजीकृत है, को मेरे नाम ({{applicant_name}}) पर हस्तांतरित किया जाए।\n\nसंयोजन संख्या {{consumer_number}} के सभी बिलों का भुगतान किया जा चुका है। मैं निम्नलिखित दस्तावेज़ संलग्न कर रहा/रही हूँ:\n{{enclosed_docs}}\n\nकृपया नाम परिवर्तन की प्रक्रिया पूर्ण करें तथा निर्धारित शुल्क एवं पावती संख्या प्रदान करें।\n\nसंपर्क नंबर: {{phone}}",
+      "kn": "ನಾನು, {{applicant_name}}, ವಿಳಾಸ: {{address}}, ಪ್ರಸ್ತುತ {{old_name}} ರವರ ಹೆಸರಿನಲ್ಲಿರುವ ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ಸಂಖ್ಯೆ (RR / Consumer No.) {{consumer_number}} ಅನ್ನು ನನ್ನ ಹೆಸರಿಗೆ ({{applicant_name}}) ವರ್ಗಾಯಿಸಬೇಕಾಗಿ ವಿನಂತಿಸುತ್ತೇನೆ.\n\nಈ ಸಂಪರ್ಕದ ಎಲ್ಲಾ ವಿದ್ಯುತ್ ಬಿಲ್‌ಗಳನ್ನು ಪಾವತಿಸಲಾಗಿದೆ. ಈ ಕೆಳಗಿನ ದಾಖಲೆಗಳನ್ನು ಲಗತ್ತಿಸಲಾಗಿದೆ:\n{{enclosed_docs}}\n\nದಯವಿಟ್ಟು ಹೆಸರು ಬದಲಾವಣೆ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪೂರ್ಣಗೊಳಿಸಿ, ನಿಗದಿತ ಶುಲ್ಕದ ವಿವರ ಮತ್ತು ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ನೀಡಬೇಕಾಗಿ ವಿನಂತಿ.\n\nದೂರವಾಣಿ ಸಂಖ್ಯೆ: {{phone}}",
+      "ml": "ഞാൻ, {{applicant_name}}, വിലാസം: {{address}}, നിലവിൽ {{old_name}} എന്ന പേരിൽ രജിസ്റ്റർ ചെയ്തിട്ടുള്ള {{consumer_number}} എന്ന വൈദ്യുതി കണക്ഷൻ എന്റെ പേരിലേക്ക് ({{applicant_name}}) മാറ്റണമെന്ന് അഭ്യർത്ഥിക്കുന്നു.\n\nഈ കണക്ഷനിലെ എല്ലാ ബില്ലുകളും കൃത്യമായി അടച്ചിട്ടുണ്ട്. താഴെ പറയുന്ന രേഖകൾ ഇതിനോടൊപ്പം സമർപ്പിക്കുന്നു:\n{{enclosed_docs}}\n\nദയവായി പേര് മാറ്റൽ നടപടികൾ പൂർത്തിയാക്കി നിശ്ചിത ഫീസ് വിവരങ്ങളും അക്നോളഡ്ജ്മെന്റ് നമ്പറും നൽകണമെന്ന് അഭ്യർത്ഥിക്കുന്നു.\n\nഫോൺ നമ്പർ: {{phone}}"
+    },
+    "closing": {
+      "en": "Yours faithfully,",
+      "hi": "भवदीय/भवदीया,",
+      "kn": "ತಮ್ಮ ವಿಶ್ವಾಸಿ,",
+      "ml": "വിശ്വസ്തതയോടെ,"
+    }
+  }
+}

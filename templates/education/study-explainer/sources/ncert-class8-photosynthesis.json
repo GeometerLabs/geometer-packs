@@ -1,0 +1,128 @@
+{
+  "id": "ncert-class8-photosynthesis",
+  "kind": "ncert",
+  "title": "Photosynthesis",
+  "topicKeywords": ["photosynthesis", "chlorophyll", "stomata", "plant food", "प्रकाश संश्लेषण"],
+  "gradeMin": 5,
+  "gradeMax": 10,
+  "sourceRef": "NCERT Science Class 7/8 Open Textbook, Chapter 1: Nutrition in Plants",
+  "revisionDate": "2026-04-01",
+  "license": "NCERT Open Educational Resource",
+  "summary": "Green plants make glucose using carbon dioxide from air, water from soil, sunlight energy, and chlorophyll in leaves, releasing oxygen.",
+  "keyTerms": [
+    {
+      "term": "Photosynthesis",
+      "simpleMeaning": {
+        "en": "Process by which green plants make food using sunlight",
+        "hi": "सूर्य के प्रकाश से हरे पौधों द्वारा भोजन बनाने की प्रक्रिया",
+        "kn": "ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ಹಸಿರು ಸಸ್ಯಗಳು ಆಹಾರ ತಯಾರಿಸುವ ಪ್ರಕ್ರಿಯೆ",
+        "ml": "സൂര്യപ്രകാശം ഉപയോഗിച്ച് പച്ചസസ്യങ്ങൾ ഭക്ഷണം ഉണ്ടാക്കുന്ന പ്രക്രിയ"
+      }
+    },
+    {
+      "term": "Chlorophyll",
+      "simpleMeaning": {
+        "en": "Green pigment in leaves that absorbs sunlight",
+        "hi": "पत्तियों में मौजूद हरा तत्व जो सूर्य का प्रकाश सोखता है",
+        "kn": "ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಹೀರಿಕೊಳ್ಳುವ ಎಲೆಗಳ ಹಸಿರು ವರ್ಣದ್ರವ್ಯ",
+        "ml": "സൂര്യപ്രകാശം ആഗിരണം ചെയ്യുന്ന ഇലകളിലെ പച്ച വർണ്ണവസ്തു"
+      }
+    },
+    {
+      "term": "Stomata",
+      "simpleMeaning": {
+        "en": "Tiny pores on leaves through which carbon dioxide enters",
+        "hi": "पत्तियों पर छोटे छिद्र जिनसे कार्बन डाइऑक्साइड अंदर जाती है",
+        "kn": "ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಒಳಗೆ ಪ್ರವೇಶಿಸುವ ಎಲೆಗಳ ಮೇಲಿನ ಸಣ್ಣ ರಂಧ್ರಗಳು",
+        "ml": "കാർബൺ ഡൈഓക്സൈഡ് പ്രവേശിക്കുന്ന ഇലകളിലെ ചെറിയ സുഷിരങ്ങൾ"
+      }
+    }
+  ],
+  "explanations": {
+    "en": {
+      "5-7": "Green leaves act like tiny kitchens. Using sunlight, water from roots, and air (carbon dioxide) through Stomata, the green Chlorophyll helps plants make food by Photosynthesis and release oxygen.",
+      "8-10": "During Photosynthesis, green plants use Chlorophyll in leaves to capture sunlight energy and convert carbon dioxide (taken through Stomata) and water into glucose (carbohydrate), releasing oxygen as a by-product.",
+      "11-12": "Photosynthesis is an autotrophic process in chloroplasts where Chlorophyll absorbs solar energy to reduce carbon dioxide with water into carbohydrates, releasing molecular oxygen."
+    },
+    "hi": {
+      "5-7": "हरी पत्तियाँ पौधे की रसोई की तरह काम करती हैं। जड़ों से पानी, Stomata से हवा (कार्बन डाइऑक्साइड), सूर्य की धूप और Chlorophyll की मदद से पौधे Photosynthesis द्वारा भोजन बनाते हैं और ऑक्सीजन छोड़ते हैं।",
+      "8-10": "Photosynthesis वह प्रक्रिया है जिसमें हरे पौधे पत्तियों के Chlorophyll से सूर्य का प्रकाश लेकर, Stomata द्वारा ली गई कार्बन डाइऑक्साइड और पानी से ग्लूकोज (भोजन) बनाते हैं और ऑक्सीजन गैस छोड़ते हैं।",
+      "11-12": "Photosynthesis एक स्वपोषी प्रक्रिया है जिसमें हरितलवक का Chlorophyll सौर ऊर्जा से कार्बन डाइऑक्साइड और जल को कार्बोहाइड्रेट में बदलता है तथा ऑक्सीजन मुक्त होती है।"
+    },
+    "kn": {
+      "5-7": "ಹಸಿರು ಎಲೆಗಳು ಸಸ್ಯದ ಅಡುಗೆಮನೆಯಂತೆ ಕೆಲಸ ಮಾಡುತ್ತವೆ. ಸೂರ್ಯನ ಬೆಳಕು, ನೀರು, Stomata ಮೂಲಕ ಬರುವ ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು Chlorophyll ಬಳಸಿ ಸಸ್ಯಗಳು Photosynthesis ಮೂಲಕ ಆಹಾರ ತಯಾರಿಸಿ ಆಮ್ಲಜನಕ ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ.",
+      "8-10": "Photosynthesis ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಹಸಿರು ಸಸ್ಯಗಳು ಎಲೆಗಳಲ್ಲಿರುವ Chlorophyll ಸಹಾಯದಿಂದ ಸೂರ್ಯನ ಶಕ್ತಿಯನ್ನು ಹೀರಿ, Stomata ಮೂಲಕ ಪಡೆದ ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು ನೀರಿನಿಂದ ಗ್ಲೂಕೋಸ್ ತಯಾರಿಸಿ ಆಮ್ಲಜನಕ ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ.",
+      "11-12": "Photosynthesis ಎಂಬುದು Chlorophyll ಸೌರಶಕ್ತಿಯನ್ನು ಹೀರಿಕೊಂಡು ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಮತ್ತು ನೀರನ್ನು ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಆಗಿ ಪರಿವರ್ತಿಸಿ ಆಮ್ಲಜನಕ ಬಿಡುಗಡೆ ಮಾಡುವ ಪ್ರಕ್ರಿಯೆ."
+    },
+    "ml": {
+      "5-7": "പച്ച ഇലകൾ സസ്യങ്ങളുടെ അടുക്കള പോലെ പ്രവർത്തിക്കുന്നു. സൂര്യപ്രകാശം, വെള്ളം, Stomata വഴി എത്തുന്ന കാർബൺ ഡൈഓക്സൈഡ്, Chlorophyll എന്നിവ ഉപയോഗിച്ച് സസ്യങ്ങൾ Photosynthesis വഴി ഭക്ഷണം ഉണ്ടാക്കി ഓക്സിജൻ പുറത്തുവിടുന്നു.",
+      "8-10": "Photosynthesis പ്രക്രിയയിൽ പച്ചസസ്യങ്ങൾ ഇലകളിലെ Chlorophyll ഉപയോഗിച്ച് സൂര്യപ്രകാശം ആഗിരണം ചെയ്ത്, Stomata വഴി ലഭിക്കുന്ന കാർബൺ ഡൈഓക്സൈഡും വെള്ളവും ചേർത്ത് ഗ്ലൂക്കോസ് ഉണ്ടാക്കുകയും ഓക്സിജൻ പുറത്തുവിടുകയും ചെയ്യുന്നു.",
+      "11-12": "Chlorophyll സൗരോർജം ആഗിരണം ചെയ്ത് കാർബൺ ഡൈഓക്സൈഡും ജലവും കാർബോഹൈഡ്രേറ്റാക്കി മാറ്റി ഓക്സിജൻ പുറത്തുവിടുന്ന സ്വപോഷണ പ്രക്രിയയാണ് Photosynthesis."
+    }
+  },
+  "checkQuestions": [
+    {
+      "index": 1,
+      "prompt": {
+        "en": "Which green pigment in leaves absorbs sunlight during Photosynthesis?",
+        "hi": "Photosynthesis के दौरान पत्तियों का कौन सा हरा तत्व सूर्य का प्रकाश सोखता है?",
+        "kn": "Photosynthesis ಸಮಯದಲ್ಲಿ ಎಲೆಗಳಲ್ಲಿರುವ ಯಾವ ಹಸಿರು ವರ್ಣದ್ರವ್ಯ ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತದೆ?",
+        "ml": "Photosynthesis സമയത്ത് ഇലകളിലെ ഏത് പച്ച വർണ്ണവസ്തുവാണ് സൂര്യപ്രകാശം ആഗിരണം ചെയ്യുന്നത്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Chlorophyll", "hi": "Chlorophyll", "kn": "Chlorophyll", "ml": "Chlorophyll" } },
+        { "id": "B", "text": { "en": "Nitrogen", "hi": "Nitrogen", "kn": "Nitrogen", "ml": "Nitrogen" } },
+        { "id": "C", "text": { "en": "Chalk", "hi": "Chalk", "kn": "Chalk", "ml": "Chalk" } }
+      ],
+      "correctOption": "A",
+      "explanation": {
+        "en": "Chlorophyll is the green pigment in leaves that absorbs sunlight energy.",
+        "hi": "Chlorophyll पत्तियों में मौजूद हरा तत्व है जो सूर्य की ऊर्जा सोखता है।",
+        "kn": "Chlorophyll ಎಲೆಗಳಲ್ಲಿರುವ ಹಸಿರು ವರ್ಣದ್ರವ್ಯವಾಗಿದ್ದು ಸೂರ್ಯನ ಶಕ್ತಿಯನ್ನು ಹೀರಿಕೊಳ್ಳುತ್ತದೆ.",
+        "ml": "ഇലകളിൽ സൂര്യപ്രകാശം ആഗിരണം ചെയ്യുന്ന പച്ച വർണ്ണവസ്തുവാണ് Chlorophyll."
+      }
+    },
+    {
+      "index": 2,
+      "prompt": {
+        "en": "Through which tiny pores on leaves does carbon dioxide enter?",
+        "hi": "पत्तियों के किन छोटे छिद्रों से कार्बन डाइऑक्साइड अंदर जाती है?",
+        "kn": "ಎಲೆಗಳ ಮೇಲಿನ ಯಾವ ಸಣ್ಣ ರಂಧ್ರಗಳ ಮೂಲಕ ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಒಳಗೆ ಪ್ರವೇಶಿಸುತ್ತದೆ?",
+        "ml": "ഇലകളിലെ ഏത് ചെറിയ സുഷിരങ്ങളിലൂടെയാണ് കാർബൺ ഡൈഓക്സൈഡ് ഉള്ളിലേക്ക് കടക്കുന്നത്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Roots", "hi": "जड़ें (Roots)", "kn": "ಬೇರುಗಳು (Roots)", "ml": "വേരുകൾ (Roots)" } },
+        { "id": "B", "text": { "en": "Stomata", "hi": "Stomata", "kn": "Stomata", "ml": "Stomata" } },
+        { "id": "C", "text": { "en": "Seeds", "hi": "बीज (Seeds)", "kn": "ಬೀಜಗಳು (Seeds)", "ml": "വിത്തുകൾ (Seeds)" } }
+      ],
+      "correctOption": "B",
+      "explanation": {
+        "en": "Stomata are tiny pores on the leaf surface that take in carbon dioxide from the air.",
+        "hi": "Stomata पत्तियों की सतह पर छोटे छिद्र हैं जो हवा से कार्बन डाइऑक्साइड लेते हैं।",
+        "kn": "Stomata ಎಲೆಗಳ ಮೇಲ್ಮೈಯಲ್ಲಿರುವ ಸಣ್ಣ ರಂಧ್ರಗಳಾಗಿದ್ದು ಗಾಳಿಯಿಂದ ಕಾರ್ಬನ್ ಡೈಆಕ್ಸೈಡ್ ಪಡೆಯುತ್ತವೆ.",
+        "ml": "വായുവിൽ നിന്ന് കാർബൺ ഡൈഓക്സൈഡ് സ്വീകരിക്കുന്ന ഇലകളിലെ ചെറിയ സുഷിരങ്ങളാണ് Stomata."
+      }
+    },
+    {
+      "index": 3,
+      "prompt": {
+        "en": "Which gas is released as a by-product of Photosynthesis?",
+        "hi": "Photosynthesis में कौन सी गैस बाहर निकलती है?",
+        "kn": "Photosynthesis ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿ ಯಾವ ಅನಿಲ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ?",
+        "ml": "Photosynthesis പ്രക്രിയയിൽ പുറത്തുവിടുന്ന വാതകം ഏതാണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Helium", "hi": "Helium", "kn": "Helium", "ml": "Helium" } },
+        { "id": "B", "text": { "en": "Smoke", "hi": "धुआँ (Smoke)", "kn": "ಹೊಗೆ (Smoke)", "ml": "പുക (Smoke)" } },
+        { "id": "C", "text": { "en": "Oxygen", "hi": "Oxygen", "kn": "Oxygen", "ml": "Oxygen" } }
+      ],
+      "correctOption": "C",
+      "explanation": {
+        "en": "Plants release Oxygen into the air while producing glucose during Photosynthesis.",
+        "hi": "पौधे Photosynthesis के समय भोजन बनाते हुए हवा में Oxygen छोड़ते हैं।",
+        "kn": "ಸಸ್ಯಗಳು Photosynthesis ಸಮಯದಲ್ಲಿ ಗ್ಲೂಕೋಸ್ ತಯಾರಿಸುವಾಗ ಗಾಳಿಗೆ Oxygen ಬಿಡುಗಡೆ ಮಾಡುತ್ತವೆ.",
+        "ml": "സസ്യങ്ങൾ Photosynthesis സമയത്ത് ഗ്ലൂക്കോസ് ഉണ്ടാക്കുമ്പോൾ വായുവിലേക്ക് Oxygen പുറത്തുവിടുന്നു."
+      }
+    }
+  ]
+}

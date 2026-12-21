@@ -1,0 +1,2650 @@
+[
+ {
+  "text": "help",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "what can you do",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "मदद",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "madad",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "സഹായം",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ಸಹಾಯ",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "undo",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "revert",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "वापस लो",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "wapas lo",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "പഴയപടി",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ಹಿಂದಿನಂತೆ",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "limit",
+  "kind": "limit",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "limits",
+  "kind": "limit",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "लिमिट",
+  "kind": "limit",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "പരിധി",
+  "kind": "limit",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ಮಿತಿ",
+  "kind": "limit",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "what needs me",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "anything for me",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "approve",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "मेरे लिए क्या है",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "എനിക്ക് എന്താണ് ബാക്കി",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ನನಗೆ ಏನು ಬಾಕಿ",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money today",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 0
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-18",
+   "2026-11-21",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "how much came in",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "आज कितना आया",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 0
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-18",
+   "2026-11-21",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "ഇന്ന് എത്ര കിട്ടി",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 0
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-18",
+   "2026-11-21",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "ಇಂದು ಎಷ್ಟು ಬಂತು",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 0
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-18",
+   "2026-11-21",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "money tomorrow",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-22",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "money day after tomorrow",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 2
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-20",
+   "2026-11-23",
+   "2027-1-2"
+  ]
+ },
+ {
+  "text": "money yesterday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "paisa kal",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-22",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "money on 16 nov",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 16,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2027-11-16",
+   "2027-11-16",
+   "2027-11-16"
+  ]
+ },
+ {
+  "text": "money monday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 1,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-23",
+   "2027-1-4"
+  ]
+ },
+ {
+  "text": "cancel b-14",
+  "kind": "cancel",
+  "ref": "b-14",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "cancel B-14",
+  "kind": "cancel",
+  "ref": "b-14",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "b-14 रद्द करो",
+  "kind": "cancel",
+  "ref": "b-14",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "refund b-14",
+  "kind": "refund",
+  "ref": "b-14",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "refund ₹500 to b-3",
+  "kind": "refund",
+  "ref": "b-3",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "paise wapas b-1",
+  "kind": "refund",
+  "ref": "b-1",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "रिफंड b-2",
+  "kind": "refund",
+  "ref": "b-2",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "message b-14 Running 15 minutes late",
+  "kind": "message",
+  "ref": "b-14",
+  "note": "",
+  "words": "Running 15 minutes late",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "tell b-14 we are closed tomorrow",
+  "kind": "message",
+  "ref": "b-14",
+  "note": "",
+  "words": "we are closed tomorrow",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-22",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "b-14 ko bolo ki deri hogi",
+  "kind": "message",
+  "ref": "b-14",
+  "note": "",
+  "words": "deri hogi",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "message b-14",
+  "kind": "message",
+  "ref": "b-14",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "message b-3 sorry, cancel it",
+  "kind": "message",
+  "ref": "b-3",
+  "note": "",
+  "words": "sorry, cancel it",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "tell chat guest 3 we open at ten",
+  "kind": "message",
+  "ref": "g-3",
+  "note": "",
+  "words": "we open at ten",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "tell me tomorrow's bookings",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-22",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "get my shop's file",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "export",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "Export.",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "give me my shop's file",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "मेरी दुकान की फाइल",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "എന്റെ കടയുടെ ഫയൽ",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ನನ್ನ ಅಂಗಡಿಯ ಫೈಲ್",
+  "kind": "leave_file",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "change my operator",
+  "kind": "leave_operator",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "Operator badal do",
+  "kind": "leave_operator",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ഓപ്പറേറ്റർ മാറ്റണം",
+  "kind": "leave_operator",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ಬೇರೆ ಆಪರೇಟರ್",
+  "kind": "leave_operator",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "a long sentence that merely mentions the word operator and my shop's file somewhere in the middle of a rather long line of words that goes past ninety characters",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "remember we close at 6 on Saturdays",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "we close at 6 on Saturdays",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "remember",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "please remember that the shop is closed on sunday",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "the shop is closed on sunday",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "we close at six, remember",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "we close at six,",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "yaad rakho ki kal chutti hai",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "kal chutti hai",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ഓർത്തുവെക്കൂ ഞായർ അവധി",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "ഞായർ അവധി",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ನೆನಪಿಡಿ ಭಾನುವಾರ ರಜೆ",
+  "kind": "remember",
+  "ref": "",
+  "note": "",
+  "words": "ಭಾನುವಾರ ರಜೆ",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "remembered",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "remembering",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "what do you remember?",
+  "kind": "notes",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "notes",
+  "kind": "notes",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "my notes",
+  "kind": "notes",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "क्या याद है",
+  "kind": "notes",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "forget 3",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-3",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "forget n-3",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-3",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "forget note 12",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-12",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "3 forget",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-3",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "forget 12345",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "bhool jao 4",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-4",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "മറക്കൂ 2",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-2",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ಮರೆತುಬಿಡಿ 5",
+  "kind": "forget",
+  "ref": "",
+  "note": "n-5",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "I have two Persian kittens for sale on my page, 8000 rupees",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "put this on my page: brass lamp 450 rupees",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "for sale: undo",
+  "kind": "undo",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "cancel the order for sale",
+  "kind": "open_orders",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "limit for sale ₹500",
+  "kind": "limit",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "help me put it on my page",
+  "kind": "help",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "holiday for sale",
+  "kind": "close_day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "kittens for sale",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "tomorrow",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-22",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "kal",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-19",
+   "2026-11-22",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "close sunday",
+  "kind": "close_day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 0,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-22",
+   "2026-11-22",
+   "2026-11-22",
+   "2027-1-3"
+  ]
+ },
+ {
+  "text": "close",
+  "kind": "close_day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "orders",
+  "kind": "open_orders",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "bookings",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "who owes fees",
+  "kind": "owes",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "move b-14 to 5pm",
+  "kind": "move",
+  "ref": "b-14",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "hello",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "what's up",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "thanks",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "   ",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "yes ABCDE",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "no thanks",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "approve K7M2QX",
+  "kind": "waiting",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "orders b-5",
+  "kind": "open_orders",
+  "ref": "b-5",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "reopen sunday",
+  "kind": "reopen_day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 0,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-22",
+   "2026-11-22",
+   "2026-11-22",
+   "2027-1-3"
+  ]
+ },
+ {
+  "text": "holiday",
+  "kind": "close_day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money 3 may",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 3,
+   "month": 5
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2027-5-3",
+   "2027-5-3",
+   "2027-5-3",
+   "2027-5-3"
+  ]
+ },
+ {
+  "text": "money may i think",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money nov 16",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 16,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2027-11-16",
+   "2027-11-16",
+   "2027-11-16"
+  ]
+ },
+ {
+  "text": "money 16th of november",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 16,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2027-11-16",
+   "2027-11-16",
+   "2027-11-16"
+  ]
+ },
+ {
+  "text": "money 25 dec",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 25,
+   "month": 12
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-12-25",
+   "2026-12-25",
+   "2026-12-25",
+   "2027-12-25"
+  ]
+ },
+ {
+  "text": "money 40 nov",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money tuesday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 2,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-24",
+   "2026-11-24",
+   "2027-1-5"
+  ]
+ },
+ {
+  "text": "money इतवार",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 0,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-22",
+   "2026-11-22",
+   "2026-11-22",
+   "2027-1-3"
+  ]
+ },
+ {
+  "text": "money 5 नवम्बर",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 5,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2027-11-5",
+   "2027-11-5",
+   "2027-11-5",
+   "2027-11-5"
+  ]
+ },
+ {
+  "text": "paisa shaniwar",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 6,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-21",
+   "2026-11-21",
+   "2026-11-28",
+   "2027-1-2"
+  ]
+ },
+ {
+  "text": "പണം ഞായറാഴ്ച",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 0,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-22",
+   "2026-11-22",
+   "2026-11-22",
+   "2027-1-3"
+  ]
+ },
+ {
+  "text": "പണം 10 നവംബർ",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 10,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2027-11-10",
+   "2027-11-10",
+   "2027-11-10",
+   "2027-11-10"
+  ]
+ },
+ {
+  "text": "ಹಣ ಸೋಮವಾರ",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 1,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-23",
+   "2027-1-4"
+  ]
+ },
+ {
+  "text": "ಹಣ ನವೆಂಬರ್ 10",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 10,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2027-11-10",
+   "2027-11-10",
+   "2027-11-10",
+   "2027-11-10"
+  ]
+ },
+ {
+  "text": "ഇന്നലെ പണം",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money yesterday and today",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 0
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-18",
+   "2026-11-21",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "money today 5pm",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 0
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-18",
+   "2026-11-21",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "money day after tomorrow",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 2
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-20",
+   "2026-11-23",
+   "2027-1-2"
+  ]
+ },
+ {
+  "text": "മറ്റന്നാൾ പണം",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 2
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-20",
+   "2026-11-23",
+   "2027-1-2"
+  ]
+ },
+ {
+  "text": "ನಾಡಿದ್ದು ಹಣ",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "relative",
+   "offsetDays": 2
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-20",
+   "2026-11-23",
+   "2027-1-2"
+  ]
+ },
+ {
+  "text": "refund the order",
+  "kind": "open_orders",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "message",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "tell",
+  "kind": "unknown",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "list",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "paisa",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "फीस",
+  "kind": "owes",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "ഓർഡർ",
+  "kind": "open_orders",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": null,
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": null
+ },
+ {
+  "text": "money next tuesday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 2,
+   "which": "next"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-24",
+   "2026-11-24",
+   "2027-1-5"
+  ]
+ },
+ {
+  "text": "money this friday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 5,
+   "which": "this"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-20",
+   "2026-11-20",
+   "2026-11-27",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "money this sunday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 0,
+   "which": "this"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-15",
+   "2026-11-22",
+   "2026-11-22",
+   "2027-1-3"
+  ]
+ },
+ {
+  "text": "money next sunday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 0,
+   "which": "next"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-22",
+   "2026-11-29",
+   "2026-11-29",
+   "2027-1-10"
+  ]
+ },
+ {
+  "text": "money 31 nov",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 31,
+   "month": 11
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "money 29 feb",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 29,
+   "month": 2
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   null,
+   null,
+   null,
+   null
+  ]
+ },
+ {
+  "text": "money 1 jan",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 1,
+   "month": 1
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2027-1-1",
+   "2027-1-1",
+   "2027-1-1",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "money 31 dec",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "calendar",
+   "day": 31,
+   "month": 12
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-12-31",
+   "2026-12-31",
+   "2026-12-31",
+   "2026-12-31"
+  ]
+ },
+ {
+  "text": "अगले मंगलवार कितना आया",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 2,
+   "which": "next"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-24",
+   "2026-11-24",
+   "2027-1-5"
+  ]
+ },
+ {
+  "text": "इस शनिवार",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 6,
+   "which": "this"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-21",
+   "2026-11-21",
+   "2026-11-21",
+   "2027-1-2"
+  ]
+ },
+ {
+  "text": "അടുത്ത ചൊവ്വാഴ്ച പണം",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 2,
+   "which": "next"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-24",
+   "2026-11-24",
+   "2027-1-5"
+  ]
+ },
+ {
+  "text": "ಮುಂದಿನ ಮಂಗಳವಾರ ಹಣ",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 2,
+   "which": "next"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-17",
+   "2026-11-24",
+   "2026-11-24",
+   "2027-1-5"
+  ]
+ },
+ {
+  "text": "ഈ വെള്ളിയാഴ്ച",
+  "kind": "day",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 5,
+   "which": "this"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-20",
+   "2026-11-20",
+   "2026-11-27",
+   "2027-1-1"
+  ]
+ },
+ {
+  "text": "money yesterday and monday",
+  "kind": "money",
+  "ref": "",
+  "note": "",
+  "words": "",
+  "date": {
+   "kind": "weekday",
+   "weekday": 1,
+   "which": "plain"
+  },
+  "nows": [
+   1794722400000,
+   1794981600000,
+   1795280400000,
+   1798696800000
+  ],
+  "resolved": [
+   "2026-11-16",
+   "2026-11-23",
+   "2026-11-23",
+   "2027-1-4"
+  ]
+ }
+]

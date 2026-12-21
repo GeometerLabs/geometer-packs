@@ -1,0 +1,121 @@
+{
+  "mode": "repair",
+  "name": "CoolCare AC & Appliance Repair",
+  "address": "42 MG Road, Kochi, Kerala",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi", "ml", "kn"],
+  "owner": {
+    "whatsapp": "+919000000001",
+    "language": "en"
+  },
+  "facts": {
+    "visitChargeInr": 300,
+    "brands": ["Daikin", "LG", "Voltas", "Samsung", "Blue Star", "Whirlpool"],
+    "serviceArea": "Kochi - MG Road, Edappally, Kakkanad, Vyttila",
+    "hours": "Mon-Sat 09:00-19:00",
+    "note": "Exact repair cost is shared only as an approved estimate after technician inspection.",
+    "services": [
+      {
+        "id": "ac-general-service",
+        "name": "AC General Service",
+        "names": {
+          "en": ["ac service", "ac cleaning", "general service"],
+          "hi": ["एसी सर्विस", "एसी सफाई"],
+          "ml": ["എസി സർവീസ്"],
+          "kn": ["ಎಸಿ ಸರ್ವೀಸ್"]
+        },
+        "basePriceInr": 600,
+        "notes": "Filter wash, coil check, drain check"
+      },
+      {
+        "id": "gas-topup",
+        "name": "AC Gas Top-Up",
+        "names": {
+          "en": ["gas top up", "gas refill"],
+          "hi": ["गैस रिफिल"],
+          "ml": ["ഗ്യാസ് റീഫിൽ"],
+          "kn": ["ಗ್ಯಾಸ್ ರೀಫಿಲ್"]
+        },
+        "basePriceInr": 2200,
+        "notes": "After leak inspection"
+      }
+    ]
+  },
+  "visit": {
+    "enabled": true,
+    "slotMinutes": 60,
+    "openHour": "09:00",
+    "closeHour": "19:00",
+    "advanceInr": 300,
+    "technicians": [
+      {
+        "id": "tech-ravi",
+        "name": "Ravi",
+        "whatsapp": "+919000000010"
+      },
+      {
+        "id": "tech-arun",
+        "name": "Arun",
+        "whatsapp": "+919000000011"
+      }
+    ]
+  },
+  "estimate": {
+    "requireCustomerApproval": true,
+    "reminderAfterHours": 24,
+    "allowDiscounts": true
+  },
+  "discounts": {
+    "capPercent": 10,
+    "capInr": 150,
+    "floors": {
+      "ac-general-service": 500,
+      "gas-topup": 1900
+    }
+  },
+  "staff": [
+    {
+      "id": "staff-ravi",
+      "name": "Ravi",
+      "whatsapp": "+919000000010",
+      "role": "technician",
+      "canEstimate": true,
+      "canMarkReady": true,
+      "canHandover": true
+    },
+    {
+      "id": "staff-arun",
+      "name": "Arun",
+      "whatsapp": "+919000000011",
+      "role": "technician",
+      "canEstimate": true,
+      "canMarkReady": true,
+      "canHandover": true
+    },
+    {
+      "id": "staff-anitha",
+      "name": "Anitha",
+      "whatsapp": "+919000000012",
+      "role": "manager",
+      "canEstimate": true,
+      "canMarkReady": false,
+      "canHandover": true
+    }
+  ],
+  "payment": {
+    "module": "upi",
+    "upi": {
+      "id": "coolcare@okicici",
+      "payee": "CoolCare Repair"
+    },
+    "maxLinkInr": 25000
+  },
+  "refund": {
+    "limitInr": 200
+  },
+  "aftercare": {
+    "warrantyDays": 90,
+    "serviceEveryMonths": 6,
+    "remindDaysBefore": 7
+  }
+}

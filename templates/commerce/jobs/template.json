@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "jobs",
+  "setup": "builder",
+  "steps": ["business", "facts", "staff", "payment", "languages", "checks"],
+  "accounts": ["whatsapp", "payment"],
+  "settingsExample": "settings/coolcare-ac-repair.example.json",
+  "presets": [
+    { "id": "repair", "settingsExample": "settings/coolcare-ac-repair.example.json" },
+    { "id": "alteration", "settingsExample": "settings/meera-boutique-alterations.example.json" }
+  ],
+  "runtime": "go",
+  "program": "jobs"
+}

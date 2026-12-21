@@ -1,0 +1,117 @@
+{
+  "id": "bank-kyc-unblock",
+  "version": "1.0.0",
+  "title": "Bank KYC Update & Account Unblock",
+  "titles": {
+    "en": "Bank KYC Update & Account Unblock",
+    "hi": "बैंक केवाईसी अद्यतन और खाता अनब्लॉक",
+    "kn": "ಬ್ಯಾಂಕ್ ಕೆವೈಸಿ ನವೀಕರಣ ಮತ್ತು ಖಾತೆ ಅನ್‌ಬ್ಲಾಕ್",
+    "ml": "ബാങ്ക് കെവൈസി പുതുക്കലും അക്കൗണ്ട് അൺബ്ലോക്കും"
+  },
+  "state": "All India (RBI Regulated Banks)",
+  "office": "Home Bank Branch — Branch Manager",
+  "offices": {
+    "en": "Home Bank Branch — Branch Manager",
+    "hi": "होम बैंक शाखा — शाखा प्रबंधक",
+    "kn": "ಹೋಮ್ ಬ್ಯಾಂಕ್ ಶಾಖೆ — ಶಾಖಾ ವ್ಯವಸ್ಥಾಪಕರು",
+    "ml": "ഹോം ബാങ്ക് ശാഖ — ബ്രാഞ്ച് മാനേജർ"
+  },
+  "source_url": "https://www.rbi.org.in/commonman/English/Scripts/Notification.aspx?Id=2607",
+  "last_verified_date": "2026-12-01",
+  "keywords": [
+    "bank kyc",
+    "re-kyc",
+    "rekyc",
+    "kyc unblock",
+    "account frozen",
+    "account unblock",
+    "bank account blocked",
+    "बैंक केवाईसी",
+    "खाता बंद",
+    "ಬ್ಯಾಂಕ್ ಕೆವೈಸಿ",
+    "ബാങ്ക് കെവൈസി"
+  ],
+  "required_docs": [
+    {
+      "id": "aadhaar",
+      "name": "Officially Valid Identity & Address Proof (Aadhaar / Voter ID / Passport)",
+      "names": {
+        "en": "Officially Valid Identity & Address Proof (Aadhaar / Voter ID / Passport)",
+        "hi": "आधिकारिक पहचान एवं पता प्रमाण (आधार / मतदाता पहचान पत्र / पासपोर्ट)",
+        "kn": "ಅಧಿಕೃತ ಗುರುತು ಮತ್ತು ವಿಳಾಸದ ಪುರಾವೆ (ಆಧಾರ್ / ಮತದಾರರ ಗುರುತಿನ ಚೀಟಿ)",
+        "ml": "ഔദ്യോഗിക തിരിച്ചറിയൽ & വിലാസ രേഖ (ആധാർ / വോട്ടർ ഐഡി / പാസ്പോർട്ട്)"
+      },
+      "mandatory": true,
+      "notes": "Bring original for verification plus 1 self-attested photocopy."
+    },
+    {
+      "id": "pan",
+      "name": "PAN Card (or Form 60 if no PAN)",
+      "names": {
+        "en": "PAN Card (or Form 60 if no PAN)",
+        "hi": "पैन कार्ड (यदि पैन नहीं है तो फॉर्म 60)",
+        "kn": "ಪ್ಯಾನ್ ಕಾರ್ಡ್ (ಪ್ಯಾನ್ ಇಲ್ಲದಿದ್ದರೆ ಫಾರ್ಮ್ 60)",
+        "ml": "പാൻ കാർഡ് (പാൻ ഇല്ലെങ്കിൽ ഫോം 60)"
+      },
+      "mandatory": true,
+      "notes": "Self-attested photocopy; carry original."
+    },
+    {
+      "id": "passbook",
+      "name": "Bank Passbook front page copy (showing Account No. & CIF)",
+      "names": {
+        "en": "Bank Passbook front page copy (showing Account No. & CIF)",
+        "hi": "बैंक पासबुक के पहले पृष्ठ की प्रति (खाता संख्या और सीआईएफ सहित)",
+        "kn": "ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ಮೊದಲ ಪುಟದ ಪ್ರತಿ (ಖಾತೆ ಸಂಖ್ಯೆ ಮತ್ತು ಸಿಐಎಫ್)",
+        "ml": "ബാങ്ക് പാസ്ബുക്ക് ആദ്യ പേജിന്റെ പകർപ്പ് (അക്കൗണ്ട് നമ്പർ & സിഐഎഫ്)"
+      },
+      "mandatory": true,
+      "notes": "Helps the counter verify account number and branch code quickly."
+    },
+    {
+      "id": "passport_photo",
+      "name": "2 Recent Passport-size Photographs",
+      "names": {
+        "en": "2 Recent Passport-size Photographs",
+        "hi": "2 हालिया पासपोर्ट आकार के फोटो",
+        "kn": "2 ಇತ್ತೀಚಿನ ಪಾಸ್‌ಪೋರ್ಟ್ ಅಳತೆಯ ಭಾವಚಿತ್ರಗಳು",
+        "ml": "2 സമീപകാല പാസ്പോർട്ട് സൈസ് ഫോട്ടോകൾ"
+      },
+      "mandatory": false,
+      "notes": "Recommended if branch asks for a fresh physical KYC form."
+    }
+  ],
+  "required_fields": ["applicant_name", "account_number", "branch_name", "phone"],
+  "letter_template": {
+    "subject": {
+      "en": "Request for Periodic Re-KYC Update and Unblocking of Account {{account_number}}",
+      "hi": "खाता संख्या {{account_number}} के पुनः केवाईसी (Re-KYC) और खाता अनब्लॉक करने हेतु आवेदन",
+      "kn": "ಖಾತೆ ಸಂಖ್ಯೆ {{account_number}} ರ ಮರು-ಕೆವೈಸಿ (Re-KYC) ನವೀಕರಣ ಮತ್ತು ಅನ್‌ಬ್ಲಾಕ್ ಮಾಡಲು ಮನವಿ",
+      "ml": "അക്കൗണ്ട് നമ്പർ {{account_number}} റീ-കെവൈസി പുതുക്കാനും അൺബ്ലോക്ക് ചെയ്യാനുമുള്ള അപേക്ഷ"
+    },
+    "salutation": {
+      "en": "Respected Branch Manager,",
+      "hi": "आदरणीय शाखा प्रबंधक महोदय/महोदया,",
+      "kn": "ಗೌರವಾನ್ವಿತ ಶಾಖಾ ವ್ಯವಸ್ಥಾಪಕರೇ,",
+      "ml": "ബഹുമാനപ്പെട്ട ബ്രാഞ്ച് മാനേജർ അവർകൾക്ക്,"
+    },
+    "body": {
+      "en": "I, {{applicant_name}}, maintain savings bank account number {{account_number}} at {{branch_name}}. My account transactions have been restricted pending periodic KYC verification.\n\nI am submitting this request along with self-attested copies of the following documents (originals carried for in-person verification):\n{{enclosed_docs}}\n\nKindly update my KYC record as per RBI guidelines, lift the debit/credit freeze on account {{account_number}}, and provide an acknowledgement/reference number for this submission.\n\nRegistered Phone: {{phone}}",
+      "hi": "मैं, {{applicant_name}}, आपकी शाखा {{branch_name}} में बचत खाता संख्या {{account_number}} का/की धारक हूँ। आवधिक केवाईसी सत्यापन लंबित होने के कारण मेरे खाते के लेन-देन प्रतिबंधित कर दिए गए हैं।\n\nमैं निम्नलिखित स्व-सत्यापित दस्तावेज़ों की प्रतियाँ संलग्न कर रहा/रही हूँ (सत्यापन हेतु मूल प्रतियाँ साथ हैं):\n{{enclosed_docs}}\n\nकृपया आरबीआई दिशानिर्देशों के अनुसार मेरा केवाईसी अद्यतन करें, खाता संख्या {{account_number}} से प्रतिबंध हटाएँ तथा पावती/संदर्भ संख्या प्रदान करने की कृपा करें।\n\nसंपर्क नंबर: {{phone}}",
+      "kn": "ನಾನು, {{applicant_name}}, {{branch_name}} ಶಾಖೆಯಲ್ಲಿ ಉಳಿತಾಯ ಖಾತೆ ಸಂಖ್ಯೆ {{account_number}} ಅನ್ನು ಹೊಂದಿದ್ದೇನೆ. ನಿಯತಕಾಲಿಕ ಕೆವೈಸಿ ಪರಿಶೀಲನೆ ಬಾಕಿ ಇರುವ ಕಾರಣ ನನ್ನ ಖಾತೆಯ ವಹಿವಾಟು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ.\n\nಈ ಕೆಳಗಿನ ಸ್ವಯಂ ದೃಢೀಕೃತ ದಾಖಲೆಗಳ ಪ್ರತಿಗಳನ್ನು ಲಗತ್ತಿಸಿದ್ದೇನೆ (ಮೂಲ ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲನೆಗೆ ತಂದಿದ್ದೇನೆ):\n{{enclosed_docs}}\n\nದಯವಿಟ್ಟು ನನ್ನ ಕೆವೈಸಿ ದಾಖಲೆಗಳನ್ನು ನವೀಕರಿಸಿ, ಖಾತೆ ಸಂಖ್ಯೆ {{account_number}} ರ ನಿರ್ಬಂಧವನ್ನು ತೆರವುಗೊಳಿಸಿ ಹಾಗೂ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ನೀಡಬೇಕಾಗಿ ವಿನಂತಿ.\n\nದೂರವಾಣಿ ಸಂಖ್ಯೆ: {{phone}}",
+      "ml": "ഞാൻ, {{applicant_name}}, {{branch_name}} ശാഖയിൽ {{account_number}} എന്ന സേവിംഗ്സ് അക്കൗണ്ട് ഉടമയാണ്. കെവൈസി പുതുക്കൽ ബാക്കിയായതിനാൽ എന്റെ അക്കൗണ്ടിലെ ഇടപാടുകൾ തടഞ്ഞിരിക്കുകയാണ്.\n\nതാഴെ പറയുന്ന രേഖകളുടെ സ്വയം സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പുകൾ ഇതിനോടൊപ്പം സമർപ്പിക്കുന്നു (പരിശോധനയ്ക്കായി ഒറിജിനൽ രേഖകൾ കൈവശമുണ്ട്):\n{{enclosed_docs}}\n\nദയവായി എന്റെ കെവൈസി വിവരങ്ങൾ പുതുക്കി {{account_number}} എന്ന അക്കൗണ്ടിന്റെ നിയന്ത്രണം നീക്കി സാധാരണ ഇടപാടുകൾ പുനഃസ്ഥാപിച്ച് ഒരു അക്നോളഡ്ജ്മെന്റ് നമ്പർ നൽകണമെന്ന് അഭ്യർത്ഥിക്കുന്നു.\n\nഫോൺ നമ്പർ: {{phone}}"
+    },
+    "closing": {
+      "en": "Yours faithfully,",
+      "hi": "भवदीय/भवदीया,",
+      "kn": "ತಮ್ಮ ವಿಶ್ವಾಸಿ,",
+      "ml": "വിശ്വസ്തതയോടെ,"
+    },
+    "escalation_subject": {
+      "en": "Polite Follow-up on Re-KYC Application — Acknowledgement {{token_number}}"
+    },
+    "escalation_body": {
+      "en": "I submitted my Re-KYC update request at {{office}} on {{submitted_date}} and received acknowledgement/token number {{token_number}} with expected completion date {{due_date}}.\n\nAs the expected date has passed, I kindly request a status update on my Re-KYC update or guidance if any additional verification is required.\n\nApplicant: {{applicant_name}}\nAcknowledgement Number: {{token_number}}"
+    }
+  }
+}

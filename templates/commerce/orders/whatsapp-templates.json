@@ -1,0 +1,4474 @@
+[
+  {
+    "name": "order_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ऑर्डर पक्का! {{1}}, {{2}}, पिकअप। हमें आपका {{3}} का एडवांस मिल गया है। {{4}} पिकअप पर देने हैं। रिफंड के लिए शुरू होने से कम से कम {{5}} घंटे पहले रद्द करें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Confirmed! {{1}} for {{2}}, pickup. We have received your advance of {{3}}. {{4}} is to pay on pickup. Cancel at least {{5}} hours before the start for a refund.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ ഉറപ്പായി! {{1}}, {{2}}, പിക്കപ്പ്. നിങ്ങളുടെ {{3}} അഡ്വാൻസ് ലഭിച്ചു. {{4}} പിക്കപ്പിന് അടയ്ക്കണം. പണം തിരികെ വേണമെങ്കിൽ തുടങ്ങുന്നതിന് കുറഞ്ഞത് {{5}} മണിക്കൂർ മുമ്പ് റദ്ദാക്കണം.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ ಖಚಿತವಾಗಿದೆ! {{1}}, {{2}}, ಪಿಕಪ್. ನಿಮ್ಮ {{3}} ಮುಂಗಡ ಹಣ ಸಿಕ್ಕಿದೆ. {{4}} ಪಿಕಪ್ ಸಮಯದಲ್ಲಿ ಪಾವತಿಸಬೇಕು. ಹಣ ಮರಳಿ ಬೇಕಾದರೆ ಪ್ರಾರಂಭಕ್ಕೆ ಕನಿಷ್ಠ {{5}} ಗಂಟೆ ಮೊದಲು ರದ್ದುಗೊಳಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed_upi",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ऑर्डर पक्का! {{1}}, {{2}}, पिकअप। मालिक ने आपका {{3}} का एडवांस पक्का कर दिया है। {{4}} पिकअप पर देने हैं। रिफंड के लिए शुरू होने से कम से कम {{5}} घंटे पहले रद्द करें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed_upi",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Confirmed! {{1}} for {{2}}, pickup. The owner has confirmed your advance of {{3}}. {{4}} is to pay on pickup. Cancel at least {{5}} hours before the start for a refund.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed_upi",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ ഉറപ്പായി! {{1}}, {{2}}, പിക്കപ്പ്. നിങ്ങളുടെ {{3}} അഡ്വാൻസ് ഉടമ ഉറപ്പിച്ചു. {{4}} പിക്കപ്പിന് അടയ്ക്കണം. പണം തിരികെ വേണമെങ്കിൽ തുടങ്ങുന്നതിന് കുറഞ്ഞത് {{5}} മണിക്കൂർ മുമ്പ് റദ്ദാക്കണം.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_confirmed_upi",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ ಖಚಿತವಾಗಿದೆ! {{1}}, {{2}}, ಪಿಕಪ್. ನಿಮ್ಮ {{3}} ಮುಂಗಡ ಹಣವನ್ನು ಮಾಲೀಕರು ಖಚಿತಪಡಿಸಿದ್ದಾರೆ. {{4}} ಪಿಕಪ್ ಸಮಯದಲ್ಲಿ ಪಾವತಿಸಬೇಕು. ಹಣ ಮರಳಿ ಬೇಕಾದರೆ ಪ್ರಾರಂಭಕ್ಕೆ ಕನಿಷ್ಠ {{5}} ಗಂಟೆ ಮೊದಲು ರದ್ದುಗೊಳಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹120",
+              "₹120",
+              "6"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_ended",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके ऑर्डर ({{1}}, {{2}}) की रोक खत्म हो गई क्योंकि एडवांस समय पर नहीं मिला। अब भी ऑर्डर करना चाहें तो मुझे लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_ended",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The hold on your order ({{1}}, {{2}}) has ended because the advance was not received in time. Message me if you'd still like to order.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_ended",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അഡ്വാൻസ് സമയത്ത് ലഭിക്കാത്തതിനാൽ നിങ്ങളുടെ ഓർഡർ ({{1}}, {{2}}) മാറ്റിവച്ചത് ഒഴിവാക്കി. ഇനിയും ഓർഡർ ചെയ്യണമെങ്കിൽ എനിക്ക് മെസ്സേജ് അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_ended",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮುಂಗಡ ಹಣ ಸಮಯಕ್ಕೆ ಸಿಗದ ಕಾರಣ ನಿಮ್ಮ ಆರ್ಡರ್ ({{1}}, {{2}}) ಕಾಯ್ದಿರಿಸಿದ್ದನ್ನು ಬಿಡುಗಡೆ ಮಾಡಲಾಗಿದೆ. ಇನ್ನೂ ಆರ್ಡರ್ ಮಾಡಬೇಕಾದರೆ ನನಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_order",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नया ऑर्डर {{1}}, ग्राहक {{2}}: {{3}}, {{4}}, पिकअप। कुल {{5}}, एडवांस {{6}} मिल चुका, {{7}} लेने हैं। अभी कुछ करना बाकी नहीं है।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_order",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "New order {{1}} from {{2}}: {{3}} for {{4}}, pickup. Total {{5}}, advance {{6}} paid, {{7}} to collect. Nothing more to do now.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_order",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പുതിയ ഓർഡർ {{1}}, ഉപഭോക്താവ് {{2}}: {{3}}, {{4}}, പിക്കപ്പ്. ആകെ {{5}}, അഡ്വാൻസ് {{6}} ലഭിച്ചു, {{7}} വാങ്ങാനുണ്ട്. ഇപ്പോൾ ഒന്നും ചെയ്യാനില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_order",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಹೊಸ ಆರ್ಡರ್ {{1}}, ಗ್ರಾಹಕರು {{2}}: {{3}}, {{4}}, ಪಿಕಪ್. ಒಟ್ಟು {{5}}, ಮುಂಗಡ {{6}} ಸಿಕ್ಕಿದೆ, {{7}} ಪಡೆಯಬೇಕು. ಈಗ ಏನೂ ಮಾಡಬೇಕಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_delivery_order",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नया ऑर्डर {{1}}, ग्राहक {{2}}: {{3}}, {{4}}, {{5}}, पता: {{6}}। कुल {{7}}, एडवांस {{8}} मिल चुका, {{9}} लेने हैं। अभी कुछ करना बाकी नहीं है।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "पिकअप",
+              "Flat 4, Lake View Apartments, Kakkanad",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_delivery_order",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "New order {{1}} from {{2}}: {{3}} for {{4}}, {{5}}, address: {{6}}. Total {{7}}, advance {{8}} paid, {{9}} to collect. Nothing more to do now.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "pickup",
+              "Flat 4, Lake View Apartments, Kakkanad",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_delivery_order",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പുതിയ ഓർഡർ {{1}}, ഉപഭോക്താവ് {{2}}: {{3}}, {{4}}, {{5}}, വിലാസം: {{6}}. ആകെ {{7}}, അഡ്വാൻസ് {{8}} ലഭിച്ചു, {{9}} വാങ്ങാനുണ്ട്. ഇപ്പോൾ ഒന്നും ചെയ്യാനില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "പിക്കപ്പ്",
+              "Flat 4, Lake View Apartments, Kakkanad",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_new_delivery_order",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಹೊಸ ಆರ್ಡರ್ {{1}}, ಗ್ರಾಹಕರು {{2}}: {{3}}, {{4}}, {{5}}, ವಿಳಾಸ: {{6}}. ಒಟ್ಟು {{7}}, ಮುಂಗಡ {{8}} ಸಿಕ್ಕಿದೆ, {{9}} ಪಡೆಯಬೇಕು. ಈಗ ಏನೂ ಮಾಡಬೇಕಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "ಪಿಕಪ್",
+              "Flat 4, Lake View Apartments, Kakkanad",
+              "₹240",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_big_order_asks",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी चाहिए: {{1}} को {{2}} चाहिए, {{3}}, पिकअप। कुल {{4}}। भुगतान की अनुमति के लिए \"approve {{5}}\" या मना करने के लिए \"deny {{6}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹240",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_big_order_asks",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Approval needed: {{1}} wants {{2}} for {{3}}, pickup. Total {{4}}. Reply \"approve {{5}}\" to let them pay, or \"deny {{6}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "₹240",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_big_order_asks",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതി വേണം: {{1}}-ന് {{2}} വേണം, {{3}}, പിക്കപ്പ്. ആകെ {{4}}. പണമടയ്ക്കാൻ അനുവദിക്കാൻ \"approve {{5}}\" എന്നും, നിരസിക്കാൻ \"deny {{6}}\" എന്നും മറുപടി അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹240",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_big_order_asks",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅನುಮತಿ ಬೇಕು: {{1}} ಅವರಿಗೆ {{2}} ಬೇಕು, {{3}}, ಪಿಕಪ್. ಒಟ್ಟು {{4}}. ಪಾವತಿಗೆ ಅನುಮತಿಸಲು \"approve {{5}}\" ಎಂದು, ನಿರಾಕರಿಸಲು \"deny {{6}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹240",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "कीमत पर आपकी मंज़ूरी चाहिए: {{1}} {{2}} के लिए एक का {{3}} माँग रहे हैं (आपकी कीमत {{4}} है), ऑर्डर {{5}}, कुल {{6}}। ठीक {{7}} मानने के लिए \"approve {{8}} {{9}}\" या मना करने के लिए \"deny {{10}} {{11}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "वेज थाली",
+              "₹100",
+              "₹120",
+              "2 × वेज थाली",
+              "₹240",
+              "₹240",
+              "o-3",
+              "Q7RM2X",
+              "o-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A price needs your OK: {{1}} asks {{2}} each for {{3}} (your price is {{4}}) in an order of {{5}}, {{6}} in all. Reply \"approve {{7}} {{8}}\" to agree to exactly {{9}}, or \"deny {{10}} {{11}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹100",
+              "veg thali",
+              "₹120",
+              "2 × veg thali",
+              "₹240",
+              "o-3",
+              "Q7RM2X",
+              "₹240",
+              "o-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒരു വിലയ്ക്ക് നിങ്ങളുടെ അനുമതി വേണം: {{1}} {{2}} ഒന്നിന് {{3}} ചോദിക്കുന്നു (നിങ്ങളുടെ വില {{4}}), ഓർഡർ {{5}}, ആകെ {{6}}. കൃത്യം {{7}} സമ്മതിക്കാൻ \"approve {{8}} {{9}}\", അല്ലെങ്കിൽ \"deny {{10}} {{11}}\" എന്ന് മറുപടി അയയ്ക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "veg thali",
+              "₹100",
+              "₹120",
+              "2 × veg thali",
+              "₹240",
+              "₹240",
+              "o-3",
+              "Q7RM2X",
+              "o-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಂದು ಬೆಲೆಗೆ ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ಬೇಕು: {{1}} ಅವರು {{2}} ಒಂದಕ್ಕೆ {{3}} ಕೇಳುತ್ತಿದ್ದಾರೆ (ನಿಮ್ಮ ಬೆಲೆ {{4}}), ಆರ್ಡರ್ {{5}}, ಒಟ್ಟು {{6}}. ಸರಿಯಾಗಿ {{7}} ಗೆ ಒಪ್ಪಲು \"approve {{8}} {{9}}\", ಇಲ್ಲವಾದರೆ \"deny {{10}} {{11}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "veg thali",
+              "₹100",
+              "₹120",
+              "2 × veg thali",
+              "₹240",
+              "₹240",
+              "o-3",
+              "Q7RM2X",
+              "o-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_cancelled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} ने ऑर्डर {{2}} रद्द किया: {{3}}, {{4}}। कृपया इसे तैयार न करें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_cancelled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Customer {{1}} cancelled order {{2}}: {{3}} for {{4}}. Please do not prepare it.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_cancelled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}} ഓർഡർ {{2}} റദ്ദാക്കി: {{3}}, {{4}}. ദയവായി ഇത് തയ്യാറാക്കരുത്.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_cancelled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}} ಆರ್ಡರ್ {{2}} ರದ್ದುಗೊಳಿಸಿದ್ದಾರೆ: {{3}}, {{4}}. ದಯವಿಟ್ಟು ಇದನ್ನು ಸಿದ್ಧಪಡಿಸಬೇಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancel_asks",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} ने ऑर्डर {{2}} ({{3}}, {{4}}) शुरू होने से {{5}} घंटे से कम पहले रद्द किया। एडवांस {{6}}। लौटाने के लिए \"approve {{7}}\" या रखने के लिए \"deny {{8}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "6",
+              "₹120",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancel_asks",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Customer {{1}} cancelled order {{2}} ({{3}}, {{4}}) less than {{5}} hours before the start. Advance {{6}}. Reply \"approve {{7}}\" to refund it or \"deny {{8}}\" to keep it.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "6",
+              "₹120",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancel_asks",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}}: ഓർഡർ {{2}} ({{3}}, {{4}}) തുടങ്ങാൻ {{5}} മണിക്കൂറിൽ താഴെ ബാക്കിയുള്ളപ്പോൾ റദ്ദാക്കി. അഡ്വാൻസ് {{6}}. തിരികെ നൽകാൻ \"approve {{7}}\" എന്നും, നിങ്ങൾ വയ്ക്കാൻ \"deny {{8}}\" എന്നും മറുപടി അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "6",
+              "₹120",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancel_asks",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}}: ಆರ್ಡರ್ {{2}} ({{3}}, {{4}}) ಪ್ರಾರಂಭಕ್ಕೆ {{5}} ಗಂಟೆಗಿಂತ ಕಡಿಮೆ ಇರುವಾಗ ರದ್ದುಗೊಳಿಸಿದ್ದಾರೆ. ಮುಂಗಡ {{6}}. ಹಿಂತಿರುಗಿಸಲು \"approve {{7}}\" ಎಂದು, ಇಟ್ಟುಕೊಳ್ಳಲು \"deny {{8}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "6",
+              "₹120",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_duplicate_paid",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} ने ऑर्डर {{2}} ({{3}}, {{4}}) का एडवांस दो बार भरा। अतिरिक्त {{5}} वापस कर दिया गया।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_duplicate_paid",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Customer {{1}} paid the advance twice for order {{2}} ({{3}}, {{4}}). The extra {{5}} was refunded.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_duplicate_paid",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}}: ഓർഡർ {{2}} ({{3}}, {{4}}) — അഡ്വാൻസ് രണ്ടു തവണ അടച്ചു. അധികമായി വന്ന {{5}} തിരികെ നൽകി.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_duplicate_paid",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}}: ಆರ್ಡರ್ {{2}} ({{3}}, {{4}}) — ಮುಂಗಡ ಹಣವನ್ನು ಎರಡು ಬಾರಿ ಪಾವತಿಸಿದ್ದಾರೆ. ಹೆಚ್ಚುವರಿ {{5}} ಮರಳಿ ಕೊಡಲಾಗಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_payment_unused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} का {{2}} का भुगतान ऑर्डर {{3}} ({{4}}) के लिए आया, पर वह ऑर्डर अब चालू नहीं था (रोक खत्म हो चुकी थी और दोबारा नहीं लिया जा सका, या रद्द था)। {{5}} वापस कर दिया गया।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120",
+              "o-3",
+              "गुरुवार, 12 नवंबर",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_payment_unused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A {{1}} payment from {{2}} arrived for order {{3}} ({{4}}), but it was no longer active (its hold had ended and it could not be taken again, or it was cancelled). {{5}} was refunded.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "+919811111111",
+              "o-3",
+              "Thu 12 Nov",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_payment_unused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}}: ഓർഡർ {{2}} ({{3}}) ന് {{4}} പേയ്മെന്റ് വന്നു, പക്ഷേ ആ ഓർഡർ അപ്പോൾ നിലവിലില്ലായിരുന്നു (മാറ്റിവച്ച സമയം കഴിഞ്ഞിരുന്നു, വീണ്ടും എടുക്കാനും കഴിഞ്ഞില്ല, അല്ലെങ്കിൽ റദ്ദാക്കിയിരുന്നു). {{5}} തിരികെ നൽകി.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "വ്യാഴം, 12 നവംബർ",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_payment_unused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}}: ಆರ್ಡರ್ {{2}} ({{3}}) ಗಾಗಿ {{4}} ಪಾವತಿ ಬಂದಿದೆ, ಆದರೆ ಆ ಆರ್ಡರ್ ಆಗ ಚಾಲ್ತಿಯಲ್ಲಿ ಇರಲಿಲ್ಲ (ಕಾಯ್ದಿರಿಸಿದ ಸಮಯ ಮುಗಿದಿತ್ತು ಮತ್ತು ಮತ್ತೆ ತೆಗೆದುಕೊಳ್ಳಲು ಆಗಲಿಲ್ಲ, ಅಥವಾ ರದ್ದಾಗಿತ್ತು). {{5}} ಮರಳಿ ಕೊಡಲಾಗಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್",
+              "₹120",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_link_failed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} के ऑर्डर {{2}} के लिए पेमेंट लिंक नहीं बन पाया। कुछ भी ऑर्डर नहीं हुआ है। कृपया अपना पेमेंट अकाउंट देखें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_link_failed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Could not make the payment link for order {{1}} from {{2}}. Nothing is ordered. Please check your payment account.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_link_failed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}}-ന്റെ ഓർഡർ {{2}}-ന് പേയ്മെന്റ് ലിങ്ക് ഉണ്ടാക്കാൻ കഴിഞ്ഞില്ല. ഒന്നും ഓർഡർ ആയിട്ടില്ല. ദയവായി നിങ്ങളുടെ പേയ്മെന്റ് അക്കൗണ്ട് പരിശോധിക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_link_failed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}} ಅವರ ಆರ್ಡರ್ {{2}} ಗೆ ಪಾವತಿ ಲಿಂಕ್ ಮಾಡಲು ಆಗಲಿಲ್ಲ. ಏನೂ ಆರ್ಡರ್ ಆಗಿಲ್ಲ. ದಯವಿಟ್ಟು ನಿಮ್ಮ ಪಾವತಿ ಖಾತೆಯನ್ನು ನೋಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_wants_you",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} आपसे बात करना चाहते हैं। कृपया उन्हें संदेश भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_wants_you",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Customer {{1}} would like to talk to you. Please message them.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_wants_you",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}} നിങ്ങളോട് സംസാരിക്കാൻ ആഗ്രഹിക്കുന്നു. ദയവായി അവർക്ക് സന്ദേശം അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_wants_you",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}} ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ಬಯಸುತ್ತಾರೆ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಸಂದೇಶ ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} ने STOP भेजा है। अब उन्हें कोई संदेश नहीं जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Customer {{1}} sent STOP. No more messages will go to them.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}} STOP അയച്ചു. ഇനി അവർക്ക് സന്ദേശങ്ങൾ അയയ്ക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}} STOP ಕಳುಹಿಸಿದ್ದಾರೆ. ಇನ್ನು ಅವರಿಗೆ ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_approval",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी चाहिए: {{1}} (ऑर्डर {{2}}, {{3}}) को {{4}} का रिफंड। {{5}} घंटे के भीतर \"approve {{6}}\" या \"deny {{7}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "गुरुवार, 12 नवंबर",
+              "₹120",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_approval",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Approval needed: refund {{1}} for {{2}} (order {{3}}, {{4}}). Reply \"approve {{5}}\" or \"deny {{6}}\" within {{7}} hours.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "+919811111111",
+              "o-3",
+              "Thu 12 Nov",
+              "K7M2QX",
+              "K7M2QX",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_approval",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതി വേണം: {{1}}-ന് (ഓർഡർ {{2}}, {{3}}) {{4}} റീഫണ്ട്. {{5}} മണിക്കൂറിനുള്ളിൽ \"approve {{6}}\" അല്ലെങ്കിൽ \"deny {{7}}\" എന്ന് മറുപടി അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "വ്യാഴം, 12 നവംബർ",
+              "₹120",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_approval",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಅನುಮತಿ ಬೇಕು: {{1}} (ಆರ್ಡರ್ {{2}}, {{3}}) ಅವರಿಗೆ {{4}} ರೀಫಂಡ್. {{5}} ಗಂಟೆಯೊಳಗೆ \"approve {{6}}\" ಅಥವಾ \"deny {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್",
+              "₹120",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_settled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रिफंड हो गया: {{1}} को {{2}}। आपका एजेंट सेट करने वाले व्यक्ति ने इसे जाँचकर पूरा हुआ दर्ज किया है, इसलिए यह दोबारा नहीं भेजा जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_settled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund done: {{1}} for {{2}}. The person who set up your agent checked it and marked it as made, so it is not sent a second time.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_settled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "റീഫണ്ട് പൂർത്തിയായി: {{1}}-ന്റെ {{2}}. നിങ്ങളുടെ ഏജന്റ് സജ്ജമാക്കിയ ആൾ ഇത് പരിശോധിച്ച് നടന്നതായി രേഖപ്പെടുത്തി, അതിനാൽ ഇത് വീണ്ടും അയയ്ക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_refund_settled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ರೀಫಂಡ್ ಆಗಿದೆ: {{1}} ಅವರ {{2}}. ನಿಮ್ಮ ಏಜೆಂಟ್ ಅನ್ನು ಸಿದ್ಧಪಡಿಸಿದವರು ಇದನ್ನು ಪರಿಶೀಲಿಸಿ ಆಗಿದೆ ಎಂದು ದಾಖಲಿಸಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಇದನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_closed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} के {{2}} के रिफंड को दूसरों ने मंज़ूरी दे दी है, इसलिए अब आपके जवाब की ज़रूरत नहीं है। धन्यवाद।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_closed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The {{1}} refund for {{2}} has been approved by the others, so your answer is no longer needed. Thank you.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_closed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ {{2}} റീഫണ്ടിന് മറ്റുള്ളവർ അനുമതി നൽകി, അതിനാൽ ഇനി നിങ്ങളുടെ മറുപടി ആവശ്യമില്ല. നന്ദി.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_closed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}} ಅವರ {{2}} ರೀಫಂಡ್‌ಗೆ ಇತರರು ಅನುಮತಿ ನೀಡಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಈಗ ನಿಮ್ಮ ಉತ್ತರ ಬೇಕಿಲ್ಲ. ಧನ್ಯವಾದ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_refused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} के {{2}} के रिफंड को मंज़ूरी देने वालों में से एक ने मना कर दिया है, इसलिए यह नहीं भेजा जाएगा, और उन्हें बता दिया जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_refused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The {{1}} refund for {{2}} was refused by one of the people who approve refunds, so it will not be sent, and they will be told.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_refused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ {{2}} റീഫണ്ട് അനുമതി നൽകുന്നവരിൽ ഒരാൾ നിരസിച്ചു, അതിനാൽ ഇത് അയയ്ക്കില്ല, അവരെ അറിയിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_approval_refused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}} ಅವರ {{2}} ರೀಫಂಡ್ ಅನ್ನು ಅನುಮತಿ ನೀಡುವವರಲ್ಲಿ ಒಬ್ಬರು ನಿರಾಕರಿಸಿದ್ದಾರೆ, ಆದ್ದರಿಂದ ಇದನ್ನು ಕಳುಹಿಸುವುದಿಲ್ಲ, ಅವರಿಗೆ ತಿಳಿಸಲಾಗುವುದು.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_check",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "जाँचने के लिए UPI पेमेंट: ग्राहक {{1}} ऑर्डर {{2}} ({{3}}, {{4}}) के लिए {{5}} एडवांस भेजेंगे। जब यह आपके UPI ऐप में दिखे, तो \"मिल गया\" दबाएँ या \"received {{6}}\" लिखकर भेजें। अगर कोई और रकम आई है, तो \"received {{7}}\" के बाद रकम लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹120",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_check",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "UPI payment to check: customer {{1}} will pay the {{2}} advance for order {{3}} ({{4}}, {{5}}). When it shows in your UPI app, tap Received or reply \"received {{6}}\". If a different amount came, reply \"received {{7}}\" and the amount.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120",
+              "o-3",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_check",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പരിശോധിക്കാനുള്ള UPI പണമടവ്: ഉപഭോക്താവ് {{1}}, ഓർഡർ {{2}} ({{3}}, {{4}}) എന്നതിനായി {{5}} അഡ്വാൻസ് അയക്കും. നിങ്ങളുടെ UPI ആപ്പിൽ കാണുമ്പോൾ \"കിട്ടി\" അമർത്തുക, അല്ലെങ്കിൽ \"received {{6}}\" എന്ന് മറുപടി അയക്കുക. മറ്റൊരു തുക ആണ് വന്നതെങ്കിൽ \"received {{7}}\" എന്നതിന് ശേഷം തുക എഴുതുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹120",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_check",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪರಿಶೀಲಿಸಬೇಕಾದ UPI ಪಾವತಿ: ಗ್ರಾಹಕರು {{1}} ಆರ್ಡರ್ {{2}} ({{3}}, {{4}}) ಗಾಗಿ {{5}} ಮುಂಗಡ ಹಣ ಕಳುಹಿಸುತ್ತಾರೆ. ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಕಂಡಾಗ \"ಬಂದಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"received {{6}}\" ಎಂದು ಉತ್ತರಿಸಿ. ಬೇರೆ ಮೊತ್ತ ಬಂದಿದ್ದರೆ \"received {{7}}\" ನಂತರ ಮೊತ್ತ ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹120",
+              "P4XR9T",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_says_paid",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक {{1}} कह रहे हैं कि उन्होंने ऑर्डर {{2}} का {{3}} एडवांस भेज दिया है। स्क्रीनशॉट सबूत नहीं है: अपना UPI ऐप देखें। पैसे दिखें तो \"मिल गया\" दबाएँ या \"received {{4}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "₹120",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_says_paid",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Customer {{1}} says they have paid the {{2}} advance for order {{3}}. A screenshot is not proof: check your UPI app. When it is there, tap Received or reply \"received {{4}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "₹120",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_says_paid",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉപഭോക്താവ് {{1}} ഓർഡർ {{2}}-ന്റെ {{3}} അഡ്വാൻസ് അയച്ചെന്ന് പറയുന്നു. സ്ക്രീൻഷോട്ട് തെളിവല്ല: നിങ്ങളുടെ UPI ആപ്പ് നോക്കുക. പണം ഉണ്ടെങ്കിൽ \"കിട്ടി\" അമർത്തുക, അല്ലെങ്കിൽ \"received {{4}}\" എന്ന് മറുപടി അയക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "₹120",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_says_paid",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು {{1}} ಆರ್ಡರ್ {{2}} ರ {{3}} ಮುಂಗಡ ಹಣ ಕಳುಹಿಸಿದ್ದೇವೆ ಎನ್ನುತ್ತಿದ್ದಾರೆ. ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪುರಾವೆ ಅಲ್ಲ: ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ. ಹಣ ಇದ್ದರೆ \"ಬಂದಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"received {{4}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "o-3",
+              "₹120",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_to_account",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "वापस भेजना है: {{1}}, उस खाते में जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ (ग्राहक {{5}}, ऑर्डर {{6}})। अपने UPI ऐप में वह भुगतान ढूँढें और उसी खाते में वापस भेजें। एजेंट कभी पैसे नहीं भेजता। भेजने के बाद \"रिफंड भेज दिया\" दबाएँ या \"refunded {{7}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "मंगलवार, 3 नवंबर",
+              "₹120",
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_to_account",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund to send: {{1}} back to the account that paid you {{2}} on {{3}} with the note {{4}} (customer {{5}}, order {{6}}). Find that payment in your UPI app and send it back to that account. The agent never sends money. After you send it, tap Refund sent or reply \"refunded {{7}}\".",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "₹120",
+              "Tue 3 Nov",
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_to_account",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "തിരികെ അയക്കേണ്ടത്: {{1}}, {{2}} തീയതിയിൽ {{3}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{4}} അയച്ച അക്കൗണ്ടിലേക്ക് (ഉപഭോക്താവ് {{5}}, ഓർഡർ {{6}}). നിങ്ങളുടെ UPI ആപ്പിൽ ആ പേയ്മെന്റ് കണ്ടെത്തി അതേ അക്കൗണ്ടിലേക്ക് തിരികെ അയക്കുക. ഏജന്റ് ഒരിക്കലും പണം അയക്കില്ല. അയച്ച ശേഷം \"റീഫണ്ട് അയച്ചു\" അമർത്തുക, അല്ലെങ്കിൽ \"refunded {{7}}\" എന്ന് മറുപടി അയക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "ചൊവ്വ, 3 നവംബർ",
+              "o-3",
+              "₹120",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_to_account",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮರಳಿ ಕಳುಹಿಸಬೇಕು: {{1}}, {{2}} ರಂದು {{3}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{4}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ (ಗ್ರಾಹಕರು {{5}}, ಆರ್ಡರ್ {{6}}). ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಆ ಪಾವತಿಯನ್ನು ಹುಡುಕಿ ಅದೇ ಖಾತೆಗೆ ಮರಳಿ ಕಳುಹಿಸಿ. ಏಜೆಂಟ್ ಎಂದಿಗೂ ಹಣ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಕಳುಹಿಸಿದ ನಂತರ \"ರೀಫಂಡ್ ಕಳುಹಿಸಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"refunded {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "o-3",
+              "₹120",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_account_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "याद दिलाना: {{1}} अभी भी उस खाते में वापस भेजना है जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ (ग्राहक {{5}}, ऑर्डर {{6}})। UPI से भेजने के बाद \"रिफंड भेज दिया\" दबाएँ या \"refunded {{7}}\" लिखकर भेजें।",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "मंगलवार, 3 नवंबर",
+              "₹120",
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_account_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder: {{1}} is still owed back to the account that paid you {{2}} on {{3}} with the note {{4}} (customer {{5}}, order {{6}}). After you send it by UPI, tap Refund sent or reply \"refunded {{7}}\".",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "₹120",
+              "Tue 3 Nov",
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_account_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർമ്മപ്പെടുത്തൽ: {{1}} തീയതിയിൽ {{2}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{3}} അയച്ച അക്കൗണ്ടിലേക്ക് {{4}} ഇനിയും തിരികെ നൽകാനുണ്ട് (ഉപഭോക്താവ് {{5}}, ഓർഡർ {{6}}). UPI വഴി അയച്ച ശേഷം \"റീഫണ്ട് അയച്ചു\" അമർത്തുക, അല്ലെങ്കിൽ \"refunded {{7}}\" എന്ന് മറുപടി അയക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "ചൊവ്വ, 3 നവംബർ",
+              "o-3",
+              "₹120",
+              "₹120",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_upi_refund_account_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೆನಪಿಸುವುದು: {{1}} ರಂದು {{2}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{3}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ {{4}} ಇನ್ನೂ ಮರಳಿ ಕೊಡಬೇಕಿದೆ (ಗ್ರಾಹಕರು {{5}}, ಆರ್ಡರ್ {{6}}). UPI ಮೂಲಕ ಕಳುಹಿಸಿದ ನಂತರ \"ರೀಫಂಡ್ ಕಳುಹಿಸಿದೆ\" ಒತ್ತಿ, ಅಥವಾ \"refunded {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "o-3",
+              "₹120",
+              "₹120",
+              "+919811111111",
+              "o-3",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_asked_elsewhere",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "कोई {{1}} से ऑर्डर {{2}} के बारे में पूछ रहा है (ऑर्डर {{3}} से हुआ था)। मदद करने से पहले जाँच लें।",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "o-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_asked_elsewhere",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Someone at {{1}} asks about order {{2}} (ordered from {{3}}). Check before you help.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "o-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_asked_elsewhere",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒരാൾ {{1}} എന്ന നമ്പറിൽ നിന്ന് ഓർഡർ {{2}} നെക്കുറിച്ച് ചോദിക്കുന്നു (ഓർഡർ ചെയ്തത് {{3}} നമ്പറിൽ നിന്നാണ്). സഹായിക്കുന്നതിന് മുമ്പ് പരിശോധിക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "o-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_asked_elsewhere",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಯಾರೋ {{1}} ನಂಬರ್‌ನಿಂದ ಆರ್ಡರ್ {{2}} ಬಗ್ಗೆ ಕೇಳುತ್ತಿದ್ದಾರೆ ({{3}} ನಂಬರ್‌ನಿಂದ ಆರ್ಡರ್ ಆಗಿತ್ತು). ಸಹಾಯ ಮಾಡುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919822222222",
+              "o-3",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_coming",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक {{1}} UPI से आपको वापस भेजेंगे। जब वे इसे भेजा हुआ दर्ज करेंगे, मैं आपको संदेश भेजूँगा।",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_coming",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner will send {{1}} back to you by UPI. I'll message you when they mark it sent.",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_coming",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉടമ {{1}} UPI വഴി നിങ്ങൾക്ക് തിരികെ അയക്കും. അയച്ചതായി ഉടമ രേഖപ്പെടുത്തുമ്പോൾ ഞാൻ സന്ദേശം അയക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_coming",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮಾಲೀಕರು {{1}} ಅನ್ನು UPI ಮೂಲಕ ನಿಮಗೆ ಮರಳಿ ಕಳುಹಿಸುತ್ತಾರೆ. ಕಳುಹಿಸಿದೆ ಎಂದು ಅವರು ದಾಖಲಿಸಿದಾಗ ನಾನು ನಿಮಗೆ ಸಂದೇಶ ಕಳುಹಿಸುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_marked_sent",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने ऑर्डर {{1}} का आपका {{2}} रिफंड UPI से भेजा हुआ दर्ज किया है। कृपया अपना UPI ऐप देखें।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_marked_sent",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner has marked your {{1}} refund for order {{2}} as sent by UPI. Please check your UPI app.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_marked_sent",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ {{1}}-ന്റെ നിങ്ങളുടെ {{2}} റീഫണ്ട് UPI വഴി അയച്ചതായി ഉടമ രേഖപ്പെടുത്തി. ദയവായി നിങ്ങളുടെ UPI ആപ്പ് നോക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_upi_refund_marked_sent",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ {{1}} ರ ನಿಮ್ಮ {{2}} ರೀಫಂಡ್ ಅನ್ನು UPI ಮೂಲಕ ಕಳುಹಿಸಲಾಗಿದೆ ಎಂದು ಮಾಲೀಕರು ದಾಖಲಿಸಿದ್ದಾರೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_refund_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके {{1}} के रिफंड की पुष्टि हो गई है। यह आपको वापस भेजा जा रहा है।",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_refund_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} refund is confirmed and is on its way back to you.",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_refund_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} റീഫണ്ട് ഉറപ്പായി. അത് തിരികെ വരുന്നുണ്ട്.",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_refund_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ರೀಫಂಡ್ ಖಚಿತವಾಗಿದೆ. ಅದು ಮರಳಿ ಬರುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "याद दिला दें: आपका ऑर्डर ({{1}}) {{2}} के लिए है, पिकअप। {{3}} पिकअप पर देने हैं।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder: your order ({{1}}) is for {{2}}, pickup. {{3}} is to pay on pickup.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർമ്മപ്പെടുത്തൽ: നിങ്ങളുടെ ഓർഡർ ({{1}}) {{2}}-ന് ആണ്, പിക്കപ്പ്. {{3}} പിക്കപ്പിന് അടയ്ക്കണം.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೆನಪಿಸುವುದು: ನಿಮ್ಮ ಆರ್ಡರ್ ({{1}}) {{2}} ಕ್ಕೆ ಇದೆ, ಪಿಕಪ್. {{3}} ಪಿಕಪ್ ಸಮಯದಲ್ಲಿ ಪಾವತಿಸಬೇಕು.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_renewal",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका {{1}} प्लान {{2}} से नवीनीकृत हो रहा है। राशि {{3}} (प्लान की कीमत {{4}})। कृपया {{5}} तक भुगतान करें: {{6}}। धन्यवाद।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर",
+              "₹120",
+              "₹240",
+              "बुधवार, 11 नवंबर, रात 8:00 बजे",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_renewal",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} plan renews from {{2}}. Amount {{3}} (plan price {{4}}). Please pay by {{5}}: {{6}}. Thank you.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov",
+              "₹120",
+              "₹240",
+              "Wed 11 Nov, 8:00 pm",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_renewal",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാൻ {{2}} മുതൽ പുതുക്കുന്നു. തുക {{3}} (പ്ലാൻ വില {{4}}). ദയവായി {{5}}-നകം പണമടയ്ക്കൂ: {{6}}. നന്ദി.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ",
+              "₹120",
+              "₹240",
+              "ബുധൻ, 11 നവംബർ, രാത്രി 8:00",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_renewal",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್ {{2}} ರಿಂದ ನವೀಕರಣವಾಗುತ್ತಿದೆ. ಮೊತ್ತ {{3}} (ಪ್ಲಾನ್ ಬೆಲೆ {{4}}). ದಯವಿಟ್ಟು {{5}} ರೊಳಗೆ ಪಾವತಿಸಿ: {{6}}. ಧನ್ಯವಾದ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್",
+              "₹120",
+              "₹240",
+              "ಬುಧವಾರ, 11 ನವೆಂಬರ್, ರಾತ್ರಿ 8:00",
+              "https://rzp.io/i/example"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_pause_done",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका {{1}} प्लान {{2}} से रोक दिया गया है। तब से कोई भोजन नहीं भेजा जाएगा, और रुके हुए दिन महीने के अंत में क्रेडिट गिने जाएंगे। फिर शुरू करने के लिए दिन के साथ \"resume\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_pause_done",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} plan is paused from {{2}}. No meals are sent from then, and the paused days are counted as credit at the end of the month. Write \"resume\" with a day to start again.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_pause_done",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാൻ {{2}} മുതൽ നിർത്തിവച്ചു. അന്നുമുതൽ ഭക്ഷണം അയയ്ക്കില്ല, നിർത്തിയ ദിവസങ്ങൾ മാസാവസാനം ക്രെഡിറ്റായി കണക്കാക്കും. വീണ്ടും തുടങ്ങാൻ ഒരു ദിവസത്തോടൊപ്പം \"resume\" എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_pause_done",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್ ಅನ್ನು {{2}} ರಿಂದ ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಅಂದಿನಿಂದ ಊಟ ಕಳುಹಿಸುವುದಿಲ್ಲ, ನಿಲ್ಲಿಸಿದ ದಿನಗಳನ್ನು ತಿಂಗಳ ಕೊನೆಯಲ್ಲಿ ಕ್ರೆಡಿಟ್ ಎಂದು ಎಣಿಸಲಾಗುತ್ತದೆ. ಮತ್ತೆ ಶುರು ಮಾಡಲು ಒಂದು ದಿನದ ಜೊತೆ \"resume\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_skip_done",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "छोड़ दिया गया: {{1}} को {{2}} भोजन नहीं भेजा जाएगा। यह महीने के अंत में क्रेडिट गिना जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "गुरुवार, 12 नवंबर",
+              "2 × वेज थाली"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_skip_done",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Skipped: no {{1}} meal on {{2}}. It is counted as credit at the end of the month.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "Thu 12 Nov"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_skip_done",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒഴിവാക്കി: {{1}}-ന് {{2}} ഭക്ഷണം അയയ്ക്കില്ല. അത് മാസാവസാനം ക്രെഡിറ്റായി കണക്കാക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "വ്യാഴം, 12 നവംബർ",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_skip_done",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಬಿಟ್ಟಿದೆ: {{1}} ರಂದು {{2}} ಊಟ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಅದನ್ನು ತಿಂಗಳ ಕೊನೆಯಲ್ಲಿ ಕ್ರೆಡಿಟ್ ಎಂದು ಎಣಿಸಲಾಗುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_active",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका {{1}} प्लान चालू है: {{2}} से {{3}} तक {{4}} भोजन। आप किसी दिन की अंतिम समय-सीमा तक उसे छोड़ सकते हैं या रोक सकते हैं ({{5}} के लिए: {{6}}), और बंद करने के लिए \"cancel plan\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "गुरुवार, 12 नवंबर",
+              "शुक्रवार, 11 दिसंबर",
+              "22",
+              "गुरुवार, 12 नवंबर",
+              "बुधवार, 11 नवंबर, रात 8:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_active",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} plan is on: {{2}} meals from {{3}} to {{4}}. You can skip a day or pause until its cut-off (for {{5}}: {{6}}), and write \"cancel plan\" to stop.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "22",
+              "Thu 12 Nov",
+              "Fri 11 Dec",
+              "Thu 12 Nov",
+              "Wed 11 Nov, 8:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_active",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാൻ തുടങ്ങി: {{2}} മുതൽ {{3}} വരെ {{4}} ഭക്ഷണം. ഒരു ദിവസത്തിന്റെ അവസാന സമയം വരെ അത് ഒഴിവാക്കാം അല്ലെങ്കിൽ നിർത്തിവയ്ക്കാം ({{5}}-ന്: {{6}}), നിർത്താൻ \"cancel plan\" എന്ന് എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "വ്യാഴം, 12 നവംബർ",
+              "വെള്ളി, 11 ഡിസംബർ",
+              "22",
+              "വ്യാഴം, 12 നവംബർ",
+              "ബുധൻ, 11 നവംബർ, രാത്രി 8:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_active",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್ ಶುರುವಾಗಿದೆ: {{2}} ರಿಂದ {{3}} ವರೆಗೆ {{4}} ಊಟ. ಒಂದು ದಿನದ ಕೊನೆಯ ಸಮಯದವರೆಗೆ ಅದನ್ನು ಬಿಡಬಹುದು ಅಥವಾ ನಿಲ್ಲಿಸಬಹುದು ({{5}} ಗೆ: {{6}}), ನಿಲ್ಲಿಸಲು \"cancel plan\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್",
+              "ಶುಕ್ರವಾರ, 11 ಡಿಸೆಂಬರ್",
+              "22",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್",
+              "ಬುಧವಾರ, 11 ನವೆಂಬರ್, ರಾತ್ರಿ 8:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_plan_cancelled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "प्लान {{1}} ({{2}}, {{3}}) रद्द हो गया है। रद्द करने के बाद के दिनों के लिए भोजन न बनाएं।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × वेज थाली",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_plan_cancelled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Plan {{1}} ({{2}}, {{3}}) is cancelled. Do not make meals for the days after the cancellation.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × veg thali",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_plan_cancelled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പ്ലാൻ {{1}} ({{2}}, {{3}}) റദ്ദാക്കി. റദ്ദാക്കിയതിന് ശേഷമുള്ള ദിവസങ്ങളിൽ ഭക്ഷണം ഉണ്ടാക്കരുത്.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × veg thali",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_plan_cancelled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪ್ಲಾನ್ {{1}} ({{2}}, {{3}}) ರದ್ದಾಗಿದೆ. ರದ್ದತಿಯ ನಂತರದ ದಿನಗಳಿಗೆ ಊಟ ಮಾಡಬೇಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × veg thali",
+              "+919811111111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_lapsed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका {{1}} प्लान समय पर नवीनीकृत नहीं हुआ, इसलिए बंद हो गया है। फिर शुरू करने के लिए \"monthly plan\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_lapsed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} plan was not renewed in time, so it has stopped. Write \"monthly plan\" to start again.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_lapsed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാൻ സമയത്തിന് പുതുക്കിയില്ല, അതിനാൽ നിലച്ചു. വീണ്ടും തുടങ്ങാൻ \"monthly plan\" എന്ന് എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_lapsed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್ ಸಮಯಕ್ಕೆ ನವೀಕರಣವಾಗಲಿಲ್ಲ, ಆದ್ದರಿಂದ ನಿಂತಿದೆ. ಮತ್ತೆ ಶುರು ಮಾಡಲು \"monthly plan\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_hold_expired",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके {{1}} प्लान की रोक खत्म हो गई क्योंकि भुगतान समय पर नहीं मिला। फिर शुरू करने के लिए \"monthly plan\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_hold_expired",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The hold on your {{1}} plan has ended because the payment was not received in time. Write \"monthly plan\" to start again.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_hold_expired",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാനിന്റെ കാത്തിരിപ്പ് അവസാനിച്ചു, കാരണം പണം സമയത്തിന് കിട്ടിയില്ല. വീണ്ടും തുടങ്ങാൻ \"monthly plan\" എന്ന് എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_hold_expired",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್‌ನ ಕಾಯ್ದಿರಿಸುವಿಕೆ ಮುಗಿದಿದೆ, ಏಕೆಂದರೆ ಪಾವತಿ ಸಮಯಕ್ಕೆ ಬರಲಿಲ್ಲ. ಮತ್ತೆ ಶುರು ಮಾಡಲು \"monthly plan\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके {{1}} प्लान के अनुपयोगी {{2}} आपको वापस किए जा रहे हैं।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The {{1}} of your {{2}} plan that was not used is being refunded.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാനിൽ ഉപയോഗിക്കാത്ത {{2}} തിരികെ നൽകുന്നു.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್‌ನಲ್ಲಿ ಬಳಸದ {{2}} ನಿಮಗೆ ಮರಳಿಸಲಾಗುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund_pending",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके {{1}} प्लान के {{2}} की वापसी की पुष्टि मालिक जल्द करेंगे।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund_pending",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner will confirm your {{1}} refund for your {{2}} plan shortly.",
+        "example": {
+          "body_text": [
+            [
+              "₹120",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund_pending",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പ്ലാനിലെ {{2}} റീഫണ്ട് ഉടമ ഉടൻ സ്ഥിരീകരിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "plan_credit_refund_pending",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪ್ಲಾನ್‌ನ {{2}} ರೀಫಂಡ್ ಅನ್ನು ಮಾಲೀಕರು ಶೀಘ್ರದಲ್ಲೇ ಖಚಿತಪಡಿಸುತ್ತಾರೆ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹120"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_enquiry",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "चीज़ के बारे में पूछताछ {{1}}: {{2}} ने फ़ोटो या मॉडल नंबर भेजा है। उनकी चैट में देखिए, फिर \"pick {{3}}\" और चीज़ का नाम वैसे ही लिखिए जैसे आपकी सूची में है, या अगर आपके पास नहीं है तो \"deny {{4}}\" लिखिए।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_enquiry",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Item enquiry {{1}}: {{2}} sent a photo or a model number. See it in your chat with them, then reply \"pick {{3}}\" and the item's name as you list it, or \"deny {{4}}\" if you do not have it.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_enquiry",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "സാധനത്തെക്കുറിച്ചുള്ള ചോദ്യം {{1}}: {{2}} ഒരു ഫോട്ടോയോ മോഡൽ നമ്പറോ അയച്ചു. അവരുമായുള്ള ചാറ്റിൽ നോക്കിയിട്ട് \"pick {{3}}\" എന്നും നിങ്ങളുടെ പട്ടികയിലുള്ളതുപോലെ സാധനത്തിന്റെ പേരും അയയ്ക്കൂ, ഇല്ലെങ്കിൽ \"deny {{4}}\" എന്ന് അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_enquiry",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ವಸ್ತುವಿನ ವಿಚಾರಣೆ {{1}}: {{2}} ಅವರು ಫೋಟೋ ಅಥವಾ ಮಾಡೆಲ್ ನಂಬರ್ ಕಳುಹಿಸಿದ್ದಾರೆ. ಅವರ ಚಾಟ್‌ನಲ್ಲಿ ನೋಡಿ, ನಂತರ \"pick {{3}}\" ಮತ್ತು ನಿಮ್ಮ ಪಟ್ಟಿಯಲ್ಲಿರುವಂತೆ ವಸ್ತುವಿನ ಹೆಸರನ್ನು ಕಳುಹಿಸಿ, ಇಲ್ಲದಿದ್ದರೆ \"deny {{4}}\" ಎಂದು ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_asks",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "एक रख दें? {{1}} चाहते हैं कि आप {{2}} ({{3}}) पिकअप {{4}} के लिए रखें। रखने के लिए \"approve {{5}}\" या मना करने के लिए \"deny {{6}}\" लिखिए।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × वेज थाली",
+              "₹240",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_asks",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Keep one? {{1}} asks you to keep {{2}} ({{3}}) for pickup {{4}}. Reply \"approve {{5}}\" to keep it for them, or \"deny {{6}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "₹240",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_asks",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒന്ന് മാറ്റിവയ്ക്കണോ? {{1}} {{2}} ({{3}}) പിക്കപ്പ് {{4}}-ന് മാറ്റിവയ്ക്കാൻ ചോദിക്കുന്നു. മാറ്റിവയ്ക്കാൻ \"approve {{5}}\", അല്ലെങ്കിൽ \"deny {{6}}\" എന്ന് അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "₹240",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_asks",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಂದನ್ನು ಕಾಯ್ದಿರಿಸಬೇಕೇ? {{1}} ಅವರು {{2}} ({{3}}) ಪಿಕಪ್ {{4}} ಗಾಗಿ ಕಾಯ್ದಿರಿಸಲು ಕೇಳುತ್ತಿದ್ದಾರೆ. ಕಾಯ್ದಿರಿಸಲು \"approve {{5}}\", ಇಲ್ಲವಾದರೆ \"deny {{6}}\" ಎಂದು ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "₹240",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "o-3",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_held",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रखा गया {{1}}: {{2}}, {{3}} के लिए, पिकअप {{4}}। जब वे ले जाएँ, तो \"collected {{5}}\" लिखिए।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × वेज थाली",
+              "+919811111111",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_held",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Held {{1}}: {{2}} for {{3}}, for pickup {{4}}. When they collect it, reply \"collected {{5}}\".",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × veg thali",
+              "+919811111111",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_held",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "മാറ്റിവച്ചു {{1}}: {{2}}, {{3}}-ന്, പിക്കപ്പ് {{4}}. അവർ വാങ്ങിക്കഴിഞ്ഞാൽ \"collected {{5}}\" എന്ന് അയയ്ക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × veg thali",
+              "+919811111111",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_held",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ {{1}}: {{2}}, {{3}} ಅವರಿಗೆ, ಪಿಕಪ್ {{4}}. ಅವರು ತೆಗೆದುಕೊಂಡಾಗ \"collected {{5}}\" ಎಂದು ಕಳುಹಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "2 × veg thali",
+              "+919811111111",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_ended",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रखा हुआ {{1}} ख़त्म: {{2}} {{3}} के ख़त्म होने तक {{4}} नहीं ले गए। यह अब दूसरों के लिए फिर से खुला है।",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "2 × वेज थाली"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_ended",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hold {{1}} ended: {{2}} did not collect {{3}} by the end of {{4}}. It is free for others again.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "2 × veg thali",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_ended",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "മാറ്റിവച്ചത് {{1}} അവസാനിച്ചു: {{2}} {{3}} കഴിയുന്നതുവരെ {{4}} വാങ്ങിയില്ല. ഇത് വീണ്ടും മറ്റുള്ളവർക്ക് ലഭ്യമാണ്.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_ended",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಕಾಯ್ದಿರಿಸಿದ್ದು {{1}} ಮುಗಿದಿದೆ: {{2}} ಅವರು {{3}} ಮುಗಿಯುವವರೆಗೆ {{4}} ತೆಗೆದುಕೊಳ್ಳಲಿಲ್ಲ. ಇದು ಮತ್ತೆ ಇತರರಿಗೆ ಲಭ್ಯವಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "o-3",
+              "+919811111111",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_cancelled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रखना रद्द: {{1}} को अब {{2}} ({{3}}) नहीं चाहिए। यह अब दूसरों के लिए फिर से खुला है।",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × वेज थाली",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_cancelled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hold cancelled: {{1}} no longer needs {{2}} ({{3}}). It is free for others again.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_cancelled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "മാറ്റിവയ്ക്കൽ റദ്ദാക്കി: {{1}}-ന് ഇനി {{2}} ({{3}}) വേണ്ട. ഇത് വീണ്ടും മറ്റുള്ളവർക്ക് ലഭ്യമാണ്.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_hold_cancelled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಕಾಯ್ದಿರಿಸುವಿಕೆ ರದ್ದಾಗಿದೆ: {{1}} ಅವರಿಗೆ ಇನ್ನು {{2}} ({{3}}) ಬೇಕಿಲ್ಲ. ಇದು ಮತ್ತೆ ಇತರರಿಗೆ ಲಭ್ಯವಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+919811111111",
+              "2 × veg thali",
+              "o-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_kept",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपके लिए रखा गया: {{1}}, {{2}}। इसे {{3}} ले जाइए; तब तक यह आपके लिए रखा है। अभी कुछ नहीं देना है: लेते समय दुकान पर दीजिए।",
+        "example": {
+          "body_text": [
+            [
+              "2 × वेज थाली",
+              "₹240",
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_kept",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Held for you: {{1}}, {{2}}. Collect it {{3}}; it is kept for you until then. Nothing to pay now: you pay at the shop when you collect it.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹240",
+              "Thu 12 Nov, 12:00 pm to 1:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_kept",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങൾക്കായി മാറ്റിവച്ചു: {{1}}, {{2}}. {{3}} വന്ന് വാങ്ങൂ; അതുവരെ ഇത് നിങ്ങൾക്കായി വച്ചിരിക്കും. ഇപ്പോൾ ഒന്നും അടയ്ക്കേണ്ട: വാങ്ങുമ്പോൾ കടയിൽ അടച്ചാൽ മതി.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹240",
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_kept",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮಗಾಗಿ ಕಾಯ್ದಿರಿಸಲಾಗಿದೆ: {{1}}, {{2}}. {{3}} ಬಂದು ತೆಗೆದುಕೊಳ್ಳಿ; ಅಲ್ಲಿಯವರೆಗೆ ಇದು ನಿಮಗಾಗಿ ಇರುತ್ತದೆ. ಈಗ ಏನೂ ಕೊಡಬೇಕಿಲ್ಲ: ತೆಗೆದುಕೊಳ್ಳುವಾಗ ಅಂಗಡಿಯಲ್ಲಿ ಪಾವತಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "2 × veg thali",
+              "₹240",
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_time_over",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका पिकअप समय ({{1}}) निकल गया, इसलिए {{2}} अब आपके लिए नहीं रखा है। अगर अब भी चाहिए तो मुझे लिखिए।",
+        "example": {
+          "body_text": [
+            [
+              "गुरुवार, 12 नवंबर, दोपहर 12:00 बजे से दोपहर 1:00 बजे तक",
+              "2 × वेज थाली"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_time_over",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your pickup time ({{1}}) has passed, so {{2}} is no longer kept for you. Message me if you would still like it.",
+        "example": {
+          "body_text": [
+            [
+              "Thu 12 Nov, 12:00 pm to 1:00 pm",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_time_over",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ പിക്കപ്പ് സമയം ({{1}}) കഴിഞ്ഞു, അതിനാൽ {{2}} ഇനി നിങ്ങൾക്കായി വച്ചിട്ടില്ല. ഇപ്പോഴും വേണമെങ്കിൽ എനിക്ക് എഴുതൂ.",
+        "example": {
+          "body_text": [
+            [
+              "വ്യാഴം, 12 നവംബർ, ഉച്ചയ്ക്ക് 12:00 മുതൽ ഉച്ചയ്ക്ക് 1:00 വരെ",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_hold_time_over",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ ಪಿಕಪ್ ಸಮಯ ({{1}}) ಮುಗಿದಿದೆ, ಆದ್ದರಿಂದ {{2}} ಇನ್ನು ನಿಮಗಾಗಿ ಕಾಯ್ದಿರಿಸಿಲ್ಲ. ಇನ್ನೂ ಬೇಕಾದರೆ ನನಗೆ ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "ಗುರುವಾರ, 12 ನವೆಂಬರ್, ಮಧ್ಯಾಹ್ನ 12:00 ರಿಂದ ಮಧ್ಯಾಹ್ನ 1:00 ವರೆಗೆ",
+              "2 × veg thali"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_paused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} के ऑनलाइन ऑर्डर अभी रुके हुए हैं। पहले के ऑर्डर, रद्द करना और रिफंड पहले की तरह चलते रहेंगे। इस बारे में कृपया {{2}} से संपर्क करें।",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_paused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Notice: online ordering for {{1}} is paused for now. Existing orders, cancellations and refunds still go through. Please contact {{2}}.",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_paused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ ഓൺലൈൻ ഓർഡർ തൽക്കാലം നിർത്തിവച്ചിരിക്കുന്നു. നിലവിലുള്ള ഓർഡറുകളും റദ്ദാക്കലുകളും റീഫണ്ടുകളും തുടർന്നും നടക്കും. ഇതിനെക്കുറിച്ച് ദയവായി {{2}}-നെ ബന്ധപ്പെടൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_paused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}}-ನ ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ಸದ್ಯಕ್ಕೆ ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಈಗಿರುವ ಆರ್ಡರ್‌ಗಳು, ರದ್ದತಿಗಳು ಮತ್ತು ರೀಫಂಡ್‌ಗಳು ಮುಂದುವರಿಯುತ್ತವೆ. ಈ ಬಗ್ಗೆ ದಯವಿಟ್ಟು {{2}} ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सूचना: {{1}} के ऑनलाइन ऑर्डर बंद हो गए हैं, क्योंकि {{2}} की सेवा समाप्त हो गई है। आने वाले ऑर्डर: {{3}}। इसे किसी दूसरे स्थानीय पार्टनर के साथ जारी रखने के लिए hello@geometer.dev पर लिखें, Geometer आपको जोड़ देगा।",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Notice: online ordering for {{1}} has stopped, because the service from {{2}} has ended. Orders still to come: {{3}}. To keep it running with another local partner, write to hello@geometer.dev and Geometer will connect you.",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ ഓൺലൈൻ ഓർഡർ നിർത്തി, കാരണം {{2}} നൽകിയിരുന്ന സേവനം അവസാനിച്ചു. വരാനുള്ള ഓർഡറുകൾ: {{3}}. മറ്റൊരു പ്രാദേശിക പാർട്ണറുമായി ഇത് തുടരാൻ hello@geometer.dev എന്ന വിലാസത്തിലേക്ക് എഴുതൂ, Geometer നിങ്ങളെ ബന്ധിപ്പിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_order_service_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಸೂಚನೆ: {{1}}-ನ ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ನಿಂತಿದೆ, ಏಕೆಂದರೆ {{2}} ನೀಡುತ್ತಿದ್ದ ಸೇವೆ ಮುಗಿದಿದೆ. ಮುಂದಿನ ಆರ್ಡರ್‌ಗಳು: {{3}}. ಇನ್ನೊಬ್ಬ ಸ್ಥಳೀಯ ಪಾರ್ಟ್ನರ್ ಜೊತೆ ಇದನ್ನು ಮುಂದುವರಿಸಲು hello@geometer.dev ವಿಳಾಸಕ್ಕೆ ಬರೆಯಿರಿ, Geometer ನಿಮ್ಮನ್ನು ಜೋಡಿಸುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins",
+              "Divya, Sri Sai Digital",
+              "4"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nएडवांस जमा हुआ: *{{2}}* · वापस किया: *{{3}}* · पिकअप पर लेना बाकी: *{{4}}*\nलिए गए ऑर्डर: *{{5}}* · रद्द हुए: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nसपोर्ट को लिखें। एक इंसान जवाब देता है।\nतैयार किया: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · फरवरी 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ऑर्डर: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "पिकअप पर नकद या UPI से दी गई बाकी रकम · Razorpay के बाहर के भुगतान · असली WhatsApp · असली Razorpay · शब्दों की किसी मूल भाषी से जाँच · और 15 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nAdvance collected: *{{2}}* · Given back: *{{3}}* · To collect at pickup: *{{4}}*\nOrders taken: *{{5}}* · Cancelled: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nWrite to support. A person answers.\nSet up by: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · Feb 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (orders: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "balance paid in cash or UPI at pickup · payments outside Razorpay · real WhatsApp · real Razorpay · a native speaker's review of the wording · and 15 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nപിരിഞ്ഞ അഡ്വാൻസ്: *{{2}}* · തിരികെ നൽകിയത്: *{{3}}* · പിക്കപ്പിൽ വാങ്ങാനുള്ളത്: *{{4}}*\nഎടുത്ത ഓർഡറുകൾ: *{{5}}* · റദ്ദാക്കിയത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nസപ്പോർട്ടിന് എഴുതുക. ഒരു വ്യക്തി മറുപടി നൽകും.\nതയ്യാറാക്കിയത്: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ഫെബ്രുവരി 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ഓർഡറുകൾ: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "പിക്കപ്പിൽ പണമായോ UPI വഴിയോ അടച്ച ബാക്കി തുക · Razorpay-ക്ക് പുറത്തുള്ള പേയ്മെന്റുകൾ · യഥാർത്ഥ WhatsApp · യഥാർത്ഥ Razorpay · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 15 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಸಂಗ್ರಹವಾದ ಮುಂಗಡ: *{{2}}* · ಮರಳಿ ಕೊಟ್ಟದ್ದು: *{{3}}* · ಪಿಕಪ್‌ನಲ್ಲಿ ಪಡೆಯಬೇಕಾದದ್ದು: *{{4}}*\nತೆಗೆದುಕೊಂಡ ಆರ್ಡರ್‌ಗಳು: *{{5}}* · ರದ್ದಾದವು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಪೋರ್ಟ್‌ಗೆ ಬರೆಯಿರಿ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಉತ್ತರಿಸುತ್ತಾರೆ.\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ಫೆಬ್ರವರಿ 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ಆರ್ಡರ್‌ಗಳು: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "ಪಿಕಪ್‌ನಲ್ಲಿ ನಗದು ಅಥವಾ UPI ಮೂಲಕ ಕೊಟ್ಟ ಉಳಿದ ಮೊತ್ತ · Razorpay ಹೊರಗಿನ ಪಾವತಿಗಳು · ನಿಜವಾದ WhatsApp · ನಿಜವಾದ Razorpay · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 15 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nएडवांस जमा हुआ: *{{2}}* · वापस किया: *{{3}}* · पिकअप पर लेना बाकी: *{{4}}*\nलिए गए ऑर्डर: *{{5}}* · रद्द हुए: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nसपोर्ट को लिखें। एक इंसान जवाब देता है।\nतैयार किया: {{15}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · फरवरी 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ऑर्डर: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "पिकअप पर नकद या UPI से दी गई बाकी रकम · Razorpay के बाहर के भुगतान · असली WhatsApp · असली Razorpay · शब्दों की किसी मूल भाषी से जाँच · और 15 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nAdvance collected: *{{2}}* · Given back: *{{3}}* · To collect at pickup: *{{4}}*\nOrders taken: *{{5}}* · Cancelled: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nWrite to support. A person answers.\nSet up by: {{15}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · Feb 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (orders: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "balance paid in cash or UPI at pickup · payments outside Razorpay · real WhatsApp · real Razorpay · a native speaker's review of the wording · and 15 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nപിരിഞ്ഞ അഡ്വാൻസ്: *{{2}}* · തിരികെ നൽകിയത്: *{{3}}* · പിക്കപ്പിൽ വാങ്ങാനുള്ളത്: *{{4}}*\nഎടുത്ത ഓർഡറുകൾ: *{{5}}* · റദ്ദാക്കിയത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nസപ്പോർട്ടിന് എഴുതുക. ഒരു വ്യക്തി മറുപടി നൽകും.\nതയ്യാറാക്കിയത്: {{15}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ഫെബ്രുവരി 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ഓർഡറുകൾ: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "പിക്കപ്പിൽ പണമായോ UPI വഴിയോ അടച്ച ബാക്കി തുക · Razorpay-ക്ക് പുറത്തുള്ള പേയ്മെന്റുകൾ · യഥാർത്ഥ WhatsApp · യഥാർത്ഥ Razorpay · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 15 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಸಂಗ್ರಹವಾದ ಮುಂಗಡ: *{{2}}* · ಮರಳಿ ಕೊಟ್ಟದ್ದು: *{{3}}* · ಪಿಕಪ್‌ನಲ್ಲಿ ಪಡೆಯಬೇಕಾದದ್ದು: *{{4}}*\nತೆಗೆದುಕೊಂಡ ಆರ್ಡರ್‌ಗಳು: *{{5}}* · ರದ್ದಾದವು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಪೋರ್ಟ್‌ಗೆ ಬರೆಯಿರಿ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಉತ್ತರಿಸುತ್ತಾರೆ.\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ಫೆಬ್ರವರಿ 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ಆರ್ಡರ್‌ಗಳು: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "ಪಿಕಪ್‌ನಲ್ಲಿ ನಗದು ಅಥವಾ UPI ಮೂಲಕ ಕೊಟ್ಟ ಉಳಿದ ಮೊತ್ತ · Razorpay ಹೊರಗಿನ ಪಾವತಿಗಳು · ನಿಜವಾದ WhatsApp · ನಿಜವಾದ Razorpay · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 15 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nमालिक द्वारा मिला हुआ दर्ज एडवांस: *{{2}}* · मालिक द्वारा भेजा हुआ दर्ज रिफंड: *{{3}}* · पिकअप पर लेना बाकी: *{{4}}*\nलिए गए ऑर्डर: *{{5}}* · रद्द हुए: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nसपोर्ट को लिखें। एक इंसान जवाब देता है।\nतैयार किया: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · फरवरी 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ऑर्डर: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "पिकअप पर नकद या UPI से दी गई बाकी रकम · भुगतान की अपने-आप जाँच (UPI में हर भुगतान आप दर्ज करते हैं) · असली WhatsApp · शब्दों की किसी मूल भाषी से जाँच · और 16 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nAdvance marked paid by owner: *{{2}}* · Refunds marked sent by owner: *{{3}}* · To collect at pickup: *{{4}}*\nOrders taken: *{{5}}* · Cancelled: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nWrite to support. A person answers.\nSet up by: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · Feb 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (orders: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "balance paid in cash or UPI at pickup · automatic payment checking (with UPI you mark each payment) · real WhatsApp · a native speaker's review of the wording · and 16 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nഉടമ കിട്ടിയതായി രേഖപ്പെടുത്തിയ അഡ്വാൻസ്: *{{2}}* · ഉടമ അയച്ചതായി രേഖപ്പെടുത്തിയ റീഫണ്ട്: *{{3}}* · പിക്കപ്പിൽ വാങ്ങാനുള്ളത്: *{{4}}*\nഎടുത്ത ഓർഡറുകൾ: *{{5}}* · റദ്ദാക്കിയത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nസപ്പോർട്ടിന് എഴുതുക. ഒരു വ്യക്തി മറുപടി നൽകും.\nതയ്യാറാക്കിയത്: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ഫെബ്രുവരി 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ഓർഡറുകൾ: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "പിക്കപ്പിൽ പണമായോ UPI വഴിയോ അടച്ച ബാക്കി തുക · പണമടവ് സ്വയം പരിശോധിക്കൽ (UPI-യിൽ ഓരോ പണമടവും നിങ്ങൾ രേഖപ്പെടുത്തുന്നു) · യഥാർത്ഥ WhatsApp · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 16 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಮಾಲೀಕರು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ಮುಂಗಡ: *{{2}}* · ಮಾಲೀಕರು ಕಳುಹಿಸಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ರೀಫಂಡ್: *{{3}}* · ಪಿಕಪ್‌ನಲ್ಲಿ ಪಡೆಯಬೇಕಾದದ್ದು: *{{4}}*\nತೆಗೆದುಕೊಂಡ ಆರ್ಡರ್‌ಗಳು: *{{5}}* · ರದ್ದಾದವು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಪೋರ್ಟ್‌ಗೆ ಬರೆಯಿರಿ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಉತ್ತರಿಸುತ್ತಾರೆ.\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ಫೆಬ್ರವರಿ 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ಆರ್ಡರ್‌ಗಳು: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "ಪಿಕಪ್‌ನಲ್ಲಿ ನಗದು ಅಥವಾ UPI ಮೂಲಕ ಕೊಟ್ಟ ಉಳಿದ ಮೊತ್ತ · ಪಾವತಿಯ ಸ್ವಯಂ ಪರಿಶೀಲನೆ (UPI ಯಲ್ಲಿ ಪ್ರತಿ ಪಾವತಿಯನ್ನು ನೀವು ದಾಖಲಿಸುತ್ತೀರಿ) · ನಿಜವಾದ WhatsApp · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 16 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nमालिक द्वारा मिला हुआ दर्ज एडवांस: *{{2}}* · मालिक द्वारा भेजा हुआ दर्ज रिफंड: *{{3}}* · पिकअप पर लेना बाकी: *{{4}}*\nलिए गए ऑर्डर: *{{5}}* · रद्द हुए: *{{6}}*\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nआपकी सीमाओं ने रोका: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nसपोर्ट को लिखें। एक इंसान जवाब देता है।\nतैयार किया: {{15}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · फरवरी 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ऑर्डर: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "पिकअप पर नकद या UPI से दी गई बाकी रकम · भुगतान की अपने-आप जाँच (UPI में हर भुगतान आप दर्ज करते हैं) · असली WhatsApp · शब्दों की किसी मूल भाषी से जाँच · और 16 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nAdvance marked paid by owner: *{{2}}* · Refunds marked sent by owner: *{{3}}* · To collect at pickup: *{{4}}*\nOrders taken: *{{5}}* · Cancelled: *{{6}}*\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nStopped by your limits: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nWrite to support. A person answers.\nSet up by: {{15}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · Feb 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (orders: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "balance paid in cash or UPI at pickup · automatic payment checking (with UPI you mark each payment) · real WhatsApp · a native speaker's review of the wording · and 16 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nഉടമ കിട്ടിയതായി രേഖപ്പെടുത്തിയ അഡ്വാൻസ്: *{{2}}* · ഉടമ അയച്ചതായി രേഖപ്പെടുത്തിയ റീഫണ്ട്: *{{3}}* · പിക്കപ്പിൽ വാങ്ങാനുള്ളത്: *{{4}}*\nഎടുത്ത ഓർഡറുകൾ: *{{5}}* · റദ്ദാക്കിയത്: *{{6}}*\nനിങ്ങളോട് ചോദിച്ചു: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചു: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞു: *{{9}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nസപ്പോർട്ടിന് എഴുതുക. ഒരു വ്യക്തി മറുപടി നൽകും.\nതയ്യാറാക്കിയത്: {{15}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ഫെബ്രുവരി 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ഓർഡറുകൾ: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "പിക്കപ്പിൽ പണമായോ UPI വഴിയോ അടച്ച ബാക്കി തുക · പണമടവ് സ്വയം പരിശോധിക്കൽ (UPI-യിൽ ഓരോ പണമടവും നിങ്ങൾ രേഖപ്പെടുത്തുന്നു) · യഥാർത്ഥ WhatsApp · വാക്കുകളെക്കുറിച്ച് ഒരു മാതൃഭാഷക്കാരന്റെ പരിശോധന · കൂടാതെ 16 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "order_monthly_report_upi_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಮಾಲೀಕರು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ಮುಂಗಡ: *{{2}}* · ಮಾಲೀಕರು ಕಳುಹಿಸಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ರೀಫಂಡ್: *{{3}}* · ಪಿಕಪ್‌ನಲ್ಲಿ ಪಡೆಯಬೇಕಾದದ್ದು: *{{4}}*\nತೆಗೆದುಕೊಂಡ ಆರ್ಡರ್‌ಗಳು: *{{5}}* · ರದ್ದಾದವು: *{{6}}*\nನಿಮ್ಮನ್ನು ಕೇಳಲಾಯಿತು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಪೋರ್ಟ್‌ಗೆ ಬರೆಯಿರಿ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಉತ್ತರಿಸುತ್ತಾರೆ.\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Annapurna Tiffins · ಫೆಬ್ರವರಿ 2027",
+              "₹24,000",
+              "₹600",
+              "₹9,000 (ಆರ್ಡರ್‌ಗಳು: 6)",
+              "41",
+              "3",
+              "3",
+              "2",
+              "1",
+              "7",
+              "ಪಿಕಪ್‌ನಲ್ಲಿ ನಗದು ಅಥವಾ UPI ಮೂಲಕ ಕೊಟ್ಟ ಉಳಿದ ಮೊತ್ತ · ಪಾವತಿಯ ಸ್ವಯಂ ಪರಿಶೀಲನೆ (UPI ಯಲ್ಲಿ ಪ್ರತಿ ಪಾವತಿಯನ್ನು ನೀವು ದಾಖಲಿಸುತ್ತೀರಿ) · ನಿಜವಾದ WhatsApp · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಇನ್ನೂ 16 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

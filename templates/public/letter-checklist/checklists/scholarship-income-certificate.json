@@ -1,0 +1,120 @@
+{
+  "id": "scholarship-income-certificate",
+  "version": "1.0.0",
+  "title": "Income Certificate for Student Scholarship",
+  "titles": {
+    "en": "Income Certificate for Student Scholarship",
+    "hi": "छात्रवृत्ति हेतु आय प्रमाण पत्र आवेदन",
+    "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕಾಗಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಅರ್ಜಿ",
+    "ml": "സ്കോളർഷിപ്പിനുള്ള വരുമാന സർട്ടിഫിക്കറ്റ് അപേക്ഷ"
+  },
+  "state": "Maharashtra (Revenue Department / Aaple Sarkar)",
+  "office": "Tahsildar / Taluka Revenue Office (Setu / Maha-e-Seva Kendra)",
+  "offices": {
+    "en": "Tahsildar / Taluka Revenue Office (Setu / Maha-e-Seva Kendra)",
+    "hi": "तहसीलदार / तालुका राजस्व कार्यालय (सेतु / महा-ई-सेवा केंद्र)",
+    "kn": "ತಹಶೀಲ್ದಾರ್ / ತಾಲೂಕು ಕಂದಾಯ ಕಚೇರಿ",
+    "ml": "തഹസിൽദാർ / വില്ലേജ് ഓഫീസ്"
+  },
+  "source_url": "https://aaplesarkar.mahaonline.gov.in/en/Login/Certificate_Documents?ServiceId=1251",
+  "last_verified_date": "2026-12-01",
+  "keywords": [
+    "income certificate",
+    "scholarship income",
+    "student scholarship",
+    "tahsildar income",
+    "आय प्रमाण पत्र",
+    "छात्रवृत्ति आय",
+    "ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ",
+    "വരുമാന സർട്ടിഫിക്കറ്റ്"
+  ],
+  "required_docs": [
+    {
+      "id": "identity_proof",
+      "name": "Applicant / Parent Identity Proof (Aadhaar Card / PAN / Voter ID)",
+      "names": {
+        "en": "Applicant / Parent Identity Proof (Aadhaar Card / PAN / Voter ID)",
+        "hi": "आवेदक / अभिभावक का पहचान प्रमाण (आधार / पैन / मतदाता पहचान पत्र)",
+        "kn": "ಅರ್ಜಿದಾರರ / ಪೋಷಕರ ಗುರುತಿನ ಚೀಟಿ (ಆಧಾರ್ / ಪ್ಯಾನ್ / ವೋಟರ್ ಐಡಿ)",
+        "ml": "അപേക്ഷകന്റെ / രക്ഷിതാവിന്റെ തിരിച്ചറിയൽ രേഖ (ആധാർ / പാൻ / വോട്ടർ ഐഡി)"
+      },
+      "mandatory": true,
+      "notes": "Carry original and 1 self-attested photocopy."
+    },
+    {
+      "id": "address_proof",
+      "name": "Address Proof (Ration Card / Electricity Bill / Tax Receipt)",
+      "names": {
+        "en": "Address Proof (Ration Card / Electricity Bill / Tax Receipt)",
+        "hi": "पता प्रमाण (राशन कार्ड / बिजली बिल / कर रसीद)",
+        "kn": "ವಿಳಾಸದ ಪುರಾವೆ (ರೇಷನ್ ಕಾರ್ಡ್ / ವಿದ್ಯುತ್ ಬಿಲ್ / ತೆರಿಗೆ ರಸೀದಿ)",
+        "ml": "വിലാസ രേഖ (റേഷൻ കാർഡ് / വൈദ്യുതി ബിൽ / നികുതി രസീത്)"
+      },
+      "mandatory": true,
+      "notes": "Must match current taluka / village jurisdiction."
+    },
+    {
+      "id": "income_proof",
+      "name": "Income Proof (Form 16 / Salary Slip / Talathi-Village Officer Income Report / 7-12 Extract for Agriculture)",
+      "names": {
+        "en": "Income Proof (Form 16 / Salary Slip / Talathi-Village Officer Income Report / 7-12 Extract for Agriculture)",
+        "hi": "आय प्रमाण (फॉर्म 16 / वेतन पर्ची / पटवारी-तलाठी आय रिपोर्ट / खतौनी)",
+        "kn": "ಆದಾಯದ ಪುರಾವೆ (ವೇತನ ಚೀಟಿ / ಗ್ರಾಮ ಲೆಕ್ಕಿಗರ ವರದಿ / ಪಹಣಿ)",
+        "ml": "വരുമാന രേഖ (സാലറി സർട്ടിഫിക്കറ്റ് / വില്ലേജ് ഓഫീസർ റിപ്പോർട്ട്)"
+      },
+      "mandatory": true,
+      "notes": "Self-employed or agricultural households typically need the village officer / Talathi report."
+    },
+    {
+      "id": "self_declaration",
+      "name": "Signed Self-Declaration of Annual Family Income",
+      "names": {
+        "en": "Signed Self-Declaration of Annual Family Income",
+        "hi": "वार्षिक पारिवारिक आय का हस्ताक्षरित स्व-घोषणा पत्र",
+        "kn": "ವಾರ್ಷಿಕ ಕುಟುಂಬ ಆದಾಯದ ಸ್ವಯಂ ಘೋಷಣಾ ಪತ್ರ",
+        "ml": "വാർഷിക കുടുംബ വരുമാനത്തിന്റെ സ്വയം സാക്ഷ്യപത്രം"
+      },
+      "mandatory": true,
+      "notes": "Signed by parent/guardian if student is a minor."
+    },
+    {
+      "id": "bonafide_letter",
+      "name": "School / College Bonafide Certificate (recommended for scholarship use)",
+      "names": {
+        "en": "School / College Bonafide Certificate (recommended for scholarship use)",
+        "hi": "स्कूल / कॉलेज बोनाफाइड प्रमाण पत्र (छात्रवृत्ति के लिए अनुशंसित)",
+        "kn": "ಶಾಲೆ / ಕಾಲೇಜು ಬೋನಾಫೈಡ್ ಪ್ರಮಾಣಪತ್ರ",
+        "ml": "സ്കൂൾ / കോളേജ് ബോണഫൈഡ് സർട്ടിഫിക്കറ്റ്"
+      },
+      "mandatory": false,
+      "notes": "Often requested by colleges alongside the revenue income certificate."
+    }
+  ],
+  "required_fields": ["applicant_name", "student_name", "institution_name", "address", "phone"],
+  "letter_template": {
+    "subject": {
+      "en": "Application for Family Income Certificate for Student Scholarship ({{student_name}})",
+      "hi": "छात्रवृत्ति हेतु परिवार के आय प्रमाण पत्र के लिए आवेदन ({{student_name}})",
+      "kn": "ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕಾಗಿ ಕುಟುಂಬ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಕ್ಕಾಗಿ ಅರ್ಜಿ ({{student_name}})",
+      "ml": "സ്കോളർഷിപ്പിനായി കുടുംബ വരുമാന സർട്ടിഫിക്കറ്റിനുള്ള അപേക്ഷ ({{student_name}})"
+    },
+    "salutation": {
+      "en": "Respected Tahsildar,",
+      "hi": "आदरणीय तहसीलदार महोदय/महोदया,",
+      "kn": "ಗೌರವಾನ್ವಿತ ತಹಶೀಲ್ದಾರ್ ರವರೇ,",
+      "ml": "ബഹുമാനപ്പെട്ട തഹസിൽദാർ അവർകൾക്ക്,"
+    },
+    "body": {
+      "en": "I, {{applicant_name}}, residing at {{address}}, respectfully apply for an official Family Income Certificate for the educational scholarship application of student {{student_name}} studying at {{institution_name}}.\n\nI am enclosing self-attested copies of the required supporting documents (with originals available for verification):\n{{enclosed_docs}}\n\nKindly verify the enclosed documents and issue the Income Certificate along with an application acknowledgement/token number.\n\nContact Phone: {{phone}}",
+      "hi": "मैं, {{applicant_name}}, निवासी {{address}}, छात्र/छात्रा {{student_name}} (संस्थान: {{institution_name}}) के छात्रवृत्ति आवेदन हेतु आधिकारिक पारिवारिक आय प्रमाण पत्र के लिए निवेदन करता/करती हूँ।\n\nआवश्यक स्व-सत्यापित दस्तावेज़ संलग्न हैं (सत्यापन हेतु मूल प्रतियाँ उपलब्ध हैं):\n{{enclosed_docs}}\n\nकृपया दस्तावेज़ों का सत्यापन कर आय प्रमाण पत्र एवं आवेदन की पावती/टोकन संख्या प्रदान करने की कृपा करें।\n\nसंपर्क नंबर: {{phone}}",
+      "kn": "ನಾನು, {{applicant_name}}, ವಿಳಾಸ: {{address}}, {{institution_name}} ಸಂಸ್ಥೆಯಲ್ಲಿ ವ್ಯಾಸಂಗ ಮಾಡುತ್ತಿರುವ ವಿದ್ಯಾರ್ಥಿ {{student_name}} ರವರ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿಗಾಗಿ ಅಧಿಕೃತ ಕುಟುಂಬ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರವನ್ನು ನೀಡಬೇಕಾಗಿ ವಿನಂತಿಸುತ್ತೇನೆ.\n\nಅಗತ್ಯ ಸ್ವಯಂ ದೃಢೀಕೃತ ದಾಖಲೆಗಳನ್ನು ಲಗತ್ತಿಸಿದ್ದೇನೆ:\n{{enclosed_docs}}\n\nದಯವಿಟ್ಟು ದಾಖಲೆಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಅರ್ಜಿ ಸ್ವೀಕೃತಿ ಸಂಖ್ಯೆಯನ್ನು ನೀಡಬೇಕಾಗಿ ವಿನಂತಿ.\n\nದೂರವಾಣಿ ಸಂಖ್ಯೆ: {{phone}}",
+      "ml": "ഞാൻ, {{applicant_name}}, വിലാസം: {{address}}, {{institution_name}}-ൽ പഠിക്കുന്ന വിദ്യാർത്ഥി {{student_name}}-ന്റെ സ്കോളർഷിപ്പ് അപേക്ഷയ്ക്കായി ഔദ്യോഗിക കുടുംബ വരുമാന സർട്ടിഫിക്കറ്റ് ലഭിക്കുന്നതിനായി അപേക്ഷിക്കുന്നു.\n\nആവശ്യമായ രേഖകളുടെ സ്വയം സാക്ഷ്യപ്പെടുത്തിയ പകർപ്പുകൾ ഇതിനോടൊപ്പം സമർപ്പിക്കുന്നു:\n{{enclosed_docs}}\n\nദയവായി രേഖകൾ പരിശോധിച്ച് വരുമാന സർട്ടിഫിക്കറ്റും അപേക്ഷയുടെ അക്നോളഡ്ജ്മെന്റ്/ടോക്കൺ നമ്പറും നൽകണമെന്ന് അഭ്യർത്ഥിക്കുന്നു.\n\nഫോൺ നമ്പർ: {{phone}}"
+    },
+    "closing": {
+      "en": "Yours faithfully,",
+      "hi": "भवदीय/भवदीया,",
+      "kn": "ತಮ್ಮ ವಿಶ್ವಾಸಿ,",
+      "ml": "വിശ്വസ്തതയോടെ,"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "geometer-pathway-bookings",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Bookings with a deposit and cancellation: v0 core, run against stand-in services. No dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "demo": "node demo/server.ts",
+    "build:web-demo": "node scripts/build-web-demo.ts",
+    "standins": "node standins/main.ts",
+    "inbox": "node inbox/main.ts",
+    "dev-forwarder": "node standins/dev-forwarder.ts",
+    "whatsapp-templates": "node scripts/whatsapp-templates.ts"
+  }
+}

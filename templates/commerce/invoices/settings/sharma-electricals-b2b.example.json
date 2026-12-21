@@ -1,0 +1,59 @@
+{
+  "name": "Sharma Electricals",
+  "address": "44 Industrial Estate, Peenya, Bengaluru",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi"],
+  "invoices": {
+    "companyName": "Sharma Electricals",
+    "gstin": "29ABCDE1234F1Z5",
+    "defaultDueDays": 15,
+    "reminderScheduleDays": [-3, 0, 5, 10],
+    "reminderHour": 10,
+    "maxRemindersPerInvoice": 4,
+    "requireBatchApproval": true,
+    "allowBillAttachment": true,
+    "maxInvoiceInr": 500000,
+    "seed": [
+      {
+        "invoiceNo": "INV-2026-0142",
+        "buyerName": "Rajesh Hardware",
+        "buyerPhone": "+919845011111",
+        "amountInr": 18500,
+        "dueDate": "2026-12-15",
+        "billRef": "bill-0142",
+        "language": "en"
+      },
+      {
+        "invoiceNo": "INV-2026-0143",
+        "buyerName": "Mehta Traders",
+        "buyerPhone": "+919845022222",
+        "amountInr": 12000,
+        "dueDate": "2026-12-15",
+        "billRef": "bill-0143",
+        "language": "en"
+      }
+    ]
+  },
+  "reminders": {
+    "hour": 10,
+    "maxPerMonth": 4
+  },
+  "partPayments": {
+    "allowed": true,
+    "minInr": 500
+  },
+  "refund": {
+    "limitInr": 1000
+  },
+  "payment": {
+    "module": "upi",
+    "upi": {
+      "id": "sharmaelectricals@oksbi",
+      "payee": "Sharma Electricals"
+    }
+  },
+  "owner": {
+    "whatsapp": "+919845000000",
+    "language": "en"
+  }
+}

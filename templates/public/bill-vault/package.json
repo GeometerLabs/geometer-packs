@@ -1,0 +1,12 @@
+{
+  "name": "geometer-template-bill-vault",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Bill, warranty & renewal vault (W3.5 / T32): private per-user SQLite vault with 1-tap confirmation before saving extracted bill photos, at-most-once pre-expiry reminders (15d & 3d), >40% utility-bill spike detection, and non-auto-sent English warranty claim drafts. No external dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts"
+  }
+}

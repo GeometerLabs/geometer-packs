@@ -1,0 +1,122 @@
+{
+  "id": "customer-messages",
+  "version": "1.0.0",
+  "title": "Customer Messages",
+  "goal": "Write clear, courteous WhatsApp and SMS replies to shop customers",
+  "updatedDate": "2026-12-01",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Order confirmations and delivery updates",
+      "prompts": [
+        {
+          "index": 1,
+          "type": "mcq",
+          "scenario": {
+            "en": "Confirming an order pickup time to a customer",
+            "hi": "ग्राहक को ऑर्डर पिकअप का समय बताना",
+            "kn": "ಗ್ರಾಹಕರಿಗೆ ಆರ್ಡರ್ ಪಿಕಪ್ ಸಮಯ ತಿಳಿಸುವುದು",
+            "ml": "ഉപഭോക്താവിന് ഓർഡർ പിക്കപ്പ് സമയം അറിയിക്കുന്നത്"
+          },
+          "question": "Which WhatsApp reply is clearest?",
+          "options": [
+            { "id": "A", "text": { "en": "Your order is confirmed and will be ready for pickup at 6 PM today.", "hi": "Your order is confirmed and will be ready for pickup at 6 PM today.", "kn": "Your order is confirmed and will be ready for pickup at 6 PM today.", "ml": "Your order is confirmed and will be ready for pickup at 6 PM today." } },
+            { "id": "B", "text": { "en": "Come evening.", "hi": "Come evening.", "kn": "Come evening.", "ml": "Come evening." } },
+            { "id": "C", "text": { "en": "Ok done.", "hi": "Ok done.", "kn": "Ok done.", "ml": "Ok done." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Always confirm both status and exact ready time.",
+            "hi": "ऑर्डर की स्थिति और सही समय दोनों स्पष्ट लिखें।",
+            "kn": "ಸ್ಥಿತಿ ಮತ್ತು ನಿಖರವಾದ ಸಮಯ ಎರಡನ್ನೂ ತಿಳಿಸಿ.",
+            "ml": "ഓർഡറിന്റെ നിലയും കൃത്യമായ സമയവും വ്യക്തമാക്കുക."
+          }
+        },
+        {
+          "index": 2,
+          "type": "mcq",
+          "scenario": {
+            "en": "Telling a customer an item is out of stock",
+            "hi": "ग्राहक को बताना कि सामान स्टॉक में नहीं है",
+            "kn": "ವಸ್ತು ಸ್ಟಾಕ್‌ನಲ್ಲಿಲ್ಲ ಎಂದು ಗ್ರಾಹಕರಿಗೆ ತಿಳಿಸುವುದು",
+            "ml": "സാധനം സ്റ്റോക്കില്ലെന്ന് ഉപഭോക്താവിനെ അറിയിക്കുന്നത്"
+          },
+          "question": "Which reply is most helpful?",
+          "options": [
+            { "id": "A", "text": { "en": "That model is out of stock today, but fresh stock arrives tomorrow at 11 AM.", "hi": "That model is out of stock today, but fresh stock arrives tomorrow at 11 AM.", "kn": "That model is out of stock today, but fresh stock arrives tomorrow at 11 AM.", "ml": "That model is out of stock today, but fresh stock arrives tomorrow at 11 AM." } },
+            { "id": "B", "text": { "en": "No stock.", "hi": "No stock.", "kn": "No stock.", "ml": "No stock." } },
+            { "id": "C", "text": { "en": "Not available bye.", "hi": "Not available bye.", "kn": "Not available bye.", "ml": "Not available bye." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Say when the item returns or offer a clear alternative.",
+            "hi": "बताएँ कि नया स्टॉक कब आएगा या कोई विकल्प सुझाएँ।",
+            "kn": "ಹೊಸ ಸ್ಟಾಕ್ ಯಾವಾಗ ಬರುತ್ತದೆ ಎಂದು ತಿಳಿಸಿ.",
+            "ml": "പുതിയ സ്റ്റോക്ക് എപ്പോൾ എത്തുമെന്ന് വ്യക്തമാക്കുക."
+          }
+        },
+        {
+          "index": 3,
+          "type": "mcq",
+          "scenario": {
+            "en": "Handling a customer complaint calmly",
+            "hi": "ग्राहक की शिकायत का शांत उत्तर देना",
+            "kn": "ಗ್ರಾಹಕರ ದೂರಿಗೆ ಶಾಂತವಾಗಿ ಉತ್ತರಿಸುವುದು",
+            "ml": "ഉപഭോക്താവിന്റെ പരാതിക്ക് ശാന്തമായി മറുപടി നൽകുന്നത്"
+          },
+          "question": "Which response builds trust?",
+          "options": [
+            { "id": "A", "text": { "en": "Sorry for the trouble. Please share your bill photo and we will check it right away.", "hi": "Sorry for the trouble. Please share your bill photo and we will check it right away.", "kn": "Sorry for the trouble. Please share your bill photo and we will check it right away.", "ml": "Sorry for the trouble. Please share your bill photo and we will check it right away." } },
+            { "id": "B", "text": { "en": "That is not our mistake.", "hi": "That is not our mistake.", "kn": "That is not our mistake.", "ml": "That is not our mistake." } },
+            { "id": "C", "text": { "en": "Cannot help now.", "hi": "Cannot help now.", "kn": "Cannot help now.", "ml": "Cannot help now." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Acknowledge the inconvenience and state the next step to verify.",
+            "hi": "असुविधा के लिए खेद जताएँ और जाँच का अगला कदम बताएँ।",
+            "kn": "ಅನಾನುಕೂಲತೆಗೆ ಕ್ಷಮಿಸಿ ಎಂದು ಹೇಳಿ ಮುಂದಿನ ಕ್ರಮ ತಿಳಿಸಿ.",
+            "ml": "ബുദ്ധിമുട്ടിന് ഖേദം പ്രകടിപ്പിച്ച് അടുത്ത നടപടി പറയുക."
+          }
+        },
+        {
+          "index": 4,
+          "type": "mcq",
+          "scenario": {
+            "en": "Sharing shop opening hours",
+            "hi": "दुकान खुलने का समय बताना",
+            "kn": "ಅಂಗಡಿ ತೆರೆಯುವ ಸಮಯ ತಿಳಿಸುವುದು",
+            "ml": "കട തുറക്കുന്ന സമയം അറിയിക്കുന്നത്"
+          },
+          "question": "Which message prevents confusion?",
+          "options": [
+            { "id": "A", "text": { "en": "We are open Monday to Saturday, 9:30 AM to 8:00 PM (closed Sunday).", "hi": "We are open Monday to Saturday, 9:30 AM to 8:00 PM (closed Sunday).", "kn": "We are open Monday to Saturday, 9:30 AM to 8:00 PM (closed Sunday).", "ml": "We are open Monday to Saturday, 9:30 AM to 8:00 PM (closed Sunday)." } },
+            { "id": "B", "text": { "en": "Open morning to night.", "hi": "Open morning to night.", "kn": "Open morning to night.", "ml": "Open morning to night." } },
+            { "id": "C", "text": { "en": "Come anytime.", "hi": "Come anytime.", "kn": "Come anytime.", "ml": "Come anytime." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Include days, opening/closing hours, and any closed day.",
+            "hi": "दिन, खुलने-बंद होने का समय और साप्ताहिक अवकाश स्पष्ट लिखें।",
+            "kn": "ದಿನಗಳು, ಸಮಯ ಮತ್ತು ರಜಾದಿನವನ್ನು ಸ್ಪಷ್ಟವಾಗಿ ಬರೆಯಿರಿ.",
+            "ml": "ദിവസങ്ങളും സമയവും അവധി ദിവസവും വ്യക്തമായി എഴുതുക."
+          }
+        },
+        {
+          "index": 5,
+          "type": "rewrite",
+          "scenario": {
+            "en": "Politely informing a customer of a 30-minute delivery delay",
+            "hi": "डिलीवरी में 30 मिनट की देरी की विनम्र सूचना",
+            "kn": "ಡೆಲಿವರಿಯಲ್ಲಿ 30 ನಿಮಿಷ ವಿಳಂಬದ ವಿನಮ್ರ ಮಾಹಿತಿ",
+            "ml": "ഡെലിവറിയിൽ 30 മിനിറ്റ് താമസം മാന്യമായി അറിയിക്കുന്നത്"
+          },
+          "question": "Rewrite politely for a customer:",
+          "rewritePrompt": "Make 'Delivery late wait 30 min' polite and reassuring.",
+          "sampleDraft": "Delivery late wait 30 min",
+          "cleanVersion": "Sorry for the delay—your order will reach you in about 30 minutes.",
+          "rule": "Start with a brief apology and give the updated arrival time clearly."
+        }
+      ]
+    }
+  ]
+}

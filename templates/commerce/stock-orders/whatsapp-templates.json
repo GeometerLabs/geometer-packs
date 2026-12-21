@@ -1,0 +1,1614 @@
+[
+  {
+    "name": "stock_order_to_supplier",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नया ऑर्डर {{1}} ({{2}} की ओर से): {{3}} × {{4}} ({{5}}), {{6}} प्रति {{7}}, कुल {{8}}। कृपया \"OK\" लिखें अगर आप यह दे सकते हैं, या \"NO\" अगर नहीं दे सकते।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_to_supplier",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "New order {{1}} from {{2}}: {{3}} × {{4}} ({{5}}), {{6}} per {{7}}, total {{8}}. Please reply OK to confirm you can supply it, or NO if you cannot.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_to_supplier",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പുതിയ ഓർഡർ {{1}} ({{2}}-ൽ നിന്ന്): {{3}} × {{4}} ({{5}}), ഒരു {{6}}-ന് {{7}}, ആകെ {{8}}. ഇത് നൽകാൻ കഴിയുമെങ്കിൽ \"OK\" എന്നും കഴിയില്ലെങ്കിൽ \"NO\" എന്നും മറുപടി തരൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_to_supplier",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಹೊಸ ಆರ್ಡರ್ {{1}} ({{2}} ಅವರಿಂದ): {{3}} × {{4}} ({{5}}), ಒಂದು {{6}}ಗೆ {{7}}, ಒಟ್ಟು {{8}}. ಇದನ್ನು ಪೂರೈಸಲು ಸಾಧ್ಯವಾದರೆ \"OK\" ಎಂದು, ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ \"NO\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "पहले भेजे ऑर्डर {{1}} की याद दिलाना ({{2}} की ओर से): {{3}} × {{4}} ({{5}}), {{6}} प्रति {{7}}, कुल {{8}}। यह वही ऑर्डर है, नया नहीं। कृपया \"OK\" लिखें अगर आप दे सकते हैं, या \"NO\" अगर नहीं दे सकते।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder about order {{1}} from {{2}}, sent earlier: {{3}} × {{4}} ({{5}}), {{6}} per {{7}}, total {{8}}. This is the same order, not a new one. Please reply OK to confirm, or NO if you cannot supply it.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നേരത്തെ അയച്ച ഓർഡർ {{1}}-നെക്കുറിച്ചുള്ള ഓർമ്മപ്പെടുത്തൽ ({{2}}-ൽ നിന്ന്): {{3}} × {{4}} ({{5}}), ഒരു {{6}}-ന് {{7}}, ആകെ {{8}}. ഇത് അതേ ഓർഡറാണ്, പുതിയതല്ല. നൽകാൻ കഴിയുമെങ്കിൽ \"OK\" എന്നും കഴിയില്ലെങ്കിൽ \"NO\" എന്നും മറുപടി തരൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_order_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಈ ಮೊದಲು ಕಳುಹಿಸಿದ ಆರ್ಡರ್ {{1}} ಬಗ್ಗೆ ನೆನಪೋಲೆ ({{2}} ಅವರಿಂದ): {{3}} × {{4}} ({{5}}), ಒಂದು {{6}}ಗೆ {{7}}, ಒಟ್ಟು {{8}}. ಇದು ಅದೇ ಆರ್ಡರ್, ಹೊಸದಲ್ಲ. ಪೂರೈಸಲು ಸಾಧ್ಯವಾದರೆ \"OK\" ಎಂದು, ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ \"NO\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Glow Unisex Salon",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_approval_card",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मंज़ूरी के लिए ऑर्डर {{1}}: {{2}} × {{3}} ({{4}}), {{5}} प्रति {{6}}, कुल {{7}}, {{8}} से। इस महीने आपके {{9}} बजट में से {{10}} रखा जा चुका है, इस ऑर्डर के बाद {{11}} बचेगा। बटन से मंज़ूर करें, या yes {{12}} लिखें। मना करने के लिए no {{13}} लिखें, या दूसरा बटन दबाएँ।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500",
+              "Ravi Traders",
+              "₹20,000",
+              "₹0",
+              "₹15,500",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_approval_card",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} for your approval: {{2}} × {{3}} ({{4}}), {{5}} per {{6}}, total {{7}}, from {{8}}. This month {{9}} of your {{10}} budget is reserved, so {{11}} is left after this order. Approve with the button, or reply yes {{12}}. To decline reply no {{13}}, or use the other button.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500",
+              "Ravi Traders",
+              "₹0",
+              "₹20,000",
+              "₹15,500",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_approval_card",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അനുമതിക്കായി ഓർഡർ {{1}}: {{2}} × {{3}} ({{4}}), ഒരു {{5}}-ന് {{6}}, ആകെ {{7}}, {{8}}-ൽ നിന്ന്. ഈ മാസം നിങ്ങളുടെ {{9}} ബജറ്റിൽ {{10}} മാറ്റിവച്ചിട്ടുണ്ട്, ഈ ഓർഡറിന് ശേഷം {{11}} ബാക്കി. ബട്ടൺ അമർത്തി അനുവദിക്കൂ, അല്ലെങ്കിൽ yes {{12}} എന്ന് മറുപടി നൽകൂ. വേണ്ടെങ്കിൽ no {{13}} എന്ന് നൽകൂ, അല്ലെങ്കിൽ മറ്റേ ബട്ടൺ അമർത്തൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500",
+              "Ravi Traders",
+              "₹20,000",
+              "₹0",
+              "₹15,500",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_approval_card",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಪ್ಪಿಗೆಗಾಗಿ ಆರ್ಡರ್ {{1}}: {{2}} × {{3}} ({{4}}), ಒಂದು {{5}}ಗೆ {{6}}, ಒಟ್ಟು {{7}}, {{8}} ಅವರಿಂದ. ಈ ತಿಂಗಳು ನಿಮ್ಮ {{9}} ಬಜೆಟ್‌ನಲ್ಲಿ {{10}} ಮೀಸಲಿಡಲಾಗಿದೆ, ಈ ಆರ್ಡರ್ ನಂತರ {{11}} ಉಳಿಯುತ್ತದೆ. ಬಟನ್ ಒತ್ತಿ ಒಪ್ಪಿ, ಅಥವಾ yes {{12}} ಎಂದು ಉತ್ತರಿಸಿ. ಬೇಡವಾದರೆ no {{13}} ಎಂದು ಉತ್ತರಿಸಿ, ಅಥವಾ ಇನ್ನೊಂದು ಬಟನ್ ಒತ್ತಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500",
+              "Ravi Traders",
+              "₹20,000",
+              "₹0",
+              "₹15,500",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सप्लायर {{1}} ने ऑर्डर {{2}} पक्का किया: {{3}} × {{4}} ({{5}}), {{6}} प्रति {{7}}, कुल {{8}}। इसका मतलब है कि वे देंगे, यह नहीं कि माल आ गया। माल आने पर \"received {{9}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} confirmed by the supplier, {{2}}: {{3}} × {{4}} ({{5}}), {{6}} per {{7}}, total {{8}}. This means they will supply it, not that it has arrived. When it comes, reply \"received {{9}}\".",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "വിതരണക്കാരൻ {{1}} ഓർഡർ {{2}} സ്ഥിരീകരിച്ചു: {{3}} × {{4}} ({{5}}), ഒരു {{6}}-ന് {{7}}, ആകെ {{8}}. അവർ നൽകും എന്നാണ് ഇതിനർത്ഥം, സാധനം എത്തി എന്നല്ല. സാധനം വരുമ്പോൾ \"received {{9}}\" എന്ന് നൽകൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೂರೈಕೆದಾರ {{1}} ಆರ್ಡರ್ {{2}} ಖಚಿತಪಡಿಸಿದ್ದಾರೆ: {{3}} × {{4}} ({{5}}), ಒಂದು {{6}}ಗೆ {{7}}, ಒಟ್ಟು {{8}}. ಅವರು ಪೂರೈಸುತ್ತಾರೆ ಎಂದರ್ಥ, ಸರಕು ಬಂದಿದೆ ಎಂದಲ್ಲ. ಬಂದಾಗ \"received {{9}}\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_declined",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सप्लायर {{1}} ने ऑर्डर {{2}} मना कर दिया: {{3}} × {{4}} ({{5}}), {{6}} प्रति {{7}}, कुल {{8}}। माल नहीं आएगा, और रखा हुआ पैसा इस महीने के बजट में वापस आ गया है। कृपया दूसरा सप्लायर चुनें।",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_declined",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} was declined by the supplier, {{2}}: {{3}} × {{4}} ({{5}}), {{6}} per {{7}}, total {{8}}. Nothing is coming, and the money reserved is released back to this month's budget. Please choose another supplier.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_declined",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "വിതരണക്കാരൻ {{1}} ഓർഡർ {{2}} നിരസിച്ചു: {{3}} × {{4}} ({{5}}), ഒരു {{6}}-ന് {{7}}, ആകെ {{8}}. സാധനം വരില്ല, മാറ്റിവച്ച തുക ഈ മാസത്തെ ബജറ്റിലേക്ക് തിരികെ വന്നു. മറ്റൊരു വിതരണക്കാരനെ തിരഞ്ഞെടുക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_declined",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೂರೈಕೆದಾರ {{1}} ಆರ್ಡರ್ {{2}} ಅನ್ನು ನಿರಾಕರಿಸಿದ್ದಾರೆ: {{3}} × {{4}} ({{5}}), ಒಂದು {{6}}ಗೆ {{7}}, ಒಟ್ಟು {{8}}. ಸರಕು ಬರುವುದಿಲ್ಲ, ಮೀಸಲಿಟ್ಟ ಹಣ ಈ ತಿಂಗಳ ಬಜೆಟ್‌ಗೆ ಮರಳಿದೆ. ದಯವಿಟ್ಟು ಬೇರೆ ಪೂರೈಕೆದಾರರನ್ನು ಆರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_silent",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सप्लायर {{1}} से ऑर्डर {{2}} का {{3}} घंटे बाद भी जवाब नहीं आया: {{4}} × {{5}} ({{6}}), {{7}} प्रति {{8}}, कुल {{9}}। मैंने फिर पूछा और नया ऑर्डर नहीं भेजूँगा। कृपया उन्हें फ़ोन करें। ऑर्डर पक्का नहीं है।",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "24",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_silent",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "No answer yet to order {{1}} from the supplier, {{2}}, after {{3}} hours: {{4}} × {{5}} ({{6}}), {{7}} per {{8}}, total {{9}}. I asked again and will not send a new order. Please call them. The order is not confirmed.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "24",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_silent",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "വിതരണക്കാരൻ {{1}}-ൽ നിന്ന് ഓർഡർ {{2}}-ന് {{3}} മണിക്കൂറിന് ശേഷവും മറുപടിയില്ല: {{4}} × {{5}} ({{6}}), ഒരു {{7}}-ന് {{8}}, ആകെ {{9}}. ഞാൻ വീണ്ടും ചോദിച്ചു, പുതിയ ഓർഡർ അയയ്ക്കില്ല. അവരെ വിളിക്കൂ. ഓർഡർ സ്ഥിരീകരിച്ചിട്ടില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "24",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_silent",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೂರೈಕೆದಾರ {{1}} ಅವರಿಂದ ಆರ್ಡರ್ {{2}} ಗೆ {{3}} ಗಂಟೆಗಳ ನಂತರವೂ ಉತ್ತರ ಬಂದಿಲ್ಲ: {{4}} × {{5}} ({{6}}), ಒಂದು {{7}}ಗೆ {{8}}, ಒಟ್ಟು {{9}}. ನಾನು ಮತ್ತೆ ಕೇಳಿದ್ದೇನೆ ಮತ್ತು ಹೊಸ ಆರ್ಡರ್ ಕಳುಹಿಸುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಕರೆ ಮಾಡಿ. ಆರ್ಡರ್ ಖಚಿತವಾಗಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders",
+              "po-3",
+              "24",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "सप्लायर {{1}} ने और संदेश न भेजने को कहा है, इसलिए मैं उन्हें दोबारा संदेश नहीं भेजूँगा। उनके लिए रुका हुआ ऑर्डर नहीं भेजा जाएगा, मैं बताऊँगा कौन सा।",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Supplier {{1}} asked for no more messages, so I will not message them again. Any order waiting for them stays unsent, and I will tell you which.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "വിതരണക്കാരൻ {{1}} ഇനി സന്ദേശം വേണ്ടെന്ന് പറഞ്ഞു, അതിനാൽ ഞാൻ അവർക്ക് വീണ്ടും സന്ദേശം അയയ്ക്കില്ല. അവർക്കുള്ള ഓർഡർ അയയ്ക്കാതെ കിടക്കും, ഏതെന്ന് ഞാൻ പറയാം.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_supplier_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೂರೈಕೆದಾರ {{1}} ಇನ್ನು ಸಂದೇಶ ಬೇಡ ಎಂದಿದ್ದಾರೆ, ಹಾಗಾಗಿ ನಾನು ಅವರಿಗೆ ಮತ್ತೆ ಸಂದೇಶ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಅವರಿಗಾಗಿ ಕಾಯುತ್ತಿರುವ ಆರ್ಡರ್ ಕಳುಹಿಸಲ್ಪಡದೆ ಉಳಿಯುತ್ತದೆ, ಯಾವುದೆಂದು ತಿಳಿಸುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_card_expired",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "उस कार्ड का समय ख़त्म हो गया, इसलिए कुछ नहीं भेजा गया। अगर अब भी चाहिए तो फिर कहें।",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_card_expired",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "That card ran out, so nothing was sent. Ask me again if you still want it.",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_card_expired",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ആ കാർഡിന്റെ സമയം കഴിഞ്ഞു, അതിനാൽ ഒന്നും അയച്ചില്ല. ഇപ്പോഴും വേണമെങ്കിൽ വീണ്ടും പറയൂ.",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_card_expired",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆ ಕಾರ್ಡ್‌ನ ಸಮಯ ಮುಗಿದಿದೆ, ಹಾಗಾಗಿ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಈಗಲೂ ಬೇಕಿದ್ದರೆ ಮತ್ತೆ ಹೇಳಿ.",
+        "example": {
+          "body_text": [
+            []
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_sent",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ऑर्डर {{1}} {{2}} को भेज दिया गया। उन्होंने अभी जवाब नहीं दिया है। चुप रहने पर मैं फिर पूछूँगा।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_sent",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} went to {{2}}. They have not answered yet. I will ask again if they stay silent.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_sent",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ {{1}} {{2}}-ന് അയച്ചു. അവർ ഇതുവരെ മറുപടി തന്നിട്ടില്ല. മിണ്ടാതിരുന്നാൽ ഞാൻ വീണ്ടും ചോദിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_sent",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ {{1}} ಅನ್ನು {{2}} ಅವರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಅವರು ಇನ್ನೂ ಉತ್ತರಿಸಿಲ್ಲ. ಮೌನವಾಗಿದ್ದರೆ ನಾನು ಮತ್ತೆ ಕೇಳುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_unconfirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ऑर्डर {{1}} {{2}} तक पहुँचा या नहीं, WhatsApp ने पक्का नहीं बताया। मैं ऑर्डर दोबारा नहीं भेजूँगा। इसके बदले {{3}} से {{4}} के बारे में पूछूँगा और आपको बताऊँगा।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_unconfirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} may or may not have reached {{2}}: WhatsApp did not confirm it. I will not send the order again. I will ask {{3}} about {{4}} instead, and tell you what they say.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_unconfirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ {{1}} {{2}}-ൽ എത്തിയോ എന്ന് WhatsApp ഉറപ്പിച്ചില്ല. ഞാൻ ഓർഡർ വീണ്ടും അയയ്ക്കില്ല. പകരം {{3}}-നോട് {{4}}-നെക്കുറിച്ച് ചോദിച്ച് അവർ പറയുന്നത് നിങ്ങളെ അറിയിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_unconfirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ {{1}} {{2}} ಅವರಿಗೆ ತಲುಪಿತೇ ಎಂದು WhatsApp ಖಚಿತಪಡಿಸಲಿಲ್ಲ. ನಾನು ಆರ್ಡರ್ ಅನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಬದಲಿಗೆ {{3}} ಅವರನ್ನು {{4}} ಬಗ್ಗೆ ಕೇಳಿ, ಅವರು ಹೇಳಿದ್ದನ್ನು ನಿಮಗೆ ತಿಳಿಸುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_refused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ऑर्डर {{1}} {{2}} को नहीं गया: WhatsApp ने मना कर दिया, इसलिए कुछ नहीं भेजा गया। बजट रखा हुआ है। फिर कोशिश के लिए \"send {{3}}\" लिखें, या छोड़ने के लिए \"cancel {{4}}\"।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_refused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} did not go to {{2}}: WhatsApp refused it, so nothing was sent. The budget stays reserved. Reply \"send {{3}}\" to try again, or \"cancel {{4}}\" to release it.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_refused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ {{1}} {{2}}-ന് പോയില്ല: WhatsApp നിരസിച്ചു, അതിനാൽ ഒന്നും അയച്ചില്ല. ബജറ്റ് മാറ്റിവച്ചതായി തുടരുന്നു. വീണ്ടും ശ്രമിക്കാൻ \"send {{3}}\" എന്നും ഒഴിവാക്കാൻ \"cancel {{4}}\" എന്നും നൽകൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_refused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ {{1}} {{2}} ಅವರಿಗೆ ಹೋಗಲಿಲ್ಲ: WhatsApp ನಿರಾಕರಿಸಿತು, ಹಾಗಾಗಿ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಬಜೆಟ್ ಮೀಸಲಾಗಿಯೇ ಇದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು \"send {{3}}\" ಎಂದು, ಬಿಡಲು \"cancel {{4}}\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_held",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ऑर्डर {{1}} {{2}} को नहीं भेजा गया: एक जाँच ने रोक दिया, जैसे उन्होंने और संदेश न भेजने को कहा हो। कुछ नहीं गया। बजट छोड़ने के लिए \"cancel {{3}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_held",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Order {{1}} was not sent to {{2}}: a check held it back, for example because they asked for no more messages. Nothing went out. Reply \"cancel {{3}}\" to release the budget.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_held",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർഡർ {{1}} {{2}}-ന് അയച്ചില്ല: ഒരു പരിശോധന തടഞ്ഞു, ഉദാഹരണത്തിന് അവർ ഇനി സന്ദേശം വേണ്ടെന്ന് പറഞ്ഞതിനാൽ. ഒന്നും പോയില്ല. ബജറ്റ് വിടുവിക്കാൻ \"cancel {{3}}\" എന്ന് നൽകൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_order_held",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆರ್ಡರ್ {{1}} ಅನ್ನು {{2}} ಅವರಿಗೆ ಕಳುಹಿಸಲಿಲ್ಲ: ಒಂದು ಪರಿಶೀಲನೆ ತಡೆಯಿತು, ಉದಾಹರಣೆಗೆ ಅವರು ಇನ್ನು ಸಂದೇಶ ಬೇಡ ಎಂದಿದ್ದರೆ. ಏನೂ ಹೋಗಿಲ್ಲ. ಬಜೆಟ್ ಬಿಡುಗಡೆ ಮಾಡಲು \"cancel {{3}}\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "Ravi Traders",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_all",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "पूरा माल आया दर्ज: ऑर्डर {{1}}, {{2}} × {{3}} ({{4}}), {{5}} प्रति {{6}}, कुल {{7}}। यह आपका दर्ज किया हुआ है, सप्लायर का नहीं। भुगतान अलग बात है: भुगतान करने पर \"paid {{8}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "हेयर कलर",
+              "डिब्बा",
+              "₹450",
+              "डिब्बा",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_all",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Marked received, all of it: order {{1}}, {{2}} × {{3}} ({{4}}), {{5}} per {{6}}, total {{7}}. This is your mark, not the supplier's. Payment is separate: reply \"paid {{8}}\" when you have paid.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "hair colour",
+              "box",
+              "₹450",
+              "box",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_all",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "മുഴുവൻ സാധനവും കിട്ടി എന്ന് രേഖപ്പെടുത്തി: ഓർഡർ {{1}}, {{2}} × {{3}} ({{4}}), ഒരു {{5}}-ന് {{6}}, ആകെ {{7}}. ഇത് നിങ്ങളുടെ രേഖപ്പെടുത്തലാണ്, വിതരണക്കാരന്റേതല്ല. പണമടയ്ക്കൽ വേറെയാണ്: അടച്ചാൽ \"paid {{8}}\" എന്ന് നൽകൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "ഹെയർ കളർ",
+              "ബോക്സ്",
+              "ബോക്സ്",
+              "₹450",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_all",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಪೂರ್ತಿ ಸರಕು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {{1}}, {{2}} × {{3}} ({{4}}), ಒಂದು {{5}}ಗೆ {{6}}, ಒಟ್ಟು {{7}}. ಇದು ನಿಮ್ಮ ದಾಖಲೆ, ಪೂರೈಕೆದಾರರದ್ದಲ್ಲ. ಪಾವತಿ ಬೇರೆ ವಿಷಯ: ಪಾವತಿಸಿದಾಗ \"paid {{8}}\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "10",
+              "ಹೇರ್ ಕಲರ್",
+              "ಬಾಕ್ಸ್",
+              "ಬಾಕ್ಸ್",
+              "₹450",
+              "₹4,500",
+              "po-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_part",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "दर्ज: ऑर्डर {{1}} ({{2}}) के {{3}} में से {{4}} आए। {{5}} आना बाकी है। बाकी आने पर \"received {{6}} {{7}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "हेयर कलर",
+              "10",
+              "5",
+              "5",
+              "po-3",
+              "5"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_part",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Marked: {{1}} of {{2}} received for order {{3}} ({{4}}). {{5}} still to come. Reply \"received {{6}} {{7}}\" when the rest arrives.",
+        "example": {
+          "body_text": [
+            [
+              "5",
+              "10",
+              "po-3",
+              "hair colour",
+              "5",
+              "po-3",
+              "5"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_part",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "രേഖപ്പെടുത്തി: ഓർഡർ {{1}} ({{2}}) ലെ {{3}}-ൽ {{4}} കിട്ടി. {{5}} വരാനുണ്ട്. ബാക്കി വരുമ്പോൾ \"received {{6}} {{7}}\" എന്ന് നൽകൂ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "ഹെയർ കളർ",
+              "10",
+              "5",
+              "5",
+              "po-3",
+              "5"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_owner_received_part",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {{1}} ({{2}}) ನ {{3}} ರಲ್ಲಿ {{4}} ಬಂದಿದೆ. {{5}} ಬರಬೇಕಿದೆ. ಉಳಿದದ್ದು ಬಂದಾಗ \"received {{6}} {{7}}\" ಎಂದು ಬರೆಯಿರಿ.",
+        "example": {
+          "body_text": [
+            [
+              "po-3",
+              "ಹೇರ್ ಕಲರ್",
+              "10",
+              "5",
+              "5",
+              "po-3",
+              "5"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nदिए गए ऑर्डर: *{{2}}* · सप्लायर ने OK कहा: *{{3}}* · पूरा माल आया: *{{4}}* · कुछ माल आया: *{{5}}* · गलत सामान: *{{6}}*\nसप्लायर ने मना किया: *{{7}}* · सप्लायर का जवाब नहीं: *{{8}}* · रद्द या भेजे नहीं गए: *{{9}}*\nइस्तेमाल हुआ बजट: *{{10}}*\nआपकी सीमाओं ने रोका: *{{11}}*\n*जाँचा नहीं गया*: {{12}}। जाँच हाथ से की गई।\nकोड: {{13}} · पूरी रिपोर्ट: {{14}}\nअसली है या नहीं, जाँचें: {{15}}\nसपोर्ट को लिखें। एक इंसान जवाब देता है।\nतैयार किया: {{16}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · फरवरी 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹20,000 में से ₹9,000 · आपने भुगतान दर्ज किया (आपका नोट): 2",
+              "3",
+              "असली WhatsApp · असली सप्लायर के जवाब · सप्लायर को पैसे देना · शब्दों की किसी मूल भाषी से जाँच · और 10 (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nOrders placed: *{{2}}* · Supplier said OK: *{{3}}* · Received in full: *{{4}}* · Part received: *{{5}}* · Wrong item: *{{6}}*\nSupplier said no: *{{7}}* · No answer from the supplier: *{{8}}* · Cancelled or never sent: *{{9}}*\nBudget used: *{{10}}*\nStopped by your limits: *{{11}}*\n*Not checked*: {{12}}. Checks were run by hand.\nCode: {{13}} · Full report: {{14}}\nCheck it is genuine: {{15}}\nWrite to support. A person answers.\nSet up by: {{16}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · Feb 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹9,000 of ₹20,000 · Marked paid by you (your note): 2",
+              "3",
+              "real WhatsApp · real suppliers' replies · paying a supplier · a native speaker's review of the wording · and 10 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nനൽകിയ ഓർഡറുകൾ: *{{2}}* · വിതരണക്കാരൻ OK പറഞ്ഞു: *{{3}}* · മുഴുവൻ വന്നു: *{{4}}* · ഭാഗികമായി വന്നു: *{{5}}* · തെറ്റായ സാധനം: *{{6}}*\nവിതരണക്കാരൻ ഇല്ല എന്ന് പറഞ്ഞു: *{{7}}* · വിതരണക്കാരന്റെ മറുപടി ഇല്ല: *{{8}}* · റദ്ദാക്കിയതോ അയയ്ക്കാത്തതോ: *{{9}}*\nഉപയോഗിച്ച ബജറ്റ്: *{{10}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{11}}*\n*പരിശോധിക്കാത്തത്*: {{12}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{13}} · പൂർണ്ണ റിപ്പോർട്ട്: {{14}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{15}}\nസപ്പോർട്ടിന് എഴുതുക. ഒരു വ്യക്തി മറുപടി നൽകും.\nതയ്യാറാക്കിയത്: {{16}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · ഫെബ്രുവരി 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹20,000-ൽ ₹9,000 · പണം നൽകിയതായി കുറിച്ചത് (നിങ്ങളുടെ കുറിപ്പ്): 2",
+              "3",
+              "യഥാർത്ഥ WhatsApp · യഥാർത്ഥ വിതരണക്കാരുടെ മറുപടികൾ · വിതരണക്കാരന് പണം നൽകൽ · മാതൃഭാഷക്കാരന്റെ പരിശോധന · +10 (പൂർണ്ണ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nನೀಡಿದ ಆರ್ಡರ್‌ಗಳು: *{{2}}* · ಪೂರೈಕೆದಾರರು OK ಎಂದರು: *{{3}}* · ಪೂರ್ತಿ ಬಂತು: *{{4}}* · ಭಾಗಶಃ ಬಂತು: *{{5}}* · ತಪ್ಪು ವಸ್ತು: *{{6}}*\nಪೂರೈಕೆದಾರರು ಇಲ್ಲ ಎಂದರು: *{{7}}* · ಪೂರೈಕೆದಾರರ ಉತ್ತರ ಇಲ್ಲ: *{{8}}* · ರದ್ದಾದ ಅಥವಾ ಕಳುಹಿಸದ: *{{9}}*\nಬಳಸಿದ ಬಜೆಟ್: *{{10}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{11}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{12}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{13}} · ಪೂರ್ಣ ವರದಿ: {{14}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{15}}\nಸಪೋರ್ಟ್‌ಗೆ ಬರೆಯಿರಿ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಉತ್ತರಿಸುತ್ತಾರೆ.\nಸಿದ್ಧಪಡಿಸಿದವರು: {{16}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · ಫೆಬ್ರವರಿ 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹20,000 ರಲ್ಲಿ ₹9,000 · ಹಣ ಕೊಟ್ಟಿದ್ದೆಂದು ಗುರುತಿಸಿದ್ದು (ನಿಮ್ಮ ಟಿಪ್ಪಣಿ): 2",
+              "3",
+              "ನಿಜವಾದ WhatsApp · ನಿಜವಾದ ಪೂರೈಕೆದಾರರ ಉತ್ತರಗಳು · ಪೂರೈಕೆದಾರರಿಗೆ ಹಣ ಕೊಡುವುದು · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಮತ್ತು 10 (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nदिए गए ऑर्डर: *{{2}}* · सप्लायर ने OK कहा: *{{3}}* · पूरा माल आया: *{{4}}* · कुछ माल आया: *{{5}}* · गलत सामान: *{{6}}*\nसप्लायर ने मना किया: *{{7}}* · सप्लायर का जवाब नहीं: *{{8}}* · रद्द या भेजे नहीं गए: *{{9}}*\nइस्तेमाल हुआ बजट: *{{10}}*\nआपकी सीमाओं ने रोका: *{{11}}*\n*जाँचा नहीं गया*: {{12}}। जाँच हाथ से की गई।\nकोड: {{13}} · पूरी रिपोर्ट: {{14}}\nअसली है या नहीं, जाँचें: {{15}}\nसपोर्ट को लिखें। एक इंसान जवाब देता है।\nतैयार किया: {{16}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · फरवरी 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹20,000 में से ₹9,000 · आपने भुगतान दर्ज किया (आपका नोट): 2",
+              "3",
+              "असली WhatsApp · असली सप्लायर के जवाब · सप्लायर को पैसे देना · शब्दों की किसी मूल भाषी से जाँच · और 10 (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nOrders placed: *{{2}}* · Supplier said OK: *{{3}}* · Received in full: *{{4}}* · Part received: *{{5}}* · Wrong item: *{{6}}*\nSupplier said no: *{{7}}* · No answer from the supplier: *{{8}}* · Cancelled or never sent: *{{9}}*\nBudget used: *{{10}}*\nStopped by your limits: *{{11}}*\n*Not checked*: {{12}}. Checks were run by hand.\nCode: {{13}} · Full report: {{14}}\nCheck it is genuine: {{15}}\nWrite to support. A person answers.\nSet up by: {{16}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · Feb 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹9,000 of ₹20,000 · Marked paid by you (your note): 2",
+              "3",
+              "real WhatsApp · real suppliers' replies · paying a supplier · a native speaker's review of the wording · and 10 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nനൽകിയ ഓർഡറുകൾ: *{{2}}* · വിതരണക്കാരൻ OK പറഞ്ഞു: *{{3}}* · മുഴുവൻ വന്നു: *{{4}}* · ഭാഗികമായി വന്നു: *{{5}}* · തെറ്റായ സാധനം: *{{6}}*\nവിതരണക്കാരൻ ഇല്ല എന്ന് പറഞ്ഞു: *{{7}}* · വിതരണക്കാരന്റെ മറുപടി ഇല്ല: *{{8}}* · റദ്ദാക്കിയതോ അയയ്ക്കാത്തതോ: *{{9}}*\nഉപയോഗിച്ച ബജറ്റ്: *{{10}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{11}}*\n*പരിശോധിക്കാത്തത്*: {{12}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{13}} · പൂർണ്ണ റിപ്പോർട്ട്: {{14}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{15}}\nസപ്പോർട്ടിന് എഴുതുക. ഒരു വ്യക്തി മറുപടി നൽകും.\nതയ്യാറാക്കിയത്: {{16}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · ഫെബ്രുവരി 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹20,000-ൽ ₹9,000 · പണം നൽകിയതായി കുറിച്ചത് (നിങ്ങളുടെ കുറിപ്പ്): 2",
+              "3",
+              "യഥാർത്ഥ WhatsApp · യഥാർത്ഥ വിതരണക്കാരുടെ മറുപടികൾ · വിതരണക്കാരന് പണം നൽകൽ · മാതൃഭാഷക്കാരന്റെ പരിശോധന · +10 (പൂർണ്ണ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "stock_monthly_report_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nನೀಡಿದ ಆರ್ಡರ್‌ಗಳು: *{{2}}* · ಪೂರೈಕೆದಾರರು OK ಎಂದರು: *{{3}}* · ಪೂರ್ತಿ ಬಂತು: *{{4}}* · ಭಾಗಶಃ ಬಂತು: *{{5}}* · ತಪ್ಪು ವಸ್ತು: *{{6}}*\nಪೂರೈಕೆದಾರರು ಇಲ್ಲ ಎಂದರು: *{{7}}* · ಪೂರೈಕೆದಾರರ ಉತ್ತರ ಇಲ್ಲ: *{{8}}* · ರದ್ದಾದ ಅಥವಾ ಕಳುಹಿಸದ: *{{9}}*\nಬಳಸಿದ ಬಜೆಟ್: *{{10}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{11}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{12}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{13}} · ಪೂರ್ಣ ವರದಿ: {{14}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{15}}\nಸಪೋರ್ಟ್‌ಗೆ ಬರೆಯಿರಿ. ಒಬ್ಬ ವ್ಯಕ್ತಿ ಉತ್ತರಿಸುತ್ತಾರೆ.\nಸಿದ್ಧಪಡಿಸಿದವರು: {{16}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Glow Unisex Salon · ಫೆಬ್ರವರಿ 2027",
+              "9",
+              "7",
+              "4",
+              "1",
+              "1",
+              "1",
+              "1",
+              "0",
+              "₹20,000 ರಲ್ಲಿ ₹9,000 · ಹಣ ಕೊಟ್ಟಿದ್ದೆಂದು ಗುರುತಿಸಿದ್ದು (ನಿಮ್ಮ ಟಿಪ್ಪಣಿ): 2",
+              "3",
+              "ನಿಜವಾದ WhatsApp · ನಿಜವಾದ ಪೂರೈಕೆದಾರರ ಉತ್ತರಗಳು · ಪೂರೈಕೆದಾರರಿಗೆ ಹಣ ಕೊಡುವುದು · ಪದಗಳ ಬಗ್ಗೆ ಮಾತೃಭಾಷಿಕರ ಪರಿಶೀಲನೆ · ಮತ್ತು 10 (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#sha256:5555555555555555555555555555555555555555555555555555555555555555",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]

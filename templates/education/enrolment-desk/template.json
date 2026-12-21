@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "enrolment-desk",
+  "setup": "enrolment-desk",
+  "steps": ["business", "cohorts", "languages", "accounts", "checks"],
+  "accounts": ["whatsapp", "payment"],
+  "settingsExample": "settings/design-cohort.example.json",
+  "runtime": "go",
+  "program": "fees"
+}

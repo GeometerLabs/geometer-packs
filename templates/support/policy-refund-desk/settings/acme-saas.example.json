@@ -1,0 +1,55 @@
+{
+  "companyName": "Acme SaaS",
+  "tenant": "acme-saas",
+  "currency": "INR",
+  "liveMoneyMovement": false,
+  "approvalTtlSeconds": 3600,
+  "allowedReviewers": [
+    "reviewer:priya",
+    "reviewer:karthik"
+  ],
+  "dailyRefundCapMinor": 1000000,
+  "dailyRefundCountCap": 50,
+  "policies": [
+    {
+      "policy_id": "acme-refund-policy",
+      "version": "v1-2026-10",
+      "effective_from_ms": 1790812800000,
+      "effective_to_ms": 1793491200000,
+      "return_window_days": 30,
+      "auto_cap_minor": 250000,
+      "currency": "INR",
+      "eligible_reasons": [
+        "billing_error",
+        "duplicate_charge",
+        "service_outage",
+        "cancelled_within_window"
+      ],
+      "non_refundable_tiers": [
+        "enterprise_custom",
+        "addon_onboarding"
+      ],
+      "allow_split_refund_and_credit": false,
+      "source_file": "policies/v1-2026-10.md"
+    },
+    {
+      "policy_id": "acme-refund-policy",
+      "version": "v2-2026-11",
+      "effective_from_ms": 1793491200000,
+      "return_window_days": 14,
+      "auto_cap_minor": 150000,
+      "currency": "INR",
+      "eligible_reasons": [
+        "billing_error",
+        "duplicate_charge",
+        "service_outage"
+      ],
+      "non_refundable_tiers": [
+        "enterprise_custom",
+        "addon_onboarding"
+      ],
+      "allow_split_refund_and_credit": false,
+      "source_file": "policies/v2-2026-11.md"
+    }
+  ]
+}

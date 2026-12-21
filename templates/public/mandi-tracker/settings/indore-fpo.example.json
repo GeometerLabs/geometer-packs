@@ -1,0 +1,13 @@
+{
+  "name": "Malwa Kisan FPO — Mandi & Kharch Tracker",
+  "region": "Indore & Sehore, Madhya Pradesh",
+  "timezone": "Asia/Kolkata",
+  "languages": ["en", "hi", "ml", "kn"],
+  "default_mandi": "Indore APMC",
+  "max_feed_age_hours": 48,
+  "default_deductions": {
+    "transport_per_quintal_inr": 120,
+    "loading_hamali_per_quintal_inr": 40,
+    "commission_pct": 2.0
+  }
+}

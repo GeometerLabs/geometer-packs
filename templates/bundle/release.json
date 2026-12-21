@@ -1,0 +1,22 @@
+{
+  "about": "What install.sh installs, pinned. One flat object of strings, one per line, so the installer reads it before Node is on the machine. An empty value means not released yet: the installer refuses it rather than skip the check. The release runbook fills it in. go_image and go_image_digest name the official Go image the server compiles the shop programs in (bundle/lib/go-build.ts): the digest is the multi-arch index digest of go_image, looked up with `docker buildx imagetools inspect <go_image>`, and the tag is for people to read (what runs is golang@<digest>). Raise it only when the Go version in go/go.mod needs it.",
+  "schema": "1",
+  "release": "0.1.0",
+  "agents_repository": "https://github.com/GeometerLabs/agents.git",
+  "agents_tag": "v0.1.0",
+  "fleet_url": "https://fleet.geometer.dev",
+  "guard_image": "geo-guard:0.1.0",
+  "guard_licence_kid": "81d62df524ecd4fa",
+  "guard_registry_repository": "ghcr.io/geometerlabs/geo-guard",
+  "guard_digest_amd64": "sha256:a66a17f09e73e7d5bdf4f7aa506f71a130ccffba89ed387cf44bf0805896c445",
+  "guard_digest_arm64": "sha256:96e1680d08242cae6b3142d5fef9a9eae58e48d8a6fe548ad695b73b9267e8aa",
+  "guard_file_sha256_amd64": "",
+  "guard_file_sha256_arm64": "",
+  "go_image": "golang:1.27.1-alpine",
+  "go_image_digest": "sha256:8a5910f31396cd4d89662f56c68b3ae31d374308270a1c3bd96672ee5ed43414",
+  "node_version": "26.13.0",
+  "node_sha256_linux_x64": "d28a96af6c38596f6d9d97c0ee531c13d238d757742387d1928de822d959e997",
+  "node_sha256_linux_arm64": "406fe3fbde1c054adff8b297c16fdb5af6659db327c1ac8acd46b56ef1af9a92",
+  "docker_gpg_fingerprint": "9DC858229FC7DD38854AE2D88D81803C0EBFCD88",
+  "docker_compose_min": "2.20.0"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Gramin Pathshala Study Desk",
+  "mode": "explainer",
+  "languages": ["en", "hi", "kn", "ml"],
+  "timezone": "Asia/Kolkata",
+  "offlineOnly": true,
+  "sourcesDir": "../sources",
+  "wikimediaBaseUrl": "https://en.wikipedia.org/api/rest_v1",
+  "dailyBudget": {
+    "maxMessagesPerDay": 20,
+    "maxTokensPerDay": 2000,
+    "maxRewriteTokensPerDay": 0
+  },
+  "explainer": {
+    "minGrade": 5,
+    "maxGrade": 12,
+    "requireParentConsentUnderAge": 18,
+    "allowOnlineWikipedia": false
+  }
+}

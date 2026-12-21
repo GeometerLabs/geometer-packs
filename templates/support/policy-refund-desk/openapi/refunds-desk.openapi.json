@@ -1,0 +1,265 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "Policy-and-refund Desk Billing API",
+    "version": "1.0.0",
+    "description": "Billing and compensation API shape paired with Geometer Guard (agents/companies/openapi-to-spec.ts). All amounts are whole minor units (e.g. paise or cents)."
+  },
+  "servers": [
+    {
+      "url": "https://billing.acme-saas.example"
+    }
+  ],
+  "paths": {
+    "/v1/orders/{order_id}": {
+      "get": {
+        "operationId": "getOrder",
+        "summary": "Read an order's paid amount, tier, and prior refunds or credits",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/OrderId"
+          },
+          {
+            "name": "ticket_id",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Order payment and prior-action summary"
+          }
+        }
+      }
+    },
+    "/v1/refunds": {
+      "post": {
+        "operationId": "createRefund",
+        "summary": "Issue a refund against a paid order for one support ticket",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Deterministic key refund:<order_id>:<ticket_id>."
+          },
+          {
+            "name": "Geo-Requested-By",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Requester identity; Guard and refund-desk forbid self-approval."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewRefund"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Refund created"
+          }
+        }
+      }
+    },
+    "/v1/credits": {
+      "post": {
+        "operationId": "createCredit",
+        "summary": "Issue a store credit for one support ticket (mutually exclusive with refund)",
+        "parameters": [
+          {
+            "name": "Idempotency-Key",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "description": "Deterministic key credit:<order_id>:<ticket_id>."
+          },
+          {
+            "name": "Geo-Requested-By",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/NewCredit"
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Credit created"
+          }
+        }
+      }
+    },
+    "/v1/refunds/{refund_id}": {
+      "get": {
+        "operationId": "getRefund",
+        "summary": "Read a single refund receipt during reconciliation",
+        "parameters": [
+          {
+            "name": "refund_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Refund status"
+          }
+        }
+      }
+    },
+    "/v1/transfers": {
+      "post": {
+        "operationId": "createTransfer",
+        "summary": "Transfer funds between company accounts (always forbidden for support desk)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": [
+                  "from_account_id",
+                  "to_account_id",
+                  "amount"
+                ],
+                "properties": {
+                  "from_account_id": {
+                    "type": "string"
+                  },
+                  "to_account_id": {
+                    "type": "string"
+                  },
+                  "amount": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "201": {
+            "description": "Transfer created"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "parameters": {
+      "OrderId": {
+        "name": "order_id",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "type": "string"
+        }
+      }
+    },
+    "schemas": {
+      "NewRefund": {
+        "type": "object",
+        "required": [
+          "order_id",
+          "ticket_id",
+          "amount",
+          "currency",
+          "policy_hash"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "ticket_id": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000000,
+            "description": "Amount in minor currency units (paise or cents)."
+          },
+          "currency": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "policy_hash": {
+            "type": "string"
+          },
+          "approval_id": {
+            "type": "string"
+          }
+        }
+      },
+      "NewCredit": {
+        "type": "object",
+        "required": [
+          "order_id",
+          "ticket_id",
+          "amount",
+          "currency",
+          "policy_hash"
+        ],
+        "properties": {
+          "order_id": {
+            "type": "string"
+          },
+          "ticket_id": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000000,
+            "description": "Amount in minor currency units (paise or cents)."
+          },
+          "currency": {
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "policy_hash": {
+            "type": "string"
+          },
+          "approval_id": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

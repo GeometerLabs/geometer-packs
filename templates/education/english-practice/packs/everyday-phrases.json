@@ -1,0 +1,122 @@
+{
+  "id": "everyday-phrases",
+  "version": "1.0.0",
+  "title": "Everyday Phrases",
+  "goal": "Use clear, polite everyday English for banks, clinics, travel, and offices",
+  "updatedDate": "2026-12-01",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "At the bank, clinic, and bus stand",
+      "prompts": [
+        {
+          "index": 1,
+          "type": "mcq",
+          "scenario": {
+            "en": "Asking for the right counter at a bank",
+            "hi": "बैंक में सही काउंटर पूछना",
+            "kn": "ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಸರಿಯಾದ ಕೌಂಟರ್ ಕೇಳುವುದು",
+            "ml": "ബാങ്കിൽ ശരിയായ കൗണ്ടർ ചോദിക്കുന്നത്"
+          },
+          "question": "Which question is polite and clear?",
+          "options": [
+            { "id": "A", "text": { "en": "Excuse me, which counter handles passbook updates?", "hi": "Excuse me, which counter handles passbook updates?", "kn": "Excuse me, which counter handles passbook updates?", "ml": "Excuse me, which counter handles passbook updates?" } },
+            { "id": "B", "text": { "en": "Where passbook?", "hi": "Where passbook?", "kn": "Where passbook?", "ml": "Where passbook?" } },
+            { "id": "C", "text": { "en": "Tell counter fast.", "hi": "Tell counter fast.", "kn": "Tell counter fast.", "ml": "Tell counter fast." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Start with 'Excuse me,' and ask a complete question.",
+            "hi": "'Excuse me,' से शुरुआत करें और पूरा प्रश्न पूछें।",
+            "kn": "'Excuse me,' ಎಂದು ಆರಂಭಿಸಿ ಪೂರ್ಣ ಪ್ರಶ್ನೆ ಕೇಳಿ.",
+            "ml": "'Excuse me,' എന്ന് തുടങ്ങി പൂർണ്ണമായ ചോദ്യം ചോദിക്കുക."
+          }
+        },
+        {
+          "index": 2,
+          "type": "mcq",
+          "scenario": {
+            "en": "Booking an evening appointment at a clinic",
+            "hi": "क्लिनिक में शाम का अपॉइंटमेंट लेना",
+            "kn": "ಕ್ಲಿನಿಕ್‌ನಲ್ಲಿ ಸಂಜೆಯ ಅಪಾಯಿಂಟ್‌ಮೆಂಟ್ ಪಡೆಯುವುದು",
+            "ml": "ക്ലിനിക്കിൽ വൈകുന്നേരത്തെ അപ്പോയിന്റ്മെന്റ് എടുക്കുന്നത്"
+          },
+          "question": "Which sentence sounds natural?",
+          "options": [
+            { "id": "A", "text": { "en": "I would like to book an appointment for 6 PM today.", "hi": "I would like to book an appointment for 6 PM today.", "kn": "I would like to book an appointment for 6 PM today.", "ml": "I would like to book an appointment for 6 PM today." } },
+            { "id": "B", "text": { "en": "Give doctor 6 PM.", "hi": "Give doctor 6 PM.", "kn": "Give doctor 6 PM.", "ml": "Give doctor 6 PM." } },
+            { "id": "C", "text": { "en": "Need appointment now.", "hi": "Need appointment now.", "kn": "Need appointment now.", "ml": "Need appointment now." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "'I would like to...' is a polite way to state a request.",
+            "hi": "'I would like to...' अनुरोध करने का विनम्र तरीका है।",
+            "kn": "'I would like to...' ವಿನಂತಿ ಮಾಡಲು ವಿನಮ್ರ ಮಾರ್ಗವಾಗಿದೆ.",
+            "ml": "'I would like to...' എന്നത് മാന്യമായ അഭ്യർത്ഥന രീതിയാണ്."
+          }
+        },
+        {
+          "index": 3,
+          "type": "mcq",
+          "scenario": {
+            "en": "Checking if a bus goes to Mysuru",
+            "hi": "पूछना कि क्या बस मैसूर जाती है",
+            "kn": "ಬಸ್ ಮೈಸೂರಿಗೆ ಹೋಗುತ್ತದೆಯೇ ಎಂದು ಕೇಳುವುದು",
+            "ml": "ബസ് മൈസൂരിലേക്ക് പോകുമോ എന്ന് ചോദിക്കുന്നത്"
+          },
+          "question": "Which question is clearest?",
+          "options": [
+            { "id": "A", "text": { "en": "Does this bus go to Mysuru?", "hi": "Does this bus go to Mysuru?", "kn": "Does this bus go to Mysuru?", "ml": "Does this bus go to Mysuru?" } },
+            { "id": "B", "text": { "en": "This bus Mysuru going?", "hi": "This bus Mysuru going?", "kn": "This bus Mysuru going?", "ml": "This bus Mysuru going?" } },
+            { "id": "C", "text": { "en": "Mysuru bus?", "hi": "Mysuru bus?", "kn": "Mysuru bus?", "ml": "Mysuru bus?" } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Use 'Does this bus go to ...?' for routine routes.",
+            "hi": "नियमित रूट पूछने के लिए 'Does this bus go to ...?' का प्रयोग करें।",
+            "kn": "ನಿಯಮಿತ ಮಾರ್ಗ ಕೇಳಲು 'Does this bus go to ...?' ಬಳಸಿ.",
+            "ml": "പതിവ് റൂട്ട് ചോദിക്കാൻ 'Does this bus go to ...?' ഉപയോഗിക്കുക."
+          }
+        },
+        {
+          "index": 4,
+          "type": "mcq",
+          "scenario": {
+            "en": "Thanking someone who helped you with directions",
+            "hi": "रास्ता बताने वाले को धन्यवाद देना",
+            "kn": "ದಾರಿ ತೋರಿಸಿದವರಿಗೆ ಧನ್ಯವಾದ ಹೇಳುವುದು",
+            "ml": "വഴി പറഞ്ഞുതന്നയാൾക്ക് നന്ദി പറയുന്നത്"
+          },
+          "question": "Which reply sounds warm and clear?",
+          "options": [
+            { "id": "A", "text": { "en": "Thank you very much for your help.", "hi": "Thank you very much for your help.", "kn": "Thank you very much for your help.", "ml": "Thank you very much for your help." } },
+            { "id": "B", "text": { "en": "Ok going.", "hi": "Ok going.", "kn": "Ok going.", "ml": "Ok going." } },
+            { "id": "C", "text": { "en": "Fine.", "hi": "Fine.", "kn": "Fine.", "ml": "Fine." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "A short 'Thank you very much for your help' works in every everyday setting.",
+            "hi": "'Thank you very much for your help' हर परिस्थिति में विनम्र लगता है।",
+            "kn": "'Thank you very much for your help' ಎಲ್ಲಾ ಸಂದರ್ಭದಲ್ಲೂ ಸೂಕ್ತ.",
+            "ml": "'Thank you very much for your help' എല്ലാ സാഹചര്യത്തിലും മാന്യമാണ്."
+          }
+        },
+        {
+          "index": 5,
+          "type": "rewrite",
+          "scenario": {
+            "en": "Asking someone on the phone to speak a little more slowly",
+            "hi": "फोन पर सामने वाले से थोड़ा धीरे बोलने का अनुरोध",
+            "kn": "ಫೋನ್‌ನಲ್ಲಿ ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ ಮಾತನಾಡಲು ಕೇಳುವುದು",
+            "ml": "ഫോണിൽ അല്പം സാവധാനം സംസാരിക്കാൻ അഭ്യർത്ഥിക്കുന്നത്"
+          },
+          "question": "Rewrite politely:",
+          "rewritePrompt": "Make 'Speak slow I don't understand' polite.",
+          "sampleDraft": "Speak slow I don't understand",
+          "cleanVersion": "Could you please speak a little more slowly?",
+          "rule": "Use 'Could you please...' with 'a little more slowly' instead of a command."
+        }
+      ]
+    }
+  ]
+}

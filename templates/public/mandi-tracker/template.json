@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "mandi-tracker",
+  "setup": "builder",
+  "accounts": ["whatsapp"],
+  "settingsExample": "settings/indore-fpo.example.json",
+  "runtime": "go",
+  "program": "mandi"
+}

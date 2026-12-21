@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "invoices",
+  "setup": "invoices",
+  "steps": ["business", "invoices", "languages", "accounts", "checks"],
+  "accounts": ["whatsapp", "payment"],
+  "settingsExample": "settings/sharma-electricals-b2b.example.json",
+  "runtime": "go",
+  "program": "fees"
+}

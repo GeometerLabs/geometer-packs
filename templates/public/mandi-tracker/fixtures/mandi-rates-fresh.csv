@@ -1,0 +1,4 @@
+source,mandi_name,state,crop,grade,unit,modal_rate_inr,min_rate_inr,max_rate_inr,quote_date
+Agmarknet,Indore APMC,Madhya Pradesh,Soybean,FAQ,quintal,4800,4550,4950,2026-12-09T06:00:00Z
+e-NAM,Sehore Mandi,Madhya Pradesh,Wheat,Sharbati,quintal,2850,2700,3000,2026-12-09T06:00:00Z
+Operator daily CSV,Lasalgaon APMC,Maharashtra,Onion,Red Medium,quintal,2400,2100,2650,2026-12-09T05:30:00Z

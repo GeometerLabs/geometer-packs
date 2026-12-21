@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "id": "distributor-invoices",
+  "names": {
+    "en": "Unpaid bills follow-up (send from your own WhatsApp)",
+    "hi": "बाकी बिल फ़ॉलो-अप (अपने WhatsApp से भेजें)",
+    "ml": "അടയ്ക്കാനുള്ള ബില്ലുകൾ (നിങ്ങളുടെ WhatsApp വഴി)",
+    "kn": "ಬಾಕಿ ಬಿಲ್ಲುಗಳ ಫಾಲೋ-ಅಪ್ (ನಿಮ್ಮ WhatsApp ನಿಂದ)"
+  },
+  "template": "fees",
+  "variant": "invoices",
+  "prefill": {
+    "invoices": {
+      "defaultDueDays": 15,
+      "reminderScheduleDays": [-3, 0, 5, 10],
+      "reminderHour": 10,
+      "maxRemindersPerInvoice": 4,
+      "maxInvoiceInr": 500000,
+      "requireBatchApproval": true,
+      "allowBillAttachment": false,
+      "deliveryMode": "manual"
+    }
+  },
+  "character": {
+    "personality": "brief",
+    "paint": "blue"
+  }
+}

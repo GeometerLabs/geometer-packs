@@ -1,0 +1,2332 @@
+{
+ "generic": {
+  "customer": "stock_supplier_update",
+  "owner": "stock_owner_notice"
+ },
+ "reportTemplates": [
+  "stock_monthly_report",
+  "stock_monthly_report_innovator"
+ ],
+ "monthsEn": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov",
+  "Dec"
+ ],
+ "languages": {
+  "hi": {
+   "t": {
+    "supplier_order": {
+     "text": "नया ऑर्डर {orderRef} ({businessName} की ओर से): {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}। कृपया \"OK\" लिखें अगर आप यह दे सकते हैं, या \"NO\" अगर नहीं दे सकते।",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_check": {
+     "text": "पहले भेजे ऑर्डर {orderRef} की याद दिलाना ({businessName} की ओर से): {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}। यह वही ऑर्डर है, नया नहीं। कृपया \"OK\" लिखें अगर आप दे सकते हैं, या \"NO\" अगर नहीं दे सकते।",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_which": {
+     "text": "{businessName} के कई ऑर्डर आपके जवाब का इंतज़ार कर रहे हैं ({refs})। कृपया ऑर्डर संदेश के बटन से जवाब दें, या \"OK\" या \"NO\" के बाद ऑर्डर नंबर लिखें।",
+     "needs": []
+    },
+    "supplier_unclear": {
+     "text": "आपके संदेश के लिए धन्यवाद। {businessName} के ऑर्डर {orderRef} का जवाब देने के लिए कृपया \"OK\" या \"NO\" लिखें, या ऑर्डर संदेश का बटन दबाएँ।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_yes": {
+     "text": "धन्यवाद। ऑर्डर {orderRef} आपकी ओर से पक्का दर्ज हुआ।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_no": {
+     "text": "धन्यवाद। ऑर्डर {orderRef} आपकी ओर से \"नहीं दे सकते\" दर्ज हुआ।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "card": {
+     "text": "मंज़ूरी के लिए ऑर्डर {orderRef}: {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}, {supplierName} से। इस महीने आपके {budgetInr} बजट में से {reservedInr} रखा जा चुका है, इस ऑर्डर के बाद {leftInr} बचेगा। बटन से मंज़ूर करें, या yes {code} लिखें। मना करने के लिए no {code} लिखें, या दूसरा बटन दबाएँ।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "code",
+      "unitPriceInr",
+      "totalInr",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "card_changed": {
+     "text": "उस कार्ड के बाद ऑर्डर बदल गया, इसलिए पुराना कार्ड मान्य नहीं है और कुछ नहीं भेजा गया। अभी का कार्ड यह है:",
+     "needs": []
+    },
+    "card_closed": {
+     "text": "उस कार्ड का जवाब पहले ही दिया जा चुका है या उसकी जगह नया कार्ड आ गया है, इसलिए कुछ नहीं किया गया।",
+     "needs": []
+    },
+    "card_expired": {
+     "text": "उस कार्ड का समय ख़त्म हो गया, इसलिए कुछ नहीं भेजा गया। अगर अब भी चाहिए तो फिर कहें।",
+     "needs": []
+    },
+    "card_unknown": {
+     "text": "उस कोड का कोई कार्ड मेरे पास नहीं है, इसलिए कुछ नहीं किया गया।",
+     "needs": []
+    },
+    "order_declined": {
+     "text": "ऑर्डर {orderRef} मना कर दिया गया। {supplierName} को कुछ नहीं भेजा गया।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "order_approved": {
+     "text": "ऑर्डर {orderRef} मंज़ूर: {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}, {supplierName} से। इस महीने के बजट से {totalInr} रख लिया गया है और {leftInr} बचा है। अब सप्लायर को भेज रहा हूँ।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "sent_ok": {
+     "text": "ऑर्डर {orderRef} {supplierName} को भेज दिया गया। उन्होंने अभी जवाब नहीं दिया है। चुप रहने पर मैं फिर पूछूँगा।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "sent_unknown": {
+     "text": "ऑर्डर {orderRef} {supplierName} तक पहुँचा या नहीं, WhatsApp ने पक्का नहीं बताया। मैं ऑर्डर दोबारा नहीं भेजूँगा। इसके बदले {supplierName} से {orderRef} के बारे में पूछूँगा और आपको बताऊँगा।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_failed": {
+     "text": "ऑर्डर {orderRef} {supplierName} को नहीं गया: WhatsApp ने मना कर दिया, इसलिए कुछ नहीं भेजा गया। बजट रखा हुआ है। फिर कोशिश के लिए \"send {orderRef}\" लिखें, या छोड़ने के लिए \"cancel {orderRef}\"।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_blocked": {
+     "text": "ऑर्डर {orderRef} {supplierName} को नहीं भेजा गया: एक जाँच ने रोक दिया, जैसे उन्होंने और संदेश न भेजने को कहा हो। कुछ नहीं गया। बजट छोड़ने के लिए \"cancel {orderRef}\" लिखें।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "owner_supplier_accepted": {
+     "text": "सप्लायर {supplierName} ने ऑर्डर {orderRef} पक्का किया: {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}। इसका मतलब है कि वे देंगे, यह नहीं कि माल आ गया। माल आने पर \"received {orderRef}\" लिखें।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_declined": {
+     "text": "सप्लायर {supplierName} ने ऑर्डर {orderRef} मना कर दिया: {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}। माल नहीं आएगा, और रखा हुआ पैसा इस महीने के बजट में वापस आ गया है। कृपया दूसरा सप्लायर चुनें।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_silent": {
+     "text": "सप्लायर {supplierName} से ऑर्डर {orderRef} का {hours} घंटे बाद भी जवाब नहीं आया: {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}। मैंने फिर पूछा और नया ऑर्डर नहीं भेजूँगा। कृपया उन्हें फ़ोन करें। ऑर्डर पक्का नहीं है।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty",
+      "hours"
+     ]
+    },
+    "owner_supplier_stopped": {
+     "text": "सप्लायर {supplierName} ने और संदेश न भेजने को कहा है, इसलिए मैं उन्हें दोबारा संदेश नहीं भेजूँगा। उनके लिए रुका हुआ ऑर्डर नहीं भेजा जाएगा, मैं बताऊँगा कौन सा।",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "received_full": {
+     "text": "पूरा माल आया दर्ज: ऑर्डर {orderRef}, {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr}। यह आपका दर्ज किया हुआ है, सप्लायर का नहीं। भुगतान अलग बात है: भुगतान करने पर \"paid {orderRef}\" लिखें।",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "received_part": {
+     "text": "दर्ज: ऑर्डर {orderRef} ({itemName}) के {qty} में से {receivedQty} आए। {moreQty} आना बाकी है। बाकी आने पर \"received {orderRef} {moreQty}\" लिखें।",
+     "needs": [
+      "itemName",
+      "orderRef",
+      "qty",
+      "receivedQty",
+      "moreQty"
+     ]
+    },
+    "received_wrong": {
+     "text": "दर्ज: ऑर्डर {orderRef} ({itemName}) में ग़लत माल आया। इसे आया हुआ नहीं गिना गया। कृपया {supplierName} से बात करें: मैंने उन्हें कुछ नहीं भेजा।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "receive_too_many": {
+     "text": "आपने {saidQty} लिखा, पर ऑर्डर {orderRef} का सिर्फ़ {moreQty} आना बाकी है। कुछ दर्ज नहीं हुआ। कृपया बताएँ कि असल में क्या आया।",
+     "needs": [
+      "orderRef",
+      "moreQty",
+      "saidQty"
+     ]
+    },
+    "order_not_open": {
+     "text": "ऑर्डर {orderRef} में अभी यह बदलाव नहीं हो सकता: वह {stateWord}।",
+     "needs": [
+      "orderRef",
+      "stateWord"
+     ]
+    },
+    "paid_outside_noted": {
+     "text": "दर्ज: आपने ऑर्डर {orderRef} का भुगतान इस चैट के बाहर ख़ुद किया। मैंने कुछ नहीं चुकाया और जाँच नहीं सकता: यह सिर्फ़ आपका दर्ज किया हुआ है।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_change": {
+     "text": "ऑर्डर {orderRef} मंज़ूर हो चुका है, इसलिए बदला नहीं जा सकता। अगर ग़लत है तो {supplierName} से सीधे बात करें, फिर मुझे नया अनुरोध भेजें।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "cancelled": {
+     "text": "ऑर्डर {orderRef} रद्द हुआ। कुछ नहीं भेजा गया, और इसने जो बजट रखा था वह छूट गया।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_cancel": {
+     "text": "ऑर्डर {orderRef} पहले ही {supplierName} के पास है, इसलिए मैं यहाँ से रद्द नहीं कर सकता। कृपया उन्हें ख़ुद बताएँ।",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "no_such_order": {
+     "text": "मेरे पास ऑर्डर {orderRef} नहीं है।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "ask_line": {
+     "text": "{itemName} मँगाने के एक से ज़्यादा तरीके हैं। आपका मतलब कौन सा है?",
+     "needs": [
+      "itemName"
+     ]
+    },
+    "ask_qty": {
+     "text": "{supplierName} से {itemName} के कितने {unitName} मँगाऊँ? एक संख्या लिखें।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName"
+     ]
+    },
+    "item_unknown": {
+     "text": "यह आपकी सूची में नहीं है, इसलिए कुछ नहीं मँगाया गया। मैं ये मँगा सकता हूँ: {options}।",
+     "needs": []
+    },
+    "blocked_supplier": {
+     "text": "कुछ नहीं मँगाया गया: {supplierName} आपकी मंज़ूर सप्लायर सूची में नहीं है, या रोका हुआ है। किसी को कुछ नहीं भेजा गया।",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "blocked_cap": {
+     "text": "कुछ नहीं मँगाया गया: {qty} × {itemName} ({unitName}), {unitPriceInr} प्रति {unitName}, कुल {totalInr} एक ऑर्डर की {capInr} की हद से ज़्यादा है। कम मँगाएँ, या अपने ऑपरेटर से हद बदलने को कहें।",
+     "needs": [
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "capInr",
+      "qty"
+     ]
+    },
+    "blocked_budget": {
+     "text": "कुछ नहीं मँगाया गया: {totalInr} इस महीने ({monthLabel}) के {budgetInr} बजट के बचे {leftInr} से ज़्यादा है।",
+     "needs": [
+      "monthLabel",
+      "totalInr",
+      "budgetInr",
+      "leftInr"
+     ]
+    },
+    "blocked_qty": {
+     "text": "कुछ नहीं मँगाया गया: {saidQty} एक ऑर्डर के {maxQty} से ज़्यादा है, यह टाइपिंग की ग़लती लगती है। कृपया संख्या फिर लिखें।",
+     "needs": [
+      "saidQty",
+      "maxQty"
+     ]
+    },
+    "already_open": {
+     "text": "{supplierName} से {itemName} का ऑर्डर {orderRef} पहले से खुला है, इसलिए दूसरा नहीं बनाया। देखने के लिए \"status\" लिखें।",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "status": {
+     "text": "खुले स्टॉक ऑर्डर:\n{lines}\nइस महीने ({monthLabel}) आपके {budgetInr} बजट में से {reservedInr} रखा जा चुका है।",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "status_empty": {
+     "text": "कोई स्टॉक ऑर्डर खुला नहीं है। इस महीने ({monthLabel}) आपके {budgetInr} बजट में से {reservedInr} रखा जा चुका है।",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "didnt_understand": {
+     "text": "मैं समझ नहीं पाया कि आप क्या चाहते हैं। आप ऐसे लिख सकते हैं: \"{example}\", \"received {orderRef}\", \"paid {orderRef}\" या \"status\"।",
+     "needs": [
+      "orderRef",
+      "example"
+     ]
+    },
+    "owner_message_held": {
+     "text": "ऑर्डर {orderRef} के बारे में एक संदेश मैंने रोक लिया क्योंकि वह मेरे रिकॉर्ड से मेल नहीं खाता था। कुछ ग़लत नहीं भेजा गया। कृपया ऑर्डर देख लें।",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "claims": {
+     "text": "{monthLabel} के सप्लायर क्लेम: पैसे देने से पहले {totalInr} काटें।\n{lines}\nहर रकम ऑर्डर पर लिखी कीमत से है। पिछले महीने के लिए \"claims last month\" लिखें।",
+     "needs": [
+      "monthLabel",
+      "totalInr"
+     ]
+    },
+    "claims_empty": {
+     "text": "{monthLabel} में कोई सप्लायर क्लेम नहीं है। कोई डिलीवरी कम या गलत नहीं लिखी गई।",
+     "needs": [
+      "monthLabel"
+     ]
+    }
+   },
+   "row": "{ref}: {qty} × {itemName} ({unitName}), {supplierName} से, {totalInr}, {stateWord}",
+   "claimRow": "{ref}: {supplierName}, {itemName} ({unitName}), {qty} में से {receivedQty} सही आए, {totalInr} काटें",
+   "state": {
+    "awaiting": "आपकी मंज़ूरी का इंतज़ार",
+    "sending": "भेजा जा रहा है",
+    "sent": "भेजा गया, जवाब नहीं आया",
+    "unknown": "शायद सप्लायर तक नहीं पहुँचा",
+    "accepted": "सप्लायर ने मान लिया, माल अभी नहीं आया",
+    "part": "थोड़ा माल आया",
+    "failed": "भेजा नहीं गया (WhatsApp ने मना किया)",
+    "blocked": "भेजा नहीं गया (रोका गया)"
+   },
+   "labels": {
+    "approve": "मंज़ूर करें",
+    "decline": "मना करें",
+    "supplierYes": "ठीक है",
+    "supplierNo": "नहीं दे सकते",
+    "choose": "चुनें"
+   },
+   "meta": [
+    {
+     "name": "stock_order_to_supplier",
+     "usedFor": "supplier_order",
+     "audience": "customer",
+     "body": "नया ऑर्डर {ref} ({business} की ओर से): {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}। कृपया \"OK\" लिखें अगर आप यह दे सकते हैं, या \"NO\" अगर नहीं दे सकते।",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_order_reminder",
+     "usedFor": "supplier_check",
+     "audience": "customer",
+     "body": "पहले भेजे ऑर्डर {ref} की याद दिलाना ({business} की ओर से): {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}। यह वही ऑर्डर है, नया नहीं। कृपया \"OK\" लिखें अगर आप दे सकते हैं, या \"NO\" अगर नहीं दे सकते।",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_approval_card",
+     "usedFor": "card",
+     "audience": "owner",
+     "body": "मंज़ूरी के लिए ऑर्डर {ref}: {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}, {supplier} से। इस महीने आपके {budget} बजट में से {reserved} रखा जा चुका है, इस ऑर्डर के बाद {left} बचेगा। बटन से मंज़ूर करें, या yes {code} लिखें। मना करने के लिए no {code} लिखें, या दूसरा बटन दबाएँ।",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr",
+      "supplierName",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "code",
+      "code"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_confirmed",
+     "usedFor": "owner_supplier_accepted",
+     "audience": "owner",
+     "body": "सप्लायर {supplier} ने ऑर्डर {ref} पक्का किया: {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}। इसका मतलब है कि वे देंगे, यह नहीं कि माल आ गया। माल आने पर \"received {ref}\" लिखें।",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_declined",
+     "usedFor": "owner_supplier_declined",
+     "audience": "owner",
+     "body": "सप्लायर {supplier} ने ऑर्डर {ref} मना कर दिया: {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}। माल नहीं आएगा, और रखा हुआ पैसा इस महीने के बजट में वापस आ गया है। कृपया दूसरा सप्लायर चुनें।",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_silent",
+     "usedFor": "owner_supplier_silent",
+     "audience": "owner",
+     "body": "सप्लायर {supplier} से ऑर्डर {ref} का {hours} घंटे बाद भी जवाब नहीं आया: {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}। मैंने फिर पूछा और नया ऑर्डर नहीं भेजूँगा। कृपया उन्हें फ़ोन करें। ऑर्डर पक्का नहीं है।",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "hours",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_stopped",
+     "usedFor": "owner_supplier_stopped",
+     "audience": "owner",
+     "body": "सप्लायर {supplier} ने और संदेश न भेजने को कहा है, इसलिए मैं उन्हें दोबारा संदेश नहीं भेजूँगा। उनके लिए रुका हुआ ऑर्डर नहीं भेजा जाएगा, मैं बताऊँगा कौन सा।",
+     "params": [
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_card_expired",
+     "usedFor": "card_expired",
+     "audience": "owner",
+     "body": "उस कार्ड का समय ख़त्म हो गया, इसलिए कुछ नहीं भेजा गया। अगर अब भी चाहिए तो फिर कहें।",
+     "params": []
+    },
+    {
+     "name": "stock_owner_order_sent",
+     "usedFor": "sent_ok",
+     "audience": "owner",
+     "body": "ऑर्डर {ref} {supplier} को भेज दिया गया। उन्होंने अभी जवाब नहीं दिया है। चुप रहने पर मैं फिर पूछूँगा।",
+     "params": [
+      "orderRef",
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_order_unconfirmed",
+     "usedFor": "sent_unknown",
+     "audience": "owner",
+     "body": "ऑर्डर {ref} {supplier} तक पहुँचा या नहीं, WhatsApp ने पक्का नहीं बताया। मैं ऑर्डर दोबारा नहीं भेजूँगा। इसके बदले {supplier} से {ref} के बारे में पूछूँगा और आपको बताऊँगा।",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_refused",
+     "usedFor": "send_failed",
+     "audience": "owner",
+     "body": "ऑर्डर {ref} {supplier} को नहीं गया: WhatsApp ने मना कर दिया, इसलिए कुछ नहीं भेजा गया। बजट रखा हुआ है। फिर कोशिश के लिए \"send {ref}\" लिखें, या छोड़ने के लिए \"cancel {ref}\"।",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_held",
+     "usedFor": "send_blocked",
+     "audience": "owner",
+     "body": "ऑर्डर {ref} {supplier} को नहीं भेजा गया: एक जाँच ने रोक दिया, जैसे उन्होंने और संदेश न भेजने को कहा हो। कुछ नहीं गया। बजट छोड़ने के लिए \"cancel {ref}\" लिखें।",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_all",
+     "usedFor": "received_full",
+     "audience": "owner",
+     "body": "पूरा माल आया दर्ज: ऑर्डर {ref}, {qty} × {item} ({unit}), {price} प्रति {unit}, कुल {total}। यह आपका दर्ज किया हुआ है, सप्लायर का नहीं। भुगतान अलग बात है: भुगतान करने पर \"paid {ref}\" लिखें।",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_part",
+     "usedFor": "received_part",
+     "audience": "owner",
+     "body": "दर्ज: ऑर्डर {ref} ({item}) के {qty} में से {receivedQty} आए। {moreQty} आना बाकी है। बाकी आने पर \"received {ref} {moreQty}\" लिखें।",
+     "params": [
+      "orderRef",
+      "itemName",
+      "qty",
+      "receivedQty",
+      "moreQty",
+      "orderRef",
+      "moreQty"
+     ]
+    }
+   ],
+   "stock": {
+    "unitRefused": "{name} की डिलीवरी गिनती में नहीं जोड़ी गई: गिनती {unit} में है और डिलीवरी दूसरी इकाई में है।",
+    "runningLow": "{name} कम पड़ रहा है ({n} बचे)।",
+    "reorderAsk": "{name} कम है ({n} बचे)। {supplier} से मँगवाएँ?"
+   }
+  },
+  "en": {
+   "t": {
+    "supplier_order": {
+     "text": "New order {orderRef} from {businessName}: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}. Please reply OK to confirm you can supply it, or NO if you cannot.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_check": {
+     "text": "Reminder about order {orderRef} from {businessName}, sent earlier: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}. This is the same order, not a new one. Please reply OK to confirm, or NO if you cannot supply it.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_which": {
+     "text": "Several orders from {businessName} are waiting for your answer ({refs}). Please answer with the button on the order message, or write OK or NO followed by the order number.",
+     "needs": []
+    },
+    "supplier_unclear": {
+     "text": "Thank you for your message. To answer order {orderRef} from {businessName}, please reply OK or NO, or use the button on the order message.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_yes": {
+     "text": "Thank you. Order {orderRef} is noted as confirmed by you.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_no": {
+     "text": "Thank you. Order {orderRef} is noted as not supplied by you.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "card": {
+     "text": "Order {orderRef} for your approval: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}, from {supplierName}. This month {reservedInr} of your {budgetInr} budget is reserved, so {leftInr} is left after this order. Approve with the button, or reply yes {code}. To decline reply no {code}, or use the other button.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "code",
+      "unitPriceInr",
+      "totalInr",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "card_changed": {
+     "text": "The order changed since that card, so the earlier card no longer counts and nothing was sent. Here is the card as it is now:",
+     "needs": []
+    },
+    "card_closed": {
+     "text": "That card was already answered or replaced, so nothing was done.",
+     "needs": []
+    },
+    "card_expired": {
+     "text": "That card ran out, so nothing was sent. Ask me again if you still want it.",
+     "needs": []
+    },
+    "card_unknown": {
+     "text": "I have no card with that code, so nothing was done.",
+     "needs": []
+    },
+    "order_declined": {
+     "text": "Order {orderRef} is declined. Nothing was sent to {supplierName}.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "order_approved": {
+     "text": "Order {orderRef} is approved: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}, from {supplierName}. {totalInr} is now reserved from this month's budget and {leftInr} is left. Sending it to the supplier now.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "sent_ok": {
+     "text": "Order {orderRef} went to {supplierName}. They have not answered yet. I will ask again if they stay silent.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "sent_unknown": {
+     "text": "Order {orderRef} may or may not have reached {supplierName}: WhatsApp did not confirm it. I will not send the order again. I will ask {supplierName} about {orderRef} instead, and tell you what they say.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_failed": {
+     "text": "Order {orderRef} did not go to {supplierName}: WhatsApp refused it, so nothing was sent. The budget stays reserved. Reply \"send {orderRef}\" to try again, or \"cancel {orderRef}\" to release it.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_blocked": {
+     "text": "Order {orderRef} was not sent to {supplierName}: a check held it back, for example because they asked for no more messages. Nothing went out. Reply \"cancel {orderRef}\" to release the budget.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "owner_supplier_accepted": {
+     "text": "Order {orderRef} confirmed by the supplier, {supplierName}: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}. This means they will supply it, not that it has arrived. When it comes, reply \"received {orderRef}\".",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_declined": {
+     "text": "Order {orderRef} was declined by the supplier, {supplierName}: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}. Nothing is coming, and the money reserved is released back to this month's budget. Please choose another supplier.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_silent": {
+     "text": "No answer yet to order {orderRef} from the supplier, {supplierName}, after {hours} hours: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}. I asked again and will not send a new order. Please call them. The order is not confirmed.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty",
+      "hours"
+     ]
+    },
+    "owner_supplier_stopped": {
+     "text": "Supplier {supplierName} asked for no more messages, so I will not message them again. Any order waiting for them stays unsent, and I will tell you which.",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "received_full": {
+     "text": "Marked received, all of it: order {orderRef}, {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr}. This is your mark, not the supplier's. Payment is separate: reply \"paid {orderRef}\" when you have paid.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "received_part": {
+     "text": "Marked: {receivedQty} of {qty} received for order {orderRef} ({itemName}). {moreQty} still to come. Reply \"received {orderRef} {moreQty}\" when the rest arrives.",
+     "needs": [
+      "itemName",
+      "orderRef",
+      "qty",
+      "receivedQty",
+      "moreQty"
+     ]
+    },
+    "received_wrong": {
+     "text": "Marked: the wrong item came for order {orderRef} ({itemName}). It is not counted as received. Please sort it out with {supplierName}: I sent them nothing.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "receive_too_many": {
+     "text": "You wrote {saidQty}, but only {moreQty} of order {orderRef} are still to come. Nothing was marked. Please tell me what actually arrived.",
+     "needs": [
+      "orderRef",
+      "moreQty",
+      "saidQty"
+     ]
+    },
+    "order_not_open": {
+     "text": "Order {orderRef} cannot be changed that way now: it is {stateWord}.",
+     "needs": [
+      "orderRef",
+      "stateWord"
+     ]
+    },
+    "paid_outside_noted": {
+     "text": "Noted: you paid for order {orderRef} yourself, outside this chat. I paid nothing and cannot check it: it is only your mark.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_change": {
+     "text": "Order {orderRef} is already approved, so it cannot be changed. If it is wrong, ask {supplierName} directly, then send me a new request.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "cancelled": {
+     "text": "Order {orderRef} is cancelled. Nothing was sent, and any budget it held is released.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_cancel": {
+     "text": "Order {orderRef} is already with {supplierName}, so I cannot cancel it from here. Please tell them yourself.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "no_such_order": {
+     "text": "I have no order {orderRef}.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "ask_line": {
+     "text": "There is more than one way to order {itemName}. Which one do you mean?",
+     "needs": [
+      "itemName"
+     ]
+    },
+    "ask_qty": {
+     "text": "How many {unitName} of {itemName} from {supplierName} should I order? Reply with a number.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName"
+     ]
+    },
+    "item_unknown": {
+     "text": "I do not have that in your catalogue, so nothing was ordered. I can order: {options}.",
+     "needs": []
+    },
+    "blocked_supplier": {
+     "text": "Nothing was ordered: {supplierName} is not on your approved supplier list, or is paused. Nothing was sent to anyone.",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "blocked_cap": {
+     "text": "Nothing was ordered: {qty} × {itemName} ({unitName}), {unitPriceInr} per {unitName}, total {totalInr} is more than the {capInr} one order may be worth. Order less, or ask your Operator to change the limit.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "capInr",
+      "qty"
+     ]
+    },
+    "blocked_budget": {
+     "text": "Nothing was ordered: {totalInr} is more than the {leftInr} left of this month's {budgetInr} budget ({monthLabel}).",
+     "needs": [
+      "monthLabel",
+      "totalInr",
+      "budgetInr",
+      "leftInr"
+     ]
+    },
+    "blocked_qty": {
+     "text": "Nothing was ordered: {saidQty} is more than {maxQty} in one order, which looks like a typing slip. Please write the number again.",
+     "needs": [
+      "saidQty",
+      "maxQty"
+     ]
+    },
+    "already_open": {
+     "text": "Order {orderRef} for {itemName} from {supplierName} is already open, so I did not make another. Reply \"status\" to see it.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "status": {
+     "text": "Open stock orders:\n{lines}\nThis month ({monthLabel}): {reservedInr} of your {budgetInr} budget is reserved.",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "status_empty": {
+     "text": "No open stock orders. This month ({monthLabel}): {reservedInr} of your {budgetInr} budget is reserved.",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "didnt_understand": {
+     "text": "I could not tell what you want. You can write, for example, \"{example}\", \"received {orderRef}\", \"paid {orderRef}\" or \"status\".",
+     "needs": [
+      "orderRef",
+      "example"
+     ]
+    },
+    "owner_message_held": {
+     "text": "I held back a message about order {orderRef} because it did not match my record. Nothing wrong was sent. Please check the order.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "claims": {
+     "text": "Supplier claims for {monthLabel}: take {totalInr} off before you pay.\n{lines}\nEach amount uses the price on the order. Reply \"claims last month\" for last month.",
+     "needs": [
+      "monthLabel",
+      "totalInr"
+     ]
+    },
+    "claims_empty": {
+     "text": "No supplier claims for {monthLabel}. No delivery was marked short or wrong.",
+     "needs": [
+      "monthLabel"
+     ]
+    }
+   },
+   "row": "{ref}: {qty} × {itemName} ({unitName}) from {supplierName}, {totalInr}, {stateWord}",
+   "claimRow": "{ref}: {supplierName}, {itemName} ({unitName}), {receivedQty} of {qty} came right, take off {totalInr}",
+   "state": {
+    "awaiting": "waiting for your approval",
+    "sending": "being sent",
+    "sent": "sent, no answer yet",
+    "unknown": "may not have reached the supplier",
+    "accepted": "supplier confirmed, not received yet",
+    "part": "part received",
+    "failed": "not sent (WhatsApp refused it)",
+    "blocked": "not sent (held back)"
+   },
+   "labels": {
+    "approve": "Approve",
+    "decline": "Decline",
+    "supplierYes": "OK",
+    "supplierNo": "Cannot supply",
+    "choose": "Choose"
+   },
+   "meta": [
+    {
+     "name": "stock_order_to_supplier",
+     "usedFor": "supplier_order",
+     "audience": "customer",
+     "body": "New order {ref} from {business}: {qty} × {item} ({unit}), {price} per {unit}, total {total}. Please reply OK to confirm you can supply it, or NO if you cannot.",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_order_reminder",
+     "usedFor": "supplier_check",
+     "audience": "customer",
+     "body": "Reminder about order {ref} from {business}, sent earlier: {qty} × {item} ({unit}), {price} per {unit}, total {total}. This is the same order, not a new one. Please reply OK to confirm, or NO if you cannot supply it.",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_approval_card",
+     "usedFor": "card",
+     "audience": "owner",
+     "body": "Order {ref} for your approval: {qty} × {item} ({unit}), {price} per {unit}, total {total}, from {supplier}. This month {reserved} of your {budget} budget is reserved, so {left} is left after this order. Approve with the button, or reply yes {code}. To decline reply no {code}, or use the other button.",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr",
+      "supplierName",
+      "reservedInr",
+      "budgetInr",
+      "leftInr",
+      "code",
+      "code"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_confirmed",
+     "usedFor": "owner_supplier_accepted",
+     "audience": "owner",
+     "body": "Order {ref} confirmed by the supplier, {supplier}: {qty} × {item} ({unit}), {price} per {unit}, total {total}. This means they will supply it, not that it has arrived. When it comes, reply \"received {ref}\".",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_declined",
+     "usedFor": "owner_supplier_declined",
+     "audience": "owner",
+     "body": "Order {ref} was declined by the supplier, {supplier}: {qty} × {item} ({unit}), {price} per {unit}, total {total}. Nothing is coming, and the money reserved is released back to this month's budget. Please choose another supplier.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_silent",
+     "usedFor": "owner_supplier_silent",
+     "audience": "owner",
+     "body": "No answer yet to order {ref} from the supplier, {supplier}, after {hours} hours: {qty} × {item} ({unit}), {price} per {unit}, total {total}. I asked again and will not send a new order. Please call them. The order is not confirmed.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "hours",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_stopped",
+     "usedFor": "owner_supplier_stopped",
+     "audience": "owner",
+     "body": "Supplier {supplier} asked for no more messages, so I will not message them again. Any order waiting for them stays unsent, and I will tell you which.",
+     "params": [
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_card_expired",
+     "usedFor": "card_expired",
+     "audience": "owner",
+     "body": "That card ran out, so nothing was sent. Ask me again if you still want it.",
+     "params": []
+    },
+    {
+     "name": "stock_owner_order_sent",
+     "usedFor": "sent_ok",
+     "audience": "owner",
+     "body": "Order {ref} went to {supplier}. They have not answered yet. I will ask again if they stay silent.",
+     "params": [
+      "orderRef",
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_order_unconfirmed",
+     "usedFor": "sent_unknown",
+     "audience": "owner",
+     "body": "Order {ref} may or may not have reached {supplier}: WhatsApp did not confirm it. I will not send the order again. I will ask {supplier} about {ref} instead, and tell you what they say.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_refused",
+     "usedFor": "send_failed",
+     "audience": "owner",
+     "body": "Order {ref} did not go to {supplier}: WhatsApp refused it, so nothing was sent. The budget stays reserved. Reply \"send {ref}\" to try again, or \"cancel {ref}\" to release it.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_held",
+     "usedFor": "send_blocked",
+     "audience": "owner",
+     "body": "Order {ref} was not sent to {supplier}: a check held it back, for example because they asked for no more messages. Nothing went out. Reply \"cancel {ref}\" to release the budget.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_all",
+     "usedFor": "received_full",
+     "audience": "owner",
+     "body": "Marked received, all of it: order {ref}, {qty} × {item} ({unit}), {price} per {unit}, total {total}. This is your mark, not the supplier's. Payment is separate: reply \"paid {ref}\" when you have paid.",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "unitName",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_part",
+     "usedFor": "received_part",
+     "audience": "owner",
+     "body": "Marked: {receivedQty} of {qty} received for order {ref} ({item}). {moreQty} still to come. Reply \"received {ref} {moreQty}\" when the rest arrives.",
+     "params": [
+      "receivedQty",
+      "qty",
+      "orderRef",
+      "itemName",
+      "moreQty",
+      "orderRef",
+      "moreQty"
+     ]
+    }
+   ],
+   "stock": {
+    "unitRefused": "A delivery of {name} was not added to the count: the count is in {unit} and the delivery is in another unit.",
+    "runningLow": "{name} is running low ({n} left).",
+    "reorderAsk": "{name} is low ({n} left). Order from {supplier}?"
+   }
+  },
+  "ml": {
+   "t": {
+    "supplier_order": {
+     "text": "പുതിയ ഓർഡർ {orderRef} ({businessName}-ൽ നിന്ന്): {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}. ഇത് നൽകാൻ കഴിയുമെങ്കിൽ \"OK\" എന്നും കഴിയില്ലെങ്കിൽ \"NO\" എന്നും മറുപടി തരൂ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_check": {
+     "text": "നേരത്തെ അയച്ച ഓർഡർ {orderRef}-നെക്കുറിച്ചുള്ള ഓർമ്മപ്പെടുത്തൽ ({businessName}-ൽ നിന്ന്): {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}. ഇത് അതേ ഓർഡറാണ്, പുതിയതല്ല. നൽകാൻ കഴിയുമെങ്കിൽ \"OK\" എന്നും കഴിയില്ലെങ്കിൽ \"NO\" എന്നും മറുപടി തരൂ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_which": {
+     "text": "{businessName}-ന്റെ ഒന്നിലധികം ഓർഡറുകൾ നിങ്ങളുടെ മറുപടിക്ക് കാത്തിരിക്കുന്നു ({refs}). ഓർഡർ സന്ദേശത്തിലെ ബട്ടൺ ഉപയോഗിക്കൂ, അല്ലെങ്കിൽ \"OK\" അല്ലെങ്കിൽ \"NO\" എന്നെഴുതി ഓർഡർ നമ്പർ ചേർക്കൂ.",
+     "needs": []
+    },
+    "supplier_unclear": {
+     "text": "നിങ്ങളുടെ സന്ദേശത്തിന് നന്ദി. {businessName}-ന്റെ ഓർഡർ {orderRef}-ന് മറുപടി നൽകാൻ \"OK\" അല്ലെങ്കിൽ \"NO\" എന്ന് എഴുതൂ, അല്ലെങ്കിൽ ഓർഡർ സന്ദേശത്തിലെ ബട്ടൺ ഉപയോഗിക്കൂ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_yes": {
+     "text": "നന്ദി. ഓർഡർ {orderRef} നിങ്ങൾ സ്ഥിരീകരിച്ചതായി രേഖപ്പെടുത്തി.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_no": {
+     "text": "നന്ദി. ഓർഡർ {orderRef} നിങ്ങൾക്ക് നൽകാൻ കഴിയില്ലെന്ന് രേഖപ്പെടുത്തി.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "card": {
+     "text": "അനുമതിക്കായി ഓർഡർ {orderRef}: {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}, {supplierName}-ൽ നിന്ന്. ഈ മാസം നിങ്ങളുടെ {budgetInr} ബജറ്റിൽ {reservedInr} മാറ്റിവച്ചിട്ടുണ്ട്, ഈ ഓർഡറിന് ശേഷം {leftInr} ബാക്കി. ബട്ടൺ അമർത്തി അനുവദിക്കൂ, അല്ലെങ്കിൽ yes {code} എന്ന് മറുപടി നൽകൂ. വേണ്ടെങ്കിൽ no {code} എന്ന് നൽകൂ, അല്ലെങ്കിൽ മറ്റേ ബട്ടൺ അമർത്തൂ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "code",
+      "unitPriceInr",
+      "totalInr",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "card_changed": {
+     "text": "ആ കാർഡിന് ശേഷം ഓർഡർ മാറി, അതിനാൽ പഴയ കാർഡ് സാധുവല്ല, ഒന്നും അയച്ചില്ല. ഇപ്പോഴത്തെ കാർഡ് ഇതാ:",
+     "needs": []
+    },
+    "card_closed": {
+     "text": "ആ കാർഡിന് ഇതിനകം മറുപടി നൽകി, അല്ലെങ്കിൽ പുതിയ കാർഡ് വന്നു, അതിനാൽ ഒന്നും ചെയ്തില്ല.",
+     "needs": []
+    },
+    "card_expired": {
+     "text": "ആ കാർഡിന്റെ സമയം കഴിഞ്ഞു, അതിനാൽ ഒന്നും അയച്ചില്ല. ഇപ്പോഴും വേണമെങ്കിൽ വീണ്ടും പറയൂ.",
+     "needs": []
+    },
+    "card_unknown": {
+     "text": "ആ കോഡുള്ള കാർഡ് എന്റെ പക്കലില്ല, അതിനാൽ ഒന്നും ചെയ്തില്ല.",
+     "needs": []
+    },
+    "order_declined": {
+     "text": "ഓർഡർ {orderRef} വേണ്ടെന്ന് വച്ചു. {supplierName}-ന് ഒന്നും അയച്ചില്ല.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "order_approved": {
+     "text": "ഓർഡർ {orderRef} അനുവദിച്ചു: {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}, {supplierName}-ൽ നിന്ന്. ഈ മാസത്തെ ബജറ്റിൽ നിന്ന് {totalInr} മാറ്റിവച്ചു, {leftInr} ബാക്കി. ഇപ്പോൾ വിതരണക്കാരന് അയയ്ക്കുന്നു.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "sent_ok": {
+     "text": "ഓർഡർ {orderRef} {supplierName}-ന് അയച്ചു. അവർ ഇതുവരെ മറുപടി തന്നിട്ടില്ല. മിണ്ടാതിരുന്നാൽ ഞാൻ വീണ്ടും ചോദിക്കും.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "sent_unknown": {
+     "text": "ഓർഡർ {orderRef} {supplierName}-ൽ എത്തിയോ എന്ന് WhatsApp ഉറപ്പിച്ചില്ല. ഞാൻ ഓർഡർ വീണ്ടും അയയ്ക്കില്ല. പകരം {supplierName}-നോട് {orderRef}-നെക്കുറിച്ച് ചോദിച്ച് അവർ പറയുന്നത് നിങ്ങളെ അറിയിക്കും.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_failed": {
+     "text": "ഓർഡർ {orderRef} {supplierName}-ന് പോയില്ല: WhatsApp നിരസിച്ചു, അതിനാൽ ഒന്നും അയച്ചില്ല. ബജറ്റ് മാറ്റിവച്ചതായി തുടരുന്നു. വീണ്ടും ശ്രമിക്കാൻ \"send {orderRef}\" എന്നും ഒഴിവാക്കാൻ \"cancel {orderRef}\" എന്നും നൽകൂ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_blocked": {
+     "text": "ഓർഡർ {orderRef} {supplierName}-ന് അയച്ചില്ല: ഒരു പരിശോധന തടഞ്ഞു, ഉദാഹരണത്തിന് അവർ ഇനി സന്ദേശം വേണ്ടെന്ന് പറഞ്ഞതിനാൽ. ഒന്നും പോയില്ല. ബജറ്റ് വിടുവിക്കാൻ \"cancel {orderRef}\" എന്ന് നൽകൂ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "owner_supplier_accepted": {
+     "text": "വിതരണക്കാരൻ {supplierName} ഓർഡർ {orderRef} സ്ഥിരീകരിച്ചു: {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}. അവർ നൽകും എന്നാണ് ഇതിനർത്ഥം, സാധനം എത്തി എന്നല്ല. സാധനം വരുമ്പോൾ \"received {orderRef}\" എന്ന് നൽകൂ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_declined": {
+     "text": "വിതരണക്കാരൻ {supplierName} ഓർഡർ {orderRef} നിരസിച്ചു: {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}. സാധനം വരില്ല, മാറ്റിവച്ച തുക ഈ മാസത്തെ ബജറ്റിലേക്ക് തിരികെ വന്നു. മറ്റൊരു വിതരണക്കാരനെ തിരഞ്ഞെടുക്കൂ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_silent": {
+     "text": "വിതരണക്കാരൻ {supplierName}-ൽ നിന്ന് ഓർഡർ {orderRef}-ന് {hours} മണിക്കൂറിന് ശേഷവും മറുപടിയില്ല: {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}. ഞാൻ വീണ്ടും ചോദിച്ചു, പുതിയ ഓർഡർ അയയ്ക്കില്ല. അവരെ വിളിക്കൂ. ഓർഡർ സ്ഥിരീകരിച്ചിട്ടില്ല.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty",
+      "hours"
+     ]
+    },
+    "owner_supplier_stopped": {
+     "text": "വിതരണക്കാരൻ {supplierName} ഇനി സന്ദേശം വേണ്ടെന്ന് പറഞ്ഞു, അതിനാൽ ഞാൻ അവർക്ക് വീണ്ടും സന്ദേശം അയയ്ക്കില്ല. അവർക്കുള്ള ഓർഡർ അയയ്ക്കാതെ കിടക്കും, ഏതെന്ന് ഞാൻ പറയാം.",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "received_full": {
+     "text": "മുഴുവൻ സാധനവും കിട്ടി എന്ന് രേഖപ്പെടുത്തി: ഓർഡർ {orderRef}, {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr}. ഇത് നിങ്ങളുടെ രേഖപ്പെടുത്തലാണ്, വിതരണക്കാരന്റേതല്ല. പണമടയ്ക്കൽ വേറെയാണ്: അടച്ചാൽ \"paid {orderRef}\" എന്ന് നൽകൂ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "received_part": {
+     "text": "രേഖപ്പെടുത്തി: ഓർഡർ {orderRef} ({itemName}) ലെ {qty}-ൽ {receivedQty} കിട്ടി. {moreQty} വരാനുണ്ട്. ബാക്കി വരുമ്പോൾ \"received {orderRef} {moreQty}\" എന്ന് നൽകൂ.",
+     "needs": [
+      "itemName",
+      "orderRef",
+      "qty",
+      "receivedQty",
+      "moreQty"
+     ]
+    },
+    "received_wrong": {
+     "text": "രേഖപ്പെടുത്തി: ഓർഡർ {orderRef} ({itemName}) ന് തെറ്റായ സാധനം വന്നു. ഇത് കിട്ടിയതായി കണക്കാക്കിയില്ല. {supplierName}-നോട് സംസാരിക്കൂ: ഞാൻ അവർക്ക് ഒന്നും അയച്ചിട്ടില്ല.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "receive_too_many": {
+     "text": "നിങ്ങൾ {saidQty} എന്ന് എഴുതി, പക്ഷേ ഓർഡർ {orderRef}-ൽ {moreQty} മാത്രമേ വരാനുള്ളൂ. ഒന്നും രേഖപ്പെടുത്തിയില്ല. യഥാർത്ഥത്തിൽ എന്താണ് വന്നതെന്ന് പറയൂ.",
+     "needs": [
+      "orderRef",
+      "moreQty",
+      "saidQty"
+     ]
+    },
+    "order_not_open": {
+     "text": "ഓർഡർ {orderRef} ഇപ്പോൾ ഇങ്ങനെ മാറ്റാനാവില്ല: അത് {stateWord}.",
+     "needs": [
+      "orderRef",
+      "stateWord"
+     ]
+    },
+    "paid_outside_noted": {
+     "text": "രേഖപ്പെടുത്തി: ഓർഡർ {orderRef}-ന്റെ പണം നിങ്ങൾ ഈ ചാറ്റിന് പുറത്ത് സ്വയം അടച്ചു. ഞാൻ ഒന്നും അടച്ചിട്ടില്ല, പരിശോധിക്കാനും കഴിയില്ല: ഇത് നിങ്ങളുടെ രേഖപ്പെടുത്തൽ മാത്രം.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_change": {
+     "text": "ഓർഡർ {orderRef} ഇതിനകം അനുവദിച്ചു, അതിനാൽ മാറ്റാനാവില്ല. തെറ്റാണെങ്കിൽ {supplierName}-നോട് നേരിട്ട് പറയൂ, എന്നിട്ട് എനിക്ക് പുതിയ അഭ്യർത്ഥന അയയ്ക്കൂ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "cancelled": {
+     "text": "ഓർഡർ {orderRef} റദ്ദാക്കി. ഒന്നും അയച്ചില്ല, അത് മാറ്റിവച്ച ബജറ്റ് തിരികെ കിട്ടി.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_cancel": {
+     "text": "ഓർഡർ {orderRef} ഇതിനകം {supplierName}-ന്റെ പക്കലാണ്, അതിനാൽ ഇവിടെ നിന്ന് റദ്ദാക്കാനാവില്ല. അവരോട് നേരിട്ട് പറയൂ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "no_such_order": {
+     "text": "എന്റെ പക്കൽ ഓർഡർ {orderRef} ഇല്ല.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "ask_line": {
+     "text": "{itemName} ഓർഡർ ചെയ്യാൻ ഒന്നിലധികം വഴികളുണ്ട്. ഏതാണ് ഉദ്ദേശിച്ചത്?",
+     "needs": [
+      "itemName"
+     ]
+    },
+    "ask_qty": {
+     "text": "{supplierName}-ൽ നിന്ന് {itemName} എത്ര {unitName} ഓർഡർ ചെയ്യണം? ഒരു സംഖ്യ നൽകൂ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName"
+     ]
+    },
+    "item_unknown": {
+     "text": "അത് നിങ്ങളുടെ പട്ടികയിലില്ല, അതിനാൽ ഒന്നും ഓർഡർ ചെയ്തില്ല. ഞാൻ ഓർഡർ ചെയ്യാവുന്നത്: {options}.",
+     "needs": []
+    },
+    "blocked_supplier": {
+     "text": "ഒന്നും ഓർഡർ ചെയ്തില്ല: {supplierName} നിങ്ങളുടെ അംഗീകൃത വിതരണക്കാരുടെ പട്ടികയിലില്ല, അല്ലെങ്കിൽ നിർത്തിവച്ചിരിക്കുന്നു. ആർക്കും ഒന്നും അയച്ചില്ല.",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "blocked_cap": {
+     "text": "ഒന്നും ഓർഡർ ചെയ്തില്ല: {qty} × {itemName} ({unitName}), ഒരു {unitName}-ന് {unitPriceInr}, ആകെ {totalInr} ഒരു ഓർഡറിന്റെ {capInr} പരിധിയേക്കാൾ കൂടുതലാണ്. കുറച്ച് ഓർഡർ ചെയ്യൂ, അല്ലെങ്കിൽ പരിധി മാറ്റാൻ നിങ്ങളുടെ ഓപ്പറേറ്ററോട് പറയൂ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "capInr",
+      "qty"
+     ]
+    },
+    "blocked_budget": {
+     "text": "ഒന്നും ഓർഡർ ചെയ്തില്ല: {totalInr} ഈ മാസത്തെ ({monthLabel}) {budgetInr} ബജറ്റിൽ ബാക്കിയുള്ള {leftInr}-നേക്കാൾ കൂടുതലാണ്.",
+     "needs": [
+      "monthLabel",
+      "totalInr",
+      "budgetInr",
+      "leftInr"
+     ]
+    },
+    "blocked_qty": {
+     "text": "ഒന്നും ഓർഡർ ചെയ്തില്ല: {saidQty} ഒരു ഓർഡറിലെ {maxQty}-നേക്കാൾ കൂടുതലാണ്, ടൈപ്പ് ചെയ്തതിലെ പിഴവാകാം. സംഖ്യ വീണ്ടും എഴുതൂ.",
+     "needs": [
+      "saidQty",
+      "maxQty"
+     ]
+    },
+    "already_open": {
+     "text": "{supplierName}-ൽ നിന്ന് {itemName}-നുള്ള ഓർഡർ {orderRef} ഇതിനകം തുറന്നിരിക്കുന്നു, അതിനാൽ മറ്റൊന്ന് ഉണ്ടാക്കിയില്ല. കാണാൻ \"status\" എന്ന് നൽകൂ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "status": {
+     "text": "തുറന്ന സ്റ്റോക്ക് ഓർഡറുകൾ:\n{lines}\nഈ മാസം ({monthLabel}) നിങ്ങളുടെ {budgetInr} ബജറ്റിൽ {reservedInr} മാറ്റിവച്ചിട്ടുണ്ട്.",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "status_empty": {
+     "text": "തുറന്ന സ്റ്റോക്ക് ഓർഡറുകളൊന്നുമില്ല. ഈ മാസം ({monthLabel}) നിങ്ങളുടെ {budgetInr} ബജറ്റിൽ {reservedInr} മാറ്റിവച്ചിട്ടുണ്ട്.",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "didnt_understand": {
+     "text": "നിങ്ങൾക്ക് എന്താണ് വേണ്ടതെന്ന് എനിക്ക് മനസ്സിലായില്ല. ഉദാഹരണത്തിന് ഇങ്ങനെ എഴുതാം: \"{example}\", \"received {orderRef}\", \"paid {orderRef}\" അല്ലെങ്കിൽ \"status\".",
+     "needs": [
+      "orderRef",
+      "example"
+     ]
+    },
+    "owner_message_held": {
+     "text": "ഓർഡർ {orderRef}-നെക്കുറിച്ചുള്ള ഒരു സന്ദേശം എന്റെ രേഖയുമായി ചേരാത്തതിനാൽ ഞാൻ തടഞ്ഞുവച്ചു. തെറ്റായ ഒന്നും അയച്ചില്ല. ഓർഡർ പരിശോധിക്കൂ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "claims": {
+     "text": "{monthLabel}-ലെ വിതരണക്കാരുടെ ക്ലെയിമുകൾ: പണം നൽകുന്നതിന് മുമ്പ് {totalInr} കുറയ്ക്കുക.\n{lines}\nഓരോ തുകയും ഓർഡറിലെ വിലയിലാണ്. കഴിഞ്ഞ മാസത്തേത് കാണാൻ \"claims last month\" എന്ന് നൽകൂ.",
+     "needs": [
+      "monthLabel",
+      "totalInr"
+     ]
+    },
+    "claims_empty": {
+     "text": "{monthLabel}-ൽ വിതരണക്കാരുടെ ക്ലെയിമുകളൊന്നുമില്ല. ഒരു ഡെലിവറിയും കുറവായോ തെറ്റായോ രേഖപ്പെടുത്തിയിട്ടില്ല.",
+     "needs": [
+      "monthLabel"
+     ]
+    }
+   },
+   "row": "{ref}: {qty} × {itemName} ({unitName}), {supplierName}-ൽ നിന്ന്, {totalInr}, {stateWord}",
+   "claimRow": "{ref}: {supplierName}, {itemName} ({unitName}), {qty}-ൽ {receivedQty} ശരിയായി എത്തി, {totalInr} കുറയ്ക്കുക",
+   "state": {
+    "awaiting": "നിങ്ങളുടെ അനുമതിക്ക് കാത്തിരിക്കുന്നു",
+    "sending": "അയയ്ക്കുന്നു",
+    "sent": "അയച്ചു, മറുപടി വന്നിട്ടില്ല",
+    "unknown": "വിതരണക്കാരനിൽ എത്തിയോ എന്ന് ഉറപ്പില്ല",
+    "accepted": "വിതരണക്കാരൻ സമ്മതിച്ചു, സാധനം എത്തിയിട്ടില്ല",
+    "part": "കുറച്ച് സാധനം എത്തി",
+    "failed": "അയച്ചില്ല (WhatsApp നിരസിച്ചു)",
+    "blocked": "അയച്ചില്ല (തടഞ്ഞു)"
+   },
+   "labels": {
+    "approve": "അനുവദിക്കൂ",
+    "decline": "വേണ്ട",
+    "supplierYes": "ശരി",
+    "supplierNo": "നൽകാൻ കഴിയില്ല",
+    "choose": "തിരഞ്ഞെടുക്കൂ"
+   },
+   "meta": [
+    {
+     "name": "stock_order_to_supplier",
+     "usedFor": "supplier_order",
+     "audience": "customer",
+     "body": "പുതിയ ഓർഡർ {ref} ({business}-ൽ നിന്ന്): {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}. ഇത് നൽകാൻ കഴിയുമെങ്കിൽ \"OK\" എന്നും കഴിയില്ലെങ്കിൽ \"NO\" എന്നും മറുപടി തരൂ.",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_order_reminder",
+     "usedFor": "supplier_check",
+     "audience": "customer",
+     "body": "നേരത്തെ അയച്ച ഓർഡർ {ref}-നെക്കുറിച്ചുള്ള ഓർമ്മപ്പെടുത്തൽ ({business}-ൽ നിന്ന്): {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}. ഇത് അതേ ഓർഡറാണ്, പുതിയതല്ല. നൽകാൻ കഴിയുമെങ്കിൽ \"OK\" എന്നും കഴിയില്ലെങ്കിൽ \"NO\" എന്നും മറുപടി തരൂ.",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_approval_card",
+     "usedFor": "card",
+     "audience": "owner",
+     "body": "അനുമതിക്കായി ഓർഡർ {ref}: {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}, {supplier}-ൽ നിന്ന്. ഈ മാസം നിങ്ങളുടെ {budget} ബജറ്റിൽ {reserved} മാറ്റിവച്ചിട്ടുണ്ട്, ഈ ഓർഡറിന് ശേഷം {left} ബാക്കി. ബട്ടൺ അമർത്തി അനുവദിക്കൂ, അല്ലെങ്കിൽ yes {code} എന്ന് മറുപടി നൽകൂ. വേണ്ടെങ്കിൽ no {code} എന്ന് നൽകൂ, അല്ലെങ്കിൽ മറ്റേ ബട്ടൺ അമർത്തൂ.",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "supplierName",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "code",
+      "code"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_confirmed",
+     "usedFor": "owner_supplier_accepted",
+     "audience": "owner",
+     "body": "വിതരണക്കാരൻ {supplier} ഓർഡർ {ref} സ്ഥിരീകരിച്ചു: {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}. അവർ നൽകും എന്നാണ് ഇതിനർത്ഥം, സാധനം എത്തി എന്നല്ല. സാധനം വരുമ്പോൾ \"received {ref}\" എന്ന് നൽകൂ.",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_declined",
+     "usedFor": "owner_supplier_declined",
+     "audience": "owner",
+     "body": "വിതരണക്കാരൻ {supplier} ഓർഡർ {ref} നിരസിച്ചു: {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}. സാധനം വരില്ല, മാറ്റിവച്ച തുക ഈ മാസത്തെ ബജറ്റിലേക്ക് തിരികെ വന്നു. മറ്റൊരു വിതരണക്കാരനെ തിരഞ്ഞെടുക്കൂ.",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_silent",
+     "usedFor": "owner_supplier_silent",
+     "audience": "owner",
+     "body": "വിതരണക്കാരൻ {supplier}-ൽ നിന്ന് ഓർഡർ {ref}-ന് {hours} മണിക്കൂറിന് ശേഷവും മറുപടിയില്ല: {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}. ഞാൻ വീണ്ടും ചോദിച്ചു, പുതിയ ഓർഡർ അയയ്ക്കില്ല. അവരെ വിളിക്കൂ. ഓർഡർ സ്ഥിരീകരിച്ചിട്ടില്ല.",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "hours",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_stopped",
+     "usedFor": "owner_supplier_stopped",
+     "audience": "owner",
+     "body": "വിതരണക്കാരൻ {supplier} ഇനി സന്ദേശം വേണ്ടെന്ന് പറഞ്ഞു, അതിനാൽ ഞാൻ അവർക്ക് വീണ്ടും സന്ദേശം അയയ്ക്കില്ല. അവർക്കുള്ള ഓർഡർ അയയ്ക്കാതെ കിടക്കും, ഏതെന്ന് ഞാൻ പറയാം.",
+     "params": [
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_card_expired",
+     "usedFor": "card_expired",
+     "audience": "owner",
+     "body": "ആ കാർഡിന്റെ സമയം കഴിഞ്ഞു, അതിനാൽ ഒന്നും അയച്ചില്ല. ഇപ്പോഴും വേണമെങ്കിൽ വീണ്ടും പറയൂ.",
+     "params": []
+    },
+    {
+     "name": "stock_owner_order_sent",
+     "usedFor": "sent_ok",
+     "audience": "owner",
+     "body": "ഓർഡർ {ref} {supplier}-ന് അയച്ചു. അവർ ഇതുവരെ മറുപടി തന്നിട്ടില്ല. മിണ്ടാതിരുന്നാൽ ഞാൻ വീണ്ടും ചോദിക്കും.",
+     "params": [
+      "orderRef",
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_order_unconfirmed",
+     "usedFor": "sent_unknown",
+     "audience": "owner",
+     "body": "ഓർഡർ {ref} {supplier}-ൽ എത്തിയോ എന്ന് WhatsApp ഉറപ്പിച്ചില്ല. ഞാൻ ഓർഡർ വീണ്ടും അയയ്ക്കില്ല. പകരം {supplier}-നോട് {ref}-നെക്കുറിച്ച് ചോദിച്ച് അവർ പറയുന്നത് നിങ്ങളെ അറിയിക്കും.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_refused",
+     "usedFor": "send_failed",
+     "audience": "owner",
+     "body": "ഓർഡർ {ref} {supplier}-ന് പോയില്ല: WhatsApp നിരസിച്ചു, അതിനാൽ ഒന്നും അയച്ചില്ല. ബജറ്റ് മാറ്റിവച്ചതായി തുടരുന്നു. വീണ്ടും ശ്രമിക്കാൻ \"send {ref}\" എന്നും ഒഴിവാക്കാൻ \"cancel {ref}\" എന്നും നൽകൂ.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_held",
+     "usedFor": "send_blocked",
+     "audience": "owner",
+     "body": "ഓർഡർ {ref} {supplier}-ന് അയച്ചില്ല: ഒരു പരിശോധന തടഞ്ഞു, ഉദാഹരണത്തിന് അവർ ഇനി സന്ദേശം വേണ്ടെന്ന് പറഞ്ഞതിനാൽ. ഒന്നും പോയില്ല. ബജറ്റ് വിടുവിക്കാൻ \"cancel {ref}\" എന്ന് നൽകൂ.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_all",
+     "usedFor": "received_full",
+     "audience": "owner",
+     "body": "മുഴുവൻ സാധനവും കിട്ടി എന്ന് രേഖപ്പെടുത്തി: ഓർഡർ {ref}, {qty} × {item} ({unit}), ഒരു {unit}-ന് {price}, ആകെ {total}. ഇത് നിങ്ങളുടെ രേഖപ്പെടുത്തലാണ്, വിതരണക്കാരന്റേതല്ല. പണമടയ്ക്കൽ വേറെയാണ്: അടച്ചാൽ \"paid {ref}\" എന്ന് നൽകൂ.",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_part",
+     "usedFor": "received_part",
+     "audience": "owner",
+     "body": "രേഖപ്പെടുത്തി: ഓർഡർ {ref} ({item}) ലെ {qty}-ൽ {receivedQty} കിട്ടി. {moreQty} വരാനുണ്ട്. ബാക്കി വരുമ്പോൾ \"received {ref} {moreQty}\" എന്ന് നൽകൂ.",
+     "params": [
+      "orderRef",
+      "itemName",
+      "qty",
+      "receivedQty",
+      "moreQty",
+      "orderRef",
+      "moreQty"
+     ]
+    }
+   ],
+   "stock": {
+    "unitRefused": "{name}-ന്റെ ഡെലിവറി എണ്ണത്തിൽ ചേർത്തില്ല: എണ്ണം {unit}-ലാണ്, ഡെലിവറി മറ്റൊരു യൂണിറ്റിലാണ്.",
+    "runningLow": "{name} കുറഞ്ഞുവരുന്നു ({n} ബാക്കി).",
+    "reorderAsk": "{name} കുറവാണ് ({n} ബാക്കി). {supplier}-ൽ നിന്ന് ഓർഡർ ചെയ്യട്ടെ?"
+   }
+  },
+  "kn": {
+   "t": {
+    "supplier_order": {
+     "text": "ಹೊಸ ಆರ್ಡರ್ {orderRef} ({businessName} ಅವರಿಂದ): {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}. ಇದನ್ನು ಪೂರೈಸಲು ಸಾಧ್ಯವಾದರೆ \"OK\" ಎಂದು, ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ \"NO\" ಎಂದು ಉತ್ತರಿಸಿ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_check": {
+     "text": "ಈ ಮೊದಲು ಕಳುಹಿಸಿದ ಆರ್ಡರ್ {orderRef} ಬಗ್ಗೆ ನೆನಪೋಲೆ ({businessName} ಅವರಿಂದ): {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}. ಇದು ಅದೇ ಆರ್ಡರ್, ಹೊಸದಲ್ಲ. ಪೂರೈಸಲು ಸಾಧ್ಯವಾದರೆ \"OK\" ಎಂದು, ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ \"NO\" ಎಂದು ಉತ್ತರಿಸಿ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "supplier_which": {
+     "text": "{businessName} ಅವರ ಹಲವು ಆರ್ಡರ್‌ಗಳು ನಿಮ್ಮ ಉತ್ತರಕ್ಕಾಗಿ ಕಾಯುತ್ತಿವೆ ({refs}). ಆರ್ಡರ್ ಸಂದೇಶದ ಬಟನ್ ಬಳಸಿ, ಅಥವಾ \"OK\" ಅಥವಾ \"NO\" ಎಂದು ಬರೆದು ಆರ್ಡರ್ ಸಂಖ್ಯೆ ಸೇರಿಸಿ.",
+     "needs": []
+    },
+    "supplier_unclear": {
+     "text": "ನಿಮ್ಮ ಸಂದೇಶಕ್ಕೆ ಧನ್ಯವಾದ. {businessName} ಅವರ ಆರ್ಡರ್ {orderRef} ಗೆ ಉತ್ತರಿಸಲು \"OK\" ಅಥವಾ \"NO\" ಎಂದು ಬರೆಯಿರಿ, ಅಥವಾ ಆರ್ಡರ್ ಸಂದೇಶದ ಬಟನ್ ಬಳಸಿ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_yes": {
+     "text": "ಧನ್ಯವಾದ. ಆರ್ಡರ್ {orderRef} ಅನ್ನು ನೀವು ಖಚಿತಪಡಿಸಿದ್ದೀರಿ ಎಂದು ದಾಖಲಿಸಲಾಗಿದೆ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "supplier_thanks_no": {
+     "text": "ಧನ್ಯವಾದ. ಆರ್ಡರ್ {orderRef} ಅನ್ನು ನೀವು ಪೂರೈಸಲಾಗದು ಎಂದು ದಾಖಲಿಸಲಾಗಿದೆ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "card": {
+     "text": "ಒಪ್ಪಿಗೆಗಾಗಿ ಆರ್ಡರ್ {orderRef}: {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}, {supplierName} ಅವರಿಂದ. ಈ ತಿಂಗಳು ನಿಮ್ಮ {budgetInr} ಬಜೆಟ್‌ನಲ್ಲಿ {reservedInr} ಮೀಸಲಿಡಲಾಗಿದೆ, ಈ ಆರ್ಡರ್ ನಂತರ {leftInr} ಉಳಿಯುತ್ತದೆ. ಬಟನ್ ಒತ್ತಿ ಒಪ್ಪಿ, ಅಥವಾ yes {code} ಎಂದು ಉತ್ತರಿಸಿ. ಬೇಡವಾದರೆ no {code} ಎಂದು ಉತ್ತರಿಸಿ, ಅಥವಾ ಇನ್ನೊಂದು ಬಟನ್ ಒತ್ತಿ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "code",
+      "unitPriceInr",
+      "totalInr",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "card_changed": {
+     "text": "ಆ ಕಾರ್ಡ್ ನಂತರ ಆರ್ಡರ್ ಬದಲಾಗಿದೆ, ಹಾಗಾಗಿ ಹಳೆಯ ಕಾರ್ಡ್ ಮಾನ್ಯವಲ್ಲ ಮತ್ತು ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಈಗಿನ ಕಾರ್ಡ್ ಇಲ್ಲಿದೆ:",
+     "needs": []
+    },
+    "card_closed": {
+     "text": "ಆ ಕಾರ್ಡ್‌ಗೆ ಈಗಾಗಲೇ ಉತ್ತರಿಸಲಾಗಿದೆ ಅಥವಾ ಹೊಸ ಕಾರ್ಡ್ ಬಂದಿದೆ, ಹಾಗಾಗಿ ಏನೂ ಮಾಡಿಲ್ಲ.",
+     "needs": []
+    },
+    "card_expired": {
+     "text": "ಆ ಕಾರ್ಡ್‌ನ ಸಮಯ ಮುಗಿದಿದೆ, ಹಾಗಾಗಿ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಈಗಲೂ ಬೇಕಿದ್ದರೆ ಮತ್ತೆ ಹೇಳಿ.",
+     "needs": []
+    },
+    "card_unknown": {
+     "text": "ಆ ಕೋಡ್‌ನ ಕಾರ್ಡ್ ನನ್ನ ಬಳಿ ಇಲ್ಲ, ಹಾಗಾಗಿ ಏನೂ ಮಾಡಿಲ್ಲ.",
+     "needs": []
+    },
+    "order_declined": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಬೇಡವೆಂದು ಹೇಳಲಾಗಿದೆ. {supplierName} ಅವರಿಗೆ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "order_approved": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಒಪ್ಪಲಾಗಿದೆ: {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}, {supplierName} ಅವರಿಂದ. ಈ ತಿಂಗಳ ಬಜೆಟ್‌ನಿಂದ {totalInr} ಮೀಸಲಿಡಲಾಗಿದೆ, {leftInr} ಉಳಿದಿದೆ. ಈಗ ಪೂರೈಕೆದಾರರಿಗೆ ಕಳುಹಿಸುತ್ತಿದ್ದೇನೆ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "leftInr",
+      "qty"
+     ]
+    },
+    "sent_ok": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಅನ್ನು {supplierName} ಅವರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಅವರು ಇನ್ನೂ ಉತ್ತರಿಸಿಲ್ಲ. ಮೌನವಾಗಿದ್ದರೆ ನಾನು ಮತ್ತೆ ಕೇಳುತ್ತೇನೆ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "sent_unknown": {
+     "text": "ಆರ್ಡರ್ {orderRef} {supplierName} ಅವರಿಗೆ ತಲುಪಿತೇ ಎಂದು WhatsApp ಖಚಿತಪಡಿಸಲಿಲ್ಲ. ನಾನು ಆರ್ಡರ್ ಅನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಬದಲಿಗೆ {supplierName} ಅವರನ್ನು {orderRef} ಬಗ್ಗೆ ಕೇಳಿ, ಅವರು ಹೇಳಿದ್ದನ್ನು ನಿಮಗೆ ತಿಳಿಸುತ್ತೇನೆ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_failed": {
+     "text": "ಆರ್ಡರ್ {orderRef} {supplierName} ಅವರಿಗೆ ಹೋಗಲಿಲ್ಲ: WhatsApp ನಿರಾಕರಿಸಿತು, ಹಾಗಾಗಿ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಬಜೆಟ್ ಮೀಸಲಾಗಿಯೇ ಇದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು \"send {orderRef}\" ಎಂದು, ಬಿಡಲು \"cancel {orderRef}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "send_blocked": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಅನ್ನು {supplierName} ಅವರಿಗೆ ಕಳುಹಿಸಲಿಲ್ಲ: ಒಂದು ಪರಿಶೀಲನೆ ತಡೆಯಿತು, ಉದಾಹರಣೆಗೆ ಅವರು ಇನ್ನು ಸಂದೇಶ ಬೇಡ ಎಂದಿದ್ದರೆ. ಏನೂ ಹೋಗಿಲ್ಲ. ಬಜೆಟ್ ಬಿಡುಗಡೆ ಮಾಡಲು \"cancel {orderRef}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "owner_supplier_accepted": {
+     "text": "ಪೂರೈಕೆದಾರ {supplierName} ಆರ್ಡರ್ {orderRef} ಖಚಿತಪಡಿಸಿದ್ದಾರೆ: {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}. ಅವರು ಪೂರೈಸುತ್ತಾರೆ ಎಂದರ್ಥ, ಸರಕು ಬಂದಿದೆ ಎಂದಲ್ಲ. ಬಂದಾಗ \"received {orderRef}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_declined": {
+     "text": "ಪೂರೈಕೆದಾರ {supplierName} ಆರ್ಡರ್ {orderRef} ಅನ್ನು ನಿರಾಕರಿಸಿದ್ದಾರೆ: {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}. ಸರಕು ಬರುವುದಿಲ್ಲ, ಮೀಸಲಿಟ್ಟ ಹಣ ಈ ತಿಂಗಳ ಬಜೆಟ್‌ಗೆ ಮರಳಿದೆ. ದಯವಿಟ್ಟು ಬೇರೆ ಪೂರೈಕೆದಾರರನ್ನು ಆರಿಸಿ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "owner_supplier_silent": {
+     "text": "ಪೂರೈಕೆದಾರ {supplierName} ಅವರಿಂದ ಆರ್ಡರ್ {orderRef} ಗೆ {hours} ಗಂಟೆಗಳ ನಂತರವೂ ಉತ್ತರ ಬಂದಿಲ್ಲ: {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}. ನಾನು ಮತ್ತೆ ಕೇಳಿದ್ದೇನೆ ಮತ್ತು ಹೊಸ ಆರ್ಡರ್ ಕಳುಹಿಸುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಕರೆ ಮಾಡಿ. ಆರ್ಡರ್ ಖಚಿತವಾಗಿಲ್ಲ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty",
+      "hours"
+     ]
+    },
+    "owner_supplier_stopped": {
+     "text": "ಪೂರೈಕೆದಾರ {supplierName} ಇನ್ನು ಸಂದೇಶ ಬೇಡ ಎಂದಿದ್ದಾರೆ, ಹಾಗಾಗಿ ನಾನು ಅವರಿಗೆ ಮತ್ತೆ ಸಂದೇಶ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಅವರಿಗಾಗಿ ಕಾಯುತ್ತಿರುವ ಆರ್ಡರ್ ಕಳುಹಿಸಲ್ಪಡದೆ ಉಳಿಯುತ್ತದೆ, ಯಾವುದೆಂದು ತಿಳಿಸುತ್ತೇನೆ.",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "received_full": {
+     "text": "ಪೂರ್ತಿ ಸರಕು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {orderRef}, {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr}. ಇದು ನಿಮ್ಮ ದಾಖಲೆ, ಪೂರೈಕೆದಾರರದ್ದಲ್ಲ. ಪಾವತಿ ಬೇರೆ ವಿಷಯ: ಪಾವತಿಸಿದಾಗ \"paid {orderRef}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "orderRef",
+      "unitPriceInr",
+      "totalInr",
+      "qty"
+     ]
+    },
+    "received_part": {
+     "text": "ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {orderRef} ({itemName}) ನ {qty} ರಲ್ಲಿ {receivedQty} ಬಂದಿದೆ. {moreQty} ಬರಬೇಕಿದೆ. ಉಳಿದದ್ದು ಬಂದಾಗ \"received {orderRef} {moreQty}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "itemName",
+      "orderRef",
+      "qty",
+      "receivedQty",
+      "moreQty"
+     ]
+    },
+    "received_wrong": {
+     "text": "ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {orderRef} ({itemName}) ಗೆ ತಪ್ಪು ಸರಕು ಬಂದಿದೆ. ಅದನ್ನು ಬಂದಿದೆ ಎಂದು ಎಣಿಸಿಲ್ಲ. ದಯವಿಟ್ಟು {supplierName} ಅವರೊಂದಿಗೆ ಮಾತನಾಡಿ: ನಾನು ಅವರಿಗೆ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "receive_too_many": {
+     "text": "ನೀವು {saidQty} ಎಂದು ಬರೆದಿದ್ದೀರಿ, ಆದರೆ ಆರ್ಡರ್ {orderRef} ನ {moreQty} ಮಾತ್ರ ಬರಬೇಕಿದೆ. ಏನೂ ದಾಖಲಿಸಿಲ್ಲ. ನಿಜವಾಗಿ ಏನು ಬಂತು ಎಂದು ತಿಳಿಸಿ.",
+     "needs": [
+      "orderRef",
+      "moreQty",
+      "saidQty"
+     ]
+    },
+    "order_not_open": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಅನ್ನು ಈಗ ಹಾಗೆ ಬದಲಿಸಲಾಗದು: ಅದು {stateWord}.",
+     "needs": [
+      "orderRef",
+      "stateWord"
+     ]
+    },
+    "paid_outside_noted": {
+     "text": "ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {orderRef} ಗೆ ನೀವೇ ಈ ಚಾಟ್‌ನ ಹೊರಗೆ ಪಾವತಿಸಿದ್ದೀರಿ. ನಾನು ಏನನ್ನೂ ಪಾವತಿಸಿಲ್ಲ ಮತ್ತು ಪರಿಶೀಲಿಸಲೂ ಆಗದು: ಇದು ನಿಮ್ಮ ದಾಖಲೆ ಮಾತ್ರ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_change": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಈಗಾಗಲೇ ಒಪ್ಪಲಾಗಿದೆ, ಹಾಗಾಗಿ ಬದಲಿಸಲಾಗದು. ತಪ್ಪಿದ್ದರೆ {supplierName} ಅವರಿಗೆ ನೇರವಾಗಿ ಹೇಳಿ, ನಂತರ ನನಗೆ ಹೊಸ ವಿನಂತಿ ಕಳುಹಿಸಿ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "cancelled": {
+     "text": "ಆರ್ಡರ್ {orderRef} ರದ್ದಾಗಿದೆ. ಏನೂ ಕಳುಹಿಸಿಲ್ಲ, ಅದು ಮೀಸಲಿಟ್ಟ ಬಜೆಟ್ ಬಿಡುಗಡೆಯಾಗಿದೆ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "cannot_cancel": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಈಗಾಗಲೇ {supplierName} ಅವರ ಬಳಿ ಇದೆ, ಹಾಗಾಗಿ ಇಲ್ಲಿಂದ ರದ್ದುಮಾಡಲಾಗದು. ದಯವಿಟ್ಟು ಅವರಿಗೆ ನೀವೇ ತಿಳಿಸಿ.",
+     "needs": [
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    "no_such_order": {
+     "text": "ನನ್ನ ಬಳಿ ಆರ್ಡರ್ {orderRef} ಇಲ್ಲ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "ask_line": {
+     "text": "{itemName} ಅನ್ನು ಆರ್ಡರ್ ಮಾಡಲು ಒಂದಕ್ಕಿಂತ ಹೆಚ್ಚು ಮಾರ್ಗಗಳಿವೆ. ನಿಮ್ಮ ಅರ್ಥ ಯಾವುದು?",
+     "needs": [
+      "itemName"
+     ]
+    },
+    "ask_qty": {
+     "text": "{supplierName} ಅವರಿಂದ {itemName} ನ ಎಷ್ಟು {unitName} ಆರ್ಡರ್ ಮಾಡಲಿ? ಒಂದು ಸಂಖ್ಯೆ ಬರೆಯಿರಿ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "unitName"
+     ]
+    },
+    "item_unknown": {
+     "text": "ಅದು ನಿಮ್ಮ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ, ಹಾಗಾಗಿ ಏನೂ ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ. ನಾನು ಆರ್ಡರ್ ಮಾಡಬಲ್ಲದ್ದು: {options}.",
+     "needs": []
+    },
+    "blocked_supplier": {
+     "text": "ಏನೂ ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ: {supplierName} ನಿಮ್ಮ ಒಪ್ಪಿದ ಪೂರೈಕೆದಾರರ ಪಟ್ಟಿಯಲ್ಲಿ ಇಲ್ಲ, ಅಥವಾ ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಯಾರಿಗೂ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ.",
+     "needs": [
+      "supplierName"
+     ]
+    },
+    "blocked_cap": {
+     "text": "ಏನೂ ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ: {qty} × {itemName} ({unitName}), ಒಂದು {unitName}ಗೆ {unitPriceInr}, ಒಟ್ಟು {totalInr} ಒಂದು ಆರ್ಡರ್‌ನ {capInr} ಮಿತಿಗಿಂತ ಹೆಚ್ಚು. ಕಡಿಮೆ ಆರ್ಡರ್ ಮಾಡಿ, ಅಥವಾ ಮಿತಿ ಬದಲಿಸಲು ನಿಮ್ಮ ಆಪರೇಟರ್‌ಗೆ ಹೇಳಿ.",
+     "needs": [
+      "itemName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "capInr",
+      "qty"
+     ]
+    },
+    "blocked_budget": {
+     "text": "ಏನೂ ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ: {totalInr} ಈ ತಿಂಗಳ ({monthLabel}) {budgetInr} ಬಜೆಟ್‌ನಲ್ಲಿ ಉಳಿದಿರುವ {leftInr} ಗಿಂತ ಹೆಚ್ಚು.",
+     "needs": [
+      "monthLabel",
+      "totalInr",
+      "budgetInr",
+      "leftInr"
+     ]
+    },
+    "blocked_qty": {
+     "text": "ಏನೂ ಆರ್ಡರ್ ಮಾಡಿಲ್ಲ: {saidQty} ಒಂದು ಆರ್ಡರ್‌ನ {maxQty} ಕ್ಕಿಂತ ಹೆಚ್ಚು, ಇದು ಟೈಪಿಂಗ್ ತಪ್ಪಿನಂತೆ ಕಾಣುತ್ತದೆ. ದಯವಿಟ್ಟು ಸಂಖ್ಯೆಯನ್ನು ಮತ್ತೆ ಬರೆಯಿರಿ.",
+     "needs": [
+      "saidQty",
+      "maxQty"
+     ]
+    },
+    "already_open": {
+     "text": "{supplierName} ಅವರಿಂದ {itemName} ಗಾಗಿ ಆರ್ಡರ್ {orderRef} ಈಗಾಗಲೇ ತೆರೆದಿದೆ, ಹಾಗಾಗಿ ಇನ್ನೊಂದನ್ನು ಮಾಡಿಲ್ಲ. ನೋಡಲು \"status\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "supplierName",
+      "itemName",
+      "orderRef"
+     ]
+    },
+    "status": {
+     "text": "ತೆರೆದ ಸ್ಟಾಕ್ ಆರ್ಡರ್‌ಗಳು:\n{lines}\nಈ ತಿಂಗಳು ({monthLabel}) ನಿಮ್ಮ {budgetInr} ಬಜೆಟ್‌ನಲ್ಲಿ {reservedInr} ಮೀಸಲಿಡಲಾಗಿದೆ.",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "status_empty": {
+     "text": "ತೆರೆದ ಸ್ಟಾಕ್ ಆರ್ಡರ್‌ಗಳಿಲ್ಲ. ಈ ತಿಂಗಳು ({monthLabel}) ನಿಮ್ಮ {budgetInr} ಬಜೆಟ್‌ನಲ್ಲಿ {reservedInr} ಮೀಸಲಿಡಲಾಗಿದೆ.",
+     "needs": [
+      "monthLabel",
+      "budgetInr",
+      "reservedInr"
+     ]
+    },
+    "didnt_understand": {
+     "text": "ನಿಮಗೆ ಏನು ಬೇಕೆಂದು ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ. ಉದಾಹರಣೆಗೆ ಹೀಗೆ ಬರೆಯಬಹುದು: \"{example}\", \"received {orderRef}\", \"paid {orderRef}\" ಅಥವಾ \"status\".",
+     "needs": [
+      "orderRef",
+      "example"
+     ]
+    },
+    "owner_message_held": {
+     "text": "ಆರ್ಡರ್ {orderRef} ಬಗ್ಗೆ ಒಂದು ಸಂದೇಶ ನನ್ನ ದಾಖಲೆಗೆ ಹೊಂದದ ಕಾರಣ ತಡೆಹಿಡಿದಿದ್ದೇನೆ. ತಪ್ಪಾದದ್ದು ಏನೂ ಹೋಗಿಲ್ಲ. ದಯವಿಟ್ಟು ಆರ್ಡರ್ ನೋಡಿ.",
+     "needs": [
+      "orderRef"
+     ]
+    },
+    "claims": {
+     "text": "{monthLabel} ರ ಪೂರೈಕೆದಾರರ ಕ್ಲೇಮ್‌ಗಳು: ಹಣ ಕೊಡುವ ಮೊದಲು {totalInr} ಕಡಿತಗೊಳಿಸಿ.\n{lines}\nಪ್ರತಿ ಮೊತ್ತವೂ ಆರ್ಡರ್‌ನಲ್ಲಿರುವ ಬೆಲೆಯಲ್ಲಿದೆ. ಕಳೆದ ತಿಂಗಳದ್ದಕ್ಕೆ \"claims last month\" ಎಂದು ಬರೆಯಿರಿ.",
+     "needs": [
+      "monthLabel",
+      "totalInr"
+     ]
+    },
+    "claims_empty": {
+     "text": "{monthLabel} ರಲ್ಲಿ ಪೂರೈಕೆದಾರರ ಕ್ಲೇಮ್‌ಗಳಿಲ್ಲ. ಯಾವುದೇ ಡೆಲಿವರಿಯನ್ನು ಕಡಿಮೆ ಅಥವಾ ತಪ್ಪು ಎಂದು ಗುರುತಿಸಿಲ್ಲ.",
+     "needs": [
+      "monthLabel"
+     ]
+    }
+   },
+   "row": "{ref}: {qty} × {itemName} ({unitName}), {supplierName} ಅವರಿಂದ, {totalInr}, {stateWord}",
+   "claimRow": "{ref}: {supplierName}, {itemName} ({unitName}), {qty} ರಲ್ಲಿ {receivedQty} ಸರಿಯಾಗಿ ಬಂದಿವೆ, {totalInr} ಕಡಿತಗೊಳಿಸಿ",
+   "state": {
+    "awaiting": "ನಿಮ್ಮ ಒಪ್ಪಿಗೆಗೆ ಕಾಯುತ್ತಿದೆ",
+    "sending": "ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ",
+    "sent": "ಕಳುಹಿಸಲಾಗಿದೆ, ಉತ್ತರ ಬಂದಿಲ್ಲ",
+    "unknown": "ಪೂರೈಕೆದಾರರಿಗೆ ತಲುಪಿತೇ ಎಂದು ಖಚಿತವಿಲ್ಲ",
+    "accepted": "ಪೂರೈಕೆದಾರರು ಒಪ್ಪಿದ್ದಾರೆ, ಸರಕು ಇನ್ನೂ ಬಂದಿಲ್ಲ",
+    "part": "ಸ್ವಲ್ಪ ಸರಕು ಬಂದಿದೆ",
+    "failed": "ಕಳುಹಿಸಲಿಲ್ಲ (WhatsApp ನಿರಾಕರಿಸಿತು)",
+    "blocked": "ಕಳುಹಿಸಲಿಲ್ಲ (ತಡೆಹಿಡಿಯಲಾಗಿದೆ)"
+   },
+   "labels": {
+    "approve": "ಒಪ್ಪಿ",
+    "decline": "ಬೇಡ",
+    "supplierYes": "ಸರಿ",
+    "supplierNo": "ಪೂರೈಸಲಾಗದು",
+    "choose": "ಆರಿಸಿ"
+   },
+   "meta": [
+    {
+     "name": "stock_order_to_supplier",
+     "usedFor": "supplier_order",
+     "audience": "customer",
+     "body": "ಹೊಸ ಆರ್ಡರ್ {ref} ({business} ಅವರಿಂದ): {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}. ಇದನ್ನು ಪೂರೈಸಲು ಸಾಧ್ಯವಾದರೆ \"OK\" ಎಂದು, ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ \"NO\" ಎಂದು ಉತ್ತರಿಸಿ.",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_order_reminder",
+     "usedFor": "supplier_check",
+     "audience": "customer",
+     "body": "ಈ ಮೊದಲು ಕಳುಹಿಸಿದ ಆರ್ಡರ್ {ref} ಬಗ್ಗೆ ನೆನಪೋಲೆ ({business} ಅವರಿಂದ): {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}. ಇದು ಅದೇ ಆರ್ಡರ್, ಹೊಸದಲ್ಲ. ಪೂರೈಸಲು ಸಾಧ್ಯವಾದರೆ \"OK\" ಎಂದು, ಸಾಧ್ಯವಿಲ್ಲದಿದ್ದರೆ \"NO\" ಎಂದು ಉತ್ತರಿಸಿ.",
+     "params": [
+      "orderRef",
+      "businessName",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_approval_card",
+     "usedFor": "card",
+     "audience": "owner",
+     "body": "ಒಪ್ಪಿಗೆಗಾಗಿ ಆರ್ಡರ್ {ref}: {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}, {supplier} ಅವರಿಂದ. ಈ ತಿಂಗಳು ನಿಮ್ಮ {budget} ಬಜೆಟ್‌ನಲ್ಲಿ {reserved} ಮೀಸಲಿಡಲಾಗಿದೆ, ಈ ಆರ್ಡರ್ ನಂತರ {left} ಉಳಿಯುತ್ತದೆ. ಬಟನ್ ಒತ್ತಿ ಒಪ್ಪಿ, ಅಥವಾ yes {code} ಎಂದು ಉತ್ತರಿಸಿ. ಬೇಡವಾದರೆ no {code} ಎಂದು ಉತ್ತರಿಸಿ, ಅಥವಾ ಇನ್ನೊಂದು ಬಟನ್ ಒತ್ತಿ.",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "supplierName",
+      "budgetInr",
+      "reservedInr",
+      "leftInr",
+      "code",
+      "code"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_confirmed",
+     "usedFor": "owner_supplier_accepted",
+     "audience": "owner",
+     "body": "ಪೂರೈಕೆದಾರ {supplier} ಆರ್ಡರ್ {ref} ಖಚಿತಪಡಿಸಿದ್ದಾರೆ: {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}. ಅವರು ಪೂರೈಸುತ್ತಾರೆ ಎಂದರ್ಥ, ಸರಕು ಬಂದಿದೆ ಎಂದಲ್ಲ. ಬಂದಾಗ \"received {ref}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_declined",
+     "usedFor": "owner_supplier_declined",
+     "audience": "owner",
+     "body": "ಪೂರೈಕೆದಾರ {supplier} ಆರ್ಡರ್ {ref} ಅನ್ನು ನಿರಾಕರಿಸಿದ್ದಾರೆ: {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}. ಸರಕು ಬರುವುದಿಲ್ಲ, ಮೀಸಲಿಟ್ಟ ಹಣ ಈ ತಿಂಗಳ ಬಜೆಟ್‌ಗೆ ಮರಳಿದೆ. ದಯವಿಟ್ಟು ಬೇರೆ ಪೂರೈಕೆದಾರರನ್ನು ಆರಿಸಿ.",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_silent",
+     "usedFor": "owner_supplier_silent",
+     "audience": "owner",
+     "body": "ಪೂರೈಕೆದಾರ {supplier} ಅವರಿಂದ ಆರ್ಡರ್ {ref} ಗೆ {hours} ಗಂಟೆಗಳ ನಂತರವೂ ಉತ್ತರ ಬಂದಿಲ್ಲ: {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}. ನಾನು ಮತ್ತೆ ಕೇಳಿದ್ದೇನೆ ಮತ್ತು ಹೊಸ ಆರ್ಡರ್ ಕಳುಹಿಸುವುದಿಲ್ಲ. ದಯವಿಟ್ಟು ಅವರಿಗೆ ಕರೆ ಮಾಡಿ. ಆರ್ಡರ್ ಖಚಿತವಾಗಿಲ್ಲ.",
+     "params": [
+      "supplierName",
+      "orderRef",
+      "hours",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr"
+     ]
+    },
+    {
+     "name": "stock_owner_supplier_stopped",
+     "usedFor": "owner_supplier_stopped",
+     "audience": "owner",
+     "body": "ಪೂರೈಕೆದಾರ {supplier} ಇನ್ನು ಸಂದೇಶ ಬೇಡ ಎಂದಿದ್ದಾರೆ, ಹಾಗಾಗಿ ನಾನು ಅವರಿಗೆ ಮತ್ತೆ ಸಂದೇಶ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಅವರಿಗಾಗಿ ಕಾಯುತ್ತಿರುವ ಆರ್ಡರ್ ಕಳುಹಿಸಲ್ಪಡದೆ ಉಳಿಯುತ್ತದೆ, ಯಾವುದೆಂದು ತಿಳಿಸುತ್ತೇನೆ.",
+     "params": [
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_card_expired",
+     "usedFor": "card_expired",
+     "audience": "owner",
+     "body": "ಆ ಕಾರ್ಡ್‌ನ ಸಮಯ ಮುಗಿದಿದೆ, ಹಾಗಾಗಿ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಈಗಲೂ ಬೇಕಿದ್ದರೆ ಮತ್ತೆ ಹೇಳಿ.",
+     "params": []
+    },
+    {
+     "name": "stock_owner_order_sent",
+     "usedFor": "sent_ok",
+     "audience": "owner",
+     "body": "ಆರ್ಡರ್ {ref} ಅನ್ನು {supplier} ಅವರಿಗೆ ಕಳುಹಿಸಲಾಗಿದೆ. ಅವರು ಇನ್ನೂ ಉತ್ತರಿಸಿಲ್ಲ. ಮೌನವಾಗಿದ್ದರೆ ನಾನು ಮತ್ತೆ ಕೇಳುತ್ತೇನೆ.",
+     "params": [
+      "orderRef",
+      "supplierName"
+     ]
+    },
+    {
+     "name": "stock_owner_order_unconfirmed",
+     "usedFor": "sent_unknown",
+     "audience": "owner",
+     "body": "ಆರ್ಡರ್ {ref} {supplier} ಅವರಿಗೆ ತಲುಪಿತೇ ಎಂದು WhatsApp ಖಚಿತಪಡಿಸಲಿಲ್ಲ. ನಾನು ಆರ್ಡರ್ ಅನ್ನು ಮತ್ತೆ ಕಳುಹಿಸುವುದಿಲ್ಲ. ಬದಲಿಗೆ {supplier} ಅವರನ್ನು {ref} ಬಗ್ಗೆ ಕೇಳಿ, ಅವರು ಹೇಳಿದ್ದನ್ನು ನಿಮಗೆ ತಿಳಿಸುತ್ತೇನೆ.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_refused",
+     "usedFor": "send_failed",
+     "audience": "owner",
+     "body": "ಆರ್ಡರ್ {ref} {supplier} ಅವರಿಗೆ ಹೋಗಲಿಲ್ಲ: WhatsApp ನಿರಾಕರಿಸಿತು, ಹಾಗಾಗಿ ಏನೂ ಕಳುಹಿಸಿಲ್ಲ. ಬಜೆಟ್ ಮೀಸಲಾಗಿಯೇ ಇದೆ. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು \"send {ref}\" ಎಂದು, ಬಿಡಲು \"cancel {ref}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_order_held",
+     "usedFor": "send_blocked",
+     "audience": "owner",
+     "body": "ಆರ್ಡರ್ {ref} ಅನ್ನು {supplier} ಅವರಿಗೆ ಕಳುಹಿಸಲಿಲ್ಲ: ಒಂದು ಪರಿಶೀಲನೆ ತಡೆಯಿತು, ಉದಾಹರಣೆಗೆ ಅವರು ಇನ್ನು ಸಂದೇಶ ಬೇಡ ಎಂದಿದ್ದರೆ. ಏನೂ ಹೋಗಿಲ್ಲ. ಬಜೆಟ್ ಬಿಡುಗಡೆ ಮಾಡಲು \"cancel {ref}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "params": [
+      "orderRef",
+      "supplierName",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_all",
+     "usedFor": "received_full",
+     "audience": "owner",
+     "body": "ಪೂರ್ತಿ ಸರಕು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {ref}, {qty} × {item} ({unit}), ಒಂದು {unit}ಗೆ {price}, ಒಟ್ಟು {total}. ಇದು ನಿಮ್ಮ ದಾಖಲೆ, ಪೂರೈಕೆದಾರರದ್ದಲ್ಲ. ಪಾವತಿ ಬೇರೆ ವಿಷಯ: ಪಾವತಿಸಿದಾಗ \"paid {ref}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "params": [
+      "orderRef",
+      "qty",
+      "itemName",
+      "unitName",
+      "unitName",
+      "unitPriceInr",
+      "totalInr",
+      "orderRef"
+     ]
+    },
+    {
+     "name": "stock_owner_received_part",
+     "usedFor": "received_part",
+     "audience": "owner",
+     "body": "ದಾಖಲಿಸಲಾಗಿದೆ: ಆರ್ಡರ್ {ref} ({item}) ನ {qty} ರಲ್ಲಿ {receivedQty} ಬಂದಿದೆ. {moreQty} ಬರಬೇಕಿದೆ. ಉಳಿದದ್ದು ಬಂದಾಗ \"received {ref} {moreQty}\" ಎಂದು ಬರೆಯಿರಿ.",
+     "params": [
+      "orderRef",
+      "itemName",
+      "qty",
+      "receivedQty",
+      "moreQty",
+      "orderRef",
+      "moreQty"
+     ]
+    }
+   ],
+   "stock": {
+    "unitRefused": "{name} ಡೆಲಿವರಿಯನ್ನು ಎಣಿಕೆಗೆ ಸೇರಿಸಲಿಲ್ಲ: ಎಣಿಕೆ {unit}ನಲ್ಲಿದೆ, ಡೆಲಿವರಿ ಬೇರೆ ಘಟಕದಲ್ಲಿದೆ.",
+    "runningLow": "{name} ಕಡಿಮೆಯಾಗುತ್ತಿದೆ ({n} ಉಳಿದಿದೆ).",
+    "reorderAsk": "{name} ಕಡಿಮೆ ಇದೆ ({n} ಉಳಿದಿದೆ). {supplier} ಅವರಿಂದ ಆರ್ಡರ್ ಮಾಡಲೇ?"
+   }
+  }
+ },
+ "reading": {
+  "words": {
+   "cancel": "(?<![\\p{L}\\p{M}\\p{N}])(?:cancel karo|റദ്ദാക്കൂ|ರದ್ದುಮಾಡಿ|cancel|റദ്ദ്|ರದ್ದು|रद्द)(?![\\p{L}\\p{M}\\p{N}])",
+   "paid": "(?<![\\p{L}\\p{M}\\p{N}])(?:paise de diye|payment done|paid outside|പണം കൊടുത്തു|पैसे दे दिए|ಪಾವತಿಸಿದೆ|ಹಣ ಕೊಟ್ಟೆ|bhugtan|i paid|भुगतान|അടച്ചു|paid)(?![\\p{L}\\p{M}\\p{N}])",
+   "wrong": "(?<![\\p{L}\\p{M}\\p{N}])(?:wrong item|തെറ്റായ|ghalat|തെറ്റ്|wrong|galat|ತಪ್ಪು|ग़लत|गलत)(?![\\p{L}\\p{M}\\p{N}])",
+   "receive": "(?<![\\p{L}\\p{M}\\p{N}])(?:delivered|पहुँच गया|received|mil gaya|ಸಿಕ್ಕಿತು|receive|arrived|aa gaya|मिल गया|കിട്ടി|ಬಂದಿದೆ|आ गया|kitti|kitti|വന്നു|mila|aaya|ಬಂತು)(?![\\p{L}\\p{M}\\p{N}])",
+   "send": "(?<![\\p{L}\\p{M}\\p{N}])(?:send again|try again|फिर भेजो|അയയ്ക്കൂ|ಕಳುಹಿಸಿ|resend|bhejo|send)(?![\\p{L}\\p{M}\\p{N}])",
+   "change": "(?<![\\p{L}\\p{M}\\p{N}])(?:make it|change|update|മാറ്റൂ|ಬದಲಿಸಿ|badlo|बदलो)(?![\\p{L}\\p{M}\\p{N}])",
+   "claims": "(?<![\\p{L}\\p{M}\\p{N}])(?:supplier claims|ക്ലെയിമുകൾ|ക്ലെയിം|claims|ಕ್ಲೇಮ್|ಕ್ಲೈಮ್|claim|क्लेम|दावा|दावे)(?![\\p{L}\\p{M}\\p{N}])",
+   "lastMonth": "(?<![\\p{L}\\p{M}\\p{N}])(?:previous month|കഴിഞ്ഞ മാസത്തെ|pichle mahine|pichla mahina|पिछले महीने|पिछला महीना|കഴിഞ്ഞ മാസം|ಕಳೆದ ತಿಂಗಳು|last month|ಕಳೆದ ತಿಂಗಳ)(?![\\p{L}\\p{M}\\p{N}])",
+   "status": "(?<![\\p{L}\\p{M}\\p{N}])(?:what is open|open orders|what's open|pending|status|orders|budget|स्थिति|സ്ഥിതി|ബജറ്റ്|ಸ್ಥಿತಿ|ಬಜೆಟ್|बजट)(?![\\p{L}\\p{M}\\p{N}])",
+   "low": "(?<![\\p{L}\\p{M}\\p{N}])(?:ಮುಗಿಯುತ್ತಿದೆ|running out|running low|finished|തീരാറായി|ಮುಗಿದಿದೆ|ran out|തീർന്നു|ending|out of|khatam|short|khatm|ख़त्म|कम है|खत्म|low)(?![\\p{L}\\p{M}\\p{N}])",
+   "order": "(?<![\\p{L}\\p{M}\\p{N}])(?:reorder|send me|mangwao|mangao|मंगवाओ|ആവശ്യം|ಆರ್ಡರ್|order|मंगाओ|ऑर्डर|चाहिए|need|want|ഓർഡർ|വേണം|ಬೇಕು|buy|get)(?![\\p{L}\\p{M}\\p{N}])"
+  },
+  "englishNumbers": {
+   "one": 1,
+   "two": 2,
+   "three": 3,
+   "four": 4,
+   "five": 5,
+   "six": 6,
+   "seven": 7,
+   "eight": 8,
+   "nine": 9,
+   "ten": 10,
+   "twelve": 12,
+   "fifteen": 15,
+   "twenty": 20
+  }
+ }
+}

@@ -1,0 +1,148 @@
+/* The panel's own additions to the demo's style (green and white, readable on a phone). The demo's page.css is read first, not copied. */
+body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+.topbar { background: var(--card); border-bottom: 1px solid var(--line); }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 10px; padding-bottom: 10px; }
+.brand { font-weight: 800; color: var(--green-dark); text-decoration: none; font-size: 20px; letter-spacing: .01em; }
+.who { color: var(--muted); font-size: 14px; text-align: right; overflow-wrap: anywhere; }
+.langs { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; padding: 8px 0 0; }
+.langs a { padding: 6px 12px; min-height: 36px; border: 1.5px solid var(--line); border-radius: 18px; color: var(--green-dark); text-decoration: none; font-size: 15px; }
+.langs a[aria-current="true"] { background: var(--green-tint); border-color: var(--green); font-weight: 700; }
+h1 { font-size: 24px; margin: 20px 0 8px; line-height: 1.25; }
+h2 { font-size: 18px; margin: 22px 0 8px; color: var(--green-dark); }
+p { margin: 6px 0; }
+a.btn, button.btn { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; min-height: 48px; padding: 10px 16px; border-radius: 10px; border: 1.5px solid var(--green); background: var(--card); color: var(--green-dark); font-weight: 600; }
+a.btn.primary, button.btn.primary { background: var(--green); color: #fff; }
+button.btn.danger, a.btn.danger { border-color: var(--bad); color: var(--bad); }
+button.btn.danger.primary { background: var(--bad); color: #fff; }
+.tab { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.cards { display: grid; gap: 10px; margin: 12px 0; }
+.shopcard { display: block; background: var(--card); border: 1px solid var(--line); border-left: 8px solid var(--line); border-radius: var(--radius); padding: 12px 14px; color: var(--ink); text-decoration: none; }
+.shopcard.live { border-left-color: var(--green); } .shopcard.attention, .shopcard.stopping { border-left-color: var(--amber-line); } .shopcard.stopped { border-left-color: var(--bad); }
+.shopcard .name { font-size: 20px; font-weight: 700; overflow-wrap: anywhere; }
+.shopcard .meta { color: var(--muted); font-size: 15px; margin-top: 2px; }
+.state { display: inline-block; padding: 3px 12px; border-radius: 14px; font-weight: 700; background: var(--green-tint); color: var(--green-dark); }
+.state.attention, .state.stopping { background: var(--amber-bg); color: var(--amber-ink); } .state.stopped { background: #fbe0e0; color: var(--bad); } .state.unknown, .state.setting-up, .state.waiting { background: #eef1ef; color: var(--muted); }
+.big { font-size: 22px; line-height: 1.35; }
+.notice { background: var(--green-tint); border: 1.5px solid var(--green); border-radius: var(--radius); padding: 10px 14px; margin: 12px 0; }
+.note { color: var(--muted); font-size: 15px; }
+.steps { display: flex; gap: 6px; margin: 8px 0; padding: 0; list-style: none; }
+.steps li { flex: 1; height: 8px; border-radius: 4px; background: var(--line); } .steps li.done { background: var(--green); } .steps li.now { background: var(--green-dark); }
+.linklist { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
+.linklist a { display: block; padding: 12px 14px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); color: var(--green-dark); text-decoration: none; font-weight: 600; }
+table.cost { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); }
+table.cost td { padding: 10px 12px; border-top: 1px solid var(--line); vertical-align: top; }
+table.cost tr:first-child td { border-top: 0; }
+table.cost td.n { text-align: right; white-space: nowrap; font-weight: 700; }
+table.cost small { display: block; color: var(--muted); font-weight: 400; }
+table.cost tr.total td { background: var(--green-tint); font-weight: 700; }
+.checks { list-style: none; padding: 0; display: grid; gap: 8px; }
+.checks li { display: grid; grid-template-columns: 30px 1fr; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
+.checks .mark { font-weight: 700; text-align: center; color: var(--green); } .checks li.bad { border-color: var(--amber-line); background: #fffaf0; } .checks li.bad .mark { color: var(--warn); } .checks li.wait .mark { color: var(--muted); }
+.field input[type=checkbox], .field input[type=radio] { width: 20px; height: 20px; min-height: 0; }
+.field textarea { width: 100%; min-height: 110px; padding: 8px 12px; border: 1.5px solid var(--line); border-radius: 10px; font: 14px/1.4 ui-monospace, Menlo, monospace; }
+.help { color: var(--muted); font-size: 14px; margin: 3px 0 0; }
+.guide { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px 10px 34px; margin: 8px 0; }
+.guide li { margin: 4px 0; }
+code.addr { display: block; padding: 10px 12px; background: var(--green-tint); border-radius: 8px; overflow-wrap: anywhere; user-select: all; font-size: 16px; }
+details.what { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 14px; margin: 14px 0; }
+details.what summary { cursor: pointer; padding: 10px 0; font-weight: 600; color: var(--green-dark); }
+details.what pre { overflow-x: auto; font-size: 13px; background: var(--bg); padding: 8px; border-radius: 8px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.draft { color: var(--muted); font-size: 13px; text-align: center; padding: 14px 0 6px; }
+.inline { display: inline; }
+
+/* ---- The phone pass (plan item 14b, 11 Nov): a 360-390 px screen, no sideways scrolling, forms that read and type well, focus that shows. ----
+   The panel's CSP lets in only this nonce'd stylesheet, so an inline style="" never applied: these classes replace the five there were. */
+.tabform { padding: 0; } .tabform button.tab { width: 100%; }
+.btn.wide, a.btn.wide, button.btn.wide { width: 100%; }
+.mt { margin-top: 12px; }
+/* Long words (a shop's id, a key's public half, a web address, a Malayalam compound) wrap instead of pushing the page sideways. */
+main { overflow-wrap: anywhere; }
+main :is(h1, h2, p, li, td, th, dd, label, legend, small) { overflow-wrap: anywhere; min-width: 0; }
+.checks li > *, .plain li > *, .cards > * { min-width: 0; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; max-width: 100%; }
+img, svg, video, iframe, table { max-width: 100%; }
+/* Every table fits the width; a cell's words wrap. */
+main table { width: 100%; border-collapse: collapse; }
+/* The confirm page's table of limits (four columns): fixed columns, so it cannot be wider than the screen. The cost tables keep their own two columns. */
+main table:not(.cost) { table-layout: fixed; }
+main table:not(.cost) th, main table:not(.cost) td { padding: 8px 6px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+/* 16 px in every field, or a phone zooms the page when a field is touched. */
+.field textarea, .field input, .field select { font-size: 16px; max-width: 100%; }
+a.btn, button.btn { white-space: normal; text-align: center; line-height: 1.25; }
+/* Choices (radio buttons and the confirm box) as large touch targets, with their help under them. */
+fieldset.field { border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 12px 10px; background: var(--card); margin: 12px 0; min-width: 0; }
+fieldset.field legend { font-size: 14px; color: var(--muted); padding: 0 4px; }
+label.choice { display: grid; grid-template-columns: 24px 1fr; gap: 10px; align-items: start; padding: 10px 2px; min-height: 44px; border-top: 1px solid var(--line); }
+fieldset.field label.choice:first-of-type { border-top: 0; }
+label.choice input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--green); }
+label.choice small { display: block; color: var(--muted); font-size: 14px; font-weight: 400; margin-top: 2px; }
+.notice.warn { background: var(--amber-bg); border-color: var(--amber-line); color: var(--amber-ink); }
+code.addr.secret { font-size: 15px; letter-spacing: .02em; }
+section.step { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 4px; }
+/* Focus: the base outline everywhere, and inside the fixed tab bar (where an outline outside would be cut off), an inset ring. */
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, summary:focus-visible { outline: 3px solid #2b8a5f; outline-offset: 2px; }
+.tabbar .tab:focus-visible { outline-offset: -4px; }
+.tab[aria-current="page"] { color: var(--green-dark); border-top-color: var(--green); background: var(--green-tint); }
+@media (max-width: 420px) {
+  /* Up to six tabs share a phone's width: smaller words that may wrap to two lines, never wider than the screen. */
+  .tab { font-size: 13px; line-height: 1.15; padding: 4px 2px; min-width: 0; overflow-wrap: anywhere; }
+  .topbar .wrap { flex-wrap: wrap; }
+  h1 { font-size: 21px; }
+  .big { font-size: 19px; }
+  /* Two fields side by side are too narrow for a long label in Malayalam or Kannada: one under the other. */
+  .row { grid-template-columns: 1fr; }
+  .shopcard .name { font-size: 18px; }
+  table.cost td { padding: 8px; }
+}
+
+/* ---- Item 11i: the Character step and the shop page's character (views-character.ts). Pictures are DiceBear's own, shown as drawn: no filter, no frame on
+   the art. A picked choice has a thick ring AND a "Picked" word (never colour alone); every choice is at least 44 px to tap; rows wrap at 360-390 px. ---- */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+form.character fieldset.field { padding-bottom: 12px; }
+.styles, .strip, .swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+button.pick { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; min-width: 44px; min-height: 44px; padding: 4px; background: var(--card); border: 1.5px solid var(--line); border-radius: 12px; color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+button.pick img { display: block; border-radius: 10px; }
+button.pick[aria-pressed="true"] { border: 3px solid var(--green-dark); padding: 2.5px; background: var(--green-tint); }
+button.pick:focus-visible { outline: 3px solid var(--green-dark); outline-offset: 2px; }
+.strip button.pick img { width: 72px; height: 72px; }
+.styles button.pick img { width: 56px; height: 56px; }
+button.swatch .auto { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; height: 36px; padding: 0 6px; border-radius: 18px; border: 1px dashed var(--line); font-size: 13px; }
+.picked { font-size: 12px; font-weight: 700; color: var(--green-dark); }
+ul.moods { list-style: none; padding: 0; margin: 8px 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+ul.moods li { display: flex; flex-direction: column; align-items: center; gap: 4px; text-align: center; font-size: 14px; }
+ul.moods img { width: 100%; max-width: 96px; height: auto; border-radius: 12px; }
+/* item 11h: the owner's recovery card, printed: the codes large and spaced, in a typewriter face so 5 and S, 8 and B are told apart */
+.codes{font:1.4rem/2 ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em}
+
+/* batch 3: the setup QR page's "wait until this turns green": both words share one place, and after 15 s (the deployer's pass plus a margin) the bar turns green and the other word shows; no script */
+.ready{display:grid;margin:0 0 8px;padding:12px 16px;border-radius:12px;background:#f5d98a;color:#3a2a00;font-weight:700;animation:ready-green 0s 15s forwards}
+.ready span{grid-area:1/1}
+.ready-wait{animation:ready-hide 0s 15s forwards}
+.ready-go{visibility:hidden;animation:ready-show 0s 15s forwards}
+@keyframes ready-green{to{background:#bfe8cd;color:#0b3a1c}}
+@keyframes ready-hide{to{visibility:hidden}}
+@keyframes ready-show{to{visibility:visible}}
+/* the owner's part of the recovery card is one boxed block, so it prints and cuts out as the card */
+.owner-card{border:2px solid #10231a;border-radius:12px;padding:12px 16px;margin:12px 0;break-inside:avoid}
+
+/* Classic 5-step onboarding wizard & scrollable terms box (zero JS, strict CSP). */
+.wizard-steps { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 10px 0 14px; }
+.wizard-steps li { flex: 1 1 70px; text-align: center; padding: 6px 8px; border-radius: 8px; border: 1.5px solid var(--line); background: var(--card); color: var(--muted); font-size: 13px; font-weight: 600; }
+.wizard-steps li.done { background: var(--green-tint); border-color: var(--green); color: var(--green-dark); }
+.wizard-steps li.now { background: var(--green); border-color: var(--green-dark); color: #fff; font-weight: 700; }
+.terms-box { max-height: 360px; overflow-y: auto; border: 1.5px solid var(--line); border-radius: var(--radius); background: var(--card); padding: 14px 16px; margin: 12px 0; font-size: 15px; line-height: 1.5; }
+.terms-box h2 { font-size: 18px; margin: 14px 0 6px; color: var(--green-dark); }
+.terms-box h2:first-child { margin-top: 0; }
+.terms-box h3 { font-size: 16px; margin: 12px 0 4px; color: var(--ink); }
+.terms-box ul { padding-left: 20px; margin: 6px 0; }
+.terms-box hr { border: 0; border-top: 1px solid var(--line); margin: 16px 0; }
+.terms-summary h2 { margin-top: 0; }
+.activation-banner { border-width: 2px; padding: 14px 16px; }
+.activation-banner.live { background: var(--green-tint); border-color: var(--green); }
+.activation-banner.waiting, .activation-banner.attention { background: var(--amber-bg); border-color: var(--amber-line); color: var(--amber-ink); }
+.activation-banner.stopped { background: #fbe0e0; border-color: var(--bad); color: var(--bad); }
+
+/* Hosted-mode /login: keep the passphrase sign-in out of Local Operators' way while staying one tap away for server admins. */
+details.staff-login { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 10px; }
+details.staff-login summary { cursor: pointer; color: var(--muted); font-size: 14px; padding: 6px 0; }
+details.staff-login[open] .staff-login-body { margin-top: 10px; }

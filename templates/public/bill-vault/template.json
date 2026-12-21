@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "id": "bill-vault",
+  "setup": "builder",
+  "accounts": ["whatsapp"],
+  "settingsExample": "settings/sharma-family.example.json",
+  "runtime": "go",
+  "program": "vault"
+}

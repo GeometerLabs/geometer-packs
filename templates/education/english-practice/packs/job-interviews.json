@@ -1,0 +1,122 @@
+{
+  "id": "job-interviews",
+  "version": "1.0.0",
+  "title": "Job Interviews",
+  "goal": "Answer common job interview questions clearly and briefly",
+  "updatedDate": "2026-12-01",
+  "lessons": [
+    {
+      "lessonNumber": 1,
+      "title": "Self-introduction and strengths",
+      "prompts": [
+        {
+          "index": 1,
+          "type": "mcq",
+          "scenario": {
+            "en": "Opening answer to 'Tell me about yourself'",
+            "hi": "'Tell me about yourself' का संक्षिप्त परिचय देना",
+            "kn": "'Tell me about yourself' ಪ್ರಶ್ನೆಗೆ ಪರಿಚಯ ನೀಡುವುದು",
+            "ml": "'Tell me about yourself' എന്ന ചോദ്യത്തിന് മറുപടി നൽകുന്നത്"
+          },
+          "question": "Which opening is clearest?",
+          "options": [
+            { "id": "A", "text": { "en": "I am Kiran, a B.Com graduate with two years of billing and tally experience.", "hi": "I am Kiran, a B.Com graduate with two years of billing and tally experience.", "kn": "I am Kiran, a B.Com graduate with two years of billing and tally experience.", "ml": "I am Kiran, a B.Com graduate with two years of billing and tally experience." } },
+            { "id": "B", "text": { "en": "Myself Kiran from my native village.", "hi": "Myself Kiran from my native village.", "kn": "Myself Kiran from my native village.", "ml": "Myself Kiran from my native village." } },
+            { "id": "C", "text": { "en": "Everything is written in my CV only.", "hi": "Everything is written in my CV only.", "kn": "Everything is written in my CV only.", "ml": "Everything is written in my CV only." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Say 'I am [Name]' (not 'Myself') and state your key skill or experience.",
+            "hi": "'Myself' के बजाय 'I am [Name]' कहें और अपना मुख्य अनुभव बताएँ।",
+            "kn": "'Myself' ಬದಲಿಗೆ 'I am [Name]' ಎಂದು ಹೇಳಿ ನಿಮ್ಮ ಅನುಭವ ತಿಳಿಸಿ.",
+            "ml": "'Myself' എന്ന് പറയാതെ 'I am [Name]' എന്ന് തുടങ്ങി നിങ്ങളുടെ അനുഭവം പറയുക."
+          }
+        },
+        {
+          "index": 2,
+          "type": "mcq",
+          "scenario": {
+            "en": "Explaining why you left your previous job",
+            "hi": "पिछली नौकरी छोड़ने का कारण बताना",
+            "kn": "ಹಿಂದಿನ ಕೆಲಸ ಬಿಟ್ಟ ಕಾರಣವನ್ನು ವಿವರಿಸುವುದು",
+            "ml": "മുൻ ജോലി വിട്ടതിന്റെ കാരണം പറയുന്നത്"
+          },
+          "question": "Which answer stays calm and constructive?",
+          "options": [
+            { "id": "A", "text": { "en": "I learned billing there and now I am looking for a role with more customer coordination.", "hi": "I learned billing there and now I am looking for a role with more customer coordination.", "kn": "I learned billing there and now I am looking for a role with more customer coordination.", "ml": "I learned billing there and now I am looking for a role with more customer coordination." } },
+            { "id": "B", "text": { "en": "My old manager was terrible.", "hi": "My old manager was terrible.", "kn": "My old manager was terrible.", "ml": "My old manager was terrible." } },
+            { "id": "C", "text": { "en": "I just got bored.", "hi": "I just got bored.", "kn": "I just got bored.", "ml": "I just got bored." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Focus on what you learned and what you want to contribute next.",
+            "hi": "जो सीखा और आगे क्या योगदान देना चाहते हैं, उस पर ध्यान दें।",
+            "kn": "ನೀವು ಕಲಿತದ್ದು ಮತ್ತು ಮುಂದೆ ನೀಡಲು ಬಯಸುವ ಕೊಡುಗೆಯ ಬಗ್ಗೆ ಹೇಳಿ.",
+            "ml": "പഠിച്ച കാര്യങ്ങളിലും അടുത്തതായി ചെയ്യാൻ ആഗ്രഹിക്കുന്നതിലും ശ്രദ്ധ കേന്ദ്രീകരിക്കുക."
+          }
+        },
+        {
+          "index": 3,
+          "type": "mcq",
+          "scenario": {
+            "en": "When you did not hear an interview question clearly",
+            "hi": "जब इंटरव्यू का सवाल साफ़ सुनाई न दे",
+            "kn": "ಸಂದರ್ಶನದ ಪ್ರಶ್ನೆ ಸ್ಪಷ್ಟವಾಗಿ ಕೇಳಿಸದಿದ್ದಾಗ",
+            "ml": "അഭിമുഖത്തിലെ ചോദ്യം വ്യക്തമായി കേൾക്കാത്തപ്പോൾ"
+          },
+          "question": "What is the best thing to say?",
+          "options": [
+            { "id": "A", "text": { "en": "Excuse me, could you please repeat the question?", "hi": "Excuse me, could you please repeat the question?", "kn": "Excuse me, could you please repeat the question?", "ml": "Excuse me, could you please repeat the question?" } },
+            { "id": "B", "text": { "en": "What? Speak loud.", "hi": "What? Speak loud.", "kn": "What? Speak loud.", "ml": "What? Speak loud." } },
+            { "id": "C", "text": { "en": "Say nothing and guess.", "hi": "Say nothing and guess.", "kn": "Say nothing and guess.", "ml": "Say nothing and guess." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Asking politely to repeat shows care and avoids answering the wrong question.",
+            "hi": "विनम्रता से दोबारा पूछना ध्यान और स्पष्टता दिखाता है।",
+            "kn": "ವಿನಮ್ರವಾಗಿ ಮತ್ತೆ ಕೇಳುವುದು ಸರಿಯಾದ ಉತ್ತರ ನೀಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+            "ml": "മാന്യമായി വീണ്ടും ചോദിക്കുന്നത് തെറ്റായ ഉത്തരം ഒഴിവാക്കാൻ സഹായിക്കും."
+          }
+        },
+        {
+          "index": 4,
+          "type": "mcq",
+          "scenario": {
+            "en": "Ending the interview when asked 'Do you have any questions?'",
+            "hi": "इंटरव्यू के अंत में सवाल पूछना",
+            "kn": "ಸಂದರ್ಶನದ ಕೊನೆಯಲ್ಲಿ ಪ್ರಶ್ನೆ ಕೇಳುವುದು",
+            "ml": "അഭിമുഖത്തിന്റെ അവസാനം ചോദ്യം ചോദിക്കുന്നത്"
+          },
+          "question": "Which question is useful and respectful?",
+          "options": [
+            { "id": "A", "text": { "en": "What would a typical first week look like in this role?", "hi": "What would a typical first week look like in this role?", "kn": "What would a typical first week look like in this role?", "ml": "What would a typical first week look like in this role?" } },
+            { "id": "B", "text": { "en": "How many holidays can I take next month?", "hi": "How many holidays can I take next month?", "kn": "How many holidays can I take next month?", "ml": "How many holidays can I take next month?" } },
+            { "id": "C", "text": { "en": "No nothing.", "hi": "No nothing.", "kn": "No nothing.", "ml": "No nothing." } }
+          ],
+          "correctOption": "A",
+          "explanation": {
+            "en": "Asking about day-to-day duties shows practical interest in the job.",
+            "hi": "दैनिक काम के बारे में पूछना पद के प्रति आपकी गंभीर रुचि दिखाता है।",
+            "kn": "ದೈನಂದಿನ ಜವಾಬ್ದಾರಿಗಳ ಬಗ್ಗೆ ಕೇಳುವುದು ಕೆಲಸದಲ್ಲಿನ ಆಸಕ್ತಿಯನ್ನು ತೋರಿಸುತ್ತದೆ.",
+            "ml": "ദൈനംദിന ജോലികളെക്കുറിച്ച് ചോദിക്കുന്നത് ജോലിയിലുള്ള താൽപ്പര്യം കാണിക്കുന്നു."
+          }
+        },
+        {
+          "index": 5,
+          "type": "rewrite",
+          "scenario": {
+            "en": "Describing a strength with a real example",
+            "hi": "उदाहरण के साथ अपनी खूबी बताना",
+            "kn": "ಉದಾಹರಣೆಯೊಂದಿಗೆ ನಿಮ್ಮ ಶಕ್ತಿಯನ್ನು ವಿವರಿಸುವುದು",
+            "ml": "ഉദാഹരണത്തോടെ നിങ്ങളുടെ കഴിവ് പറയുന്നത്"
+          },
+          "question": "Rewrite this in one clear sentence:",
+          "rewritePrompt": "Turn 'I am very hardworking person give me chance' into a specific strength.",
+          "sampleDraft": "I am very hardworking person give me chance",
+          "cleanVersion": "I keep daily billing records accurately and finish reconciliations on time.",
+          "rule": "Replace broad claims like 'very hardworking' with one concrete work habit."
+        }
+      ]
+    }
+  ]
+}

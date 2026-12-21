@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-letter-checklist",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Official letter & document checklist desk (W3.2 / T24): curated dated checklists for bank KYC, utility meter transfers, ration card updates, and scholarship income certificates, pre-visit missing-document checks before travel, verbatim English + local-language printable letter drafts, single due-date token follow-up reminders, and immediate auto-wipe of uploaded document photos. Runs on Go (go/cmd/desk) with zero Node dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts"
+  }
+}

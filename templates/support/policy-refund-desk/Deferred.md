@@ -1,0 +1,14 @@
+# Deferred: what Policy-and-refund desk does not build yet
+
+9 December 2026. These items are intentionally left out of the initial W1.2 slice, with concrete triggers for when to build each.
+
+| Item | Why it is deferred | Trigger to build |
+| --- | --- | --- |
+| **Live Stripe / Razorpay / Chargebee native adapters** | Companies vary widely in billing stacks; today `HTTPBillingClient` targets a clean JSON/OpenAPI contract (paired with `agents/companies/` Guard) so builders can front any billing API with a thin adapter or proxy. | First pilot company asks for a turn-key Stripe or Razorpay connector without writing a small shim. |
+| **Slack / Teams / email reviewer approval inbox** | Approval decisions work cleanly over HTTP (`POST /approve`) and `geo-guard` admin APIs; chat UIs add OAuth/signing surface area. | First support team with >10 daily exception holds asks for one-click Slack approval cards. |
+| **Helpdesk ticket ingestion webhooks (Zendesk / Freshdesk / Intercom)** | Pilot teams can feed tickets from existing helpdesk automations or CSV/script callers into `POST /evaluate`. | Second pilot team asks for direct Zendesk/Freshdesk macro integration. |
+| **Multi-currency FX conversion** | Today `Evaluate` enforces strict currency equality (`order.currency == request.currency == policy.currency`) to prevent silent rounding or FX drift. | A cross-border SaaS team requests refunding USD invoices in INR or EUR with pinned settlement rates. |
+| **Partial split refund + credit workflows** | `allow_split_refund_and_credit` is stored per policy (default `false`), but split-cap arithmetic across mixed refund + credit amounts is not exposed in the default Guard spec. | A D2C brand explicitly requires partial card refund + partial goodwill store credit on the same ticket. |
+| **Deploy bundle / panel wizard registration** | W1.2 is builder-setup (`setup: "builder"`) paired with `agents/companies/`; panel wizard integration waits until Wave 1 storefront wiring runs across all Wave 1 templates. | Wave 1 bundle & panel integration pass (`agents/bundle/panel/templates.ts`). |
+| **Real `geo-guard` binary integration test in CI** | `geo-guard` is licensed separately and not checked into the public repository; `scripts/guard-spec.ts` generates schema-1 specs matching `companies/examples/refunds-api/spec.json`. | Running in an environment with `GEO_GUARD_BIN` installed (same pattern as `companies/test/end-to-end.test.ts`). |
+| **Replay: helpdesk export presets and column renames** | `refund-desk replay` reads one plain CSV layout (11 December 2026). The owner decided to wait for the first client file (decision 70). Zendesk, Freshdesk, Razorpay and Stripe exports each name columns differently; we have no real client export yet to build a preset from. | First client export that does not match the layout. Build the preset from that real header row, like `fees invoices-csv --columns`. |

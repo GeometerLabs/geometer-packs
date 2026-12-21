@@ -1,0 +1,12 @@
+{
+  "name": "geometer-pathway-policy-refund-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Policy-and-refund desk for small SaaS and D2C support teams: versioned refund policies pinned by ticket date, upstream billing prior-action checks, refund-or-credit mutual exclusion, call-bound reviewer approvals, lost-acknowledgement reconciliation holds, and verifiable reviewer dossiers. Runs on the compiled Go binary (go/cmd/refund-desk) and pairs with agents/companies/ OpenAPI-to-Guard. Zero npm dependencies.",
+  "scripts": {
+    "test": "node --test test/",
+    "hand-check": "node scripts/hand-check.ts",
+    "guard-spec": "node scripts/guard-spec.ts --settings settings/acme-saas.example.json --tenant acme-saas --reviewed-by builder"
+  }
+}

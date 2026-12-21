@@ -1,0 +1,19 @@
+{
+  "name": "Town Everyday English Desk",
+  "mode": "english",
+  "languages": ["en", "hi", "kn", "ml"],
+  "timezone": "Asia/Kolkata",
+  "offlineOnly": true,
+  "packsDir": "../packs",
+  "dailyBudget": {
+    "maxMessagesPerDay": 25,
+    "maxTokensPerDay": 1200,
+    "maxRewriteTokensPerDay": 120
+  },
+  "english": {
+    "dailyNudgeHour": 9,
+    "defaultPackId": "workplace-emails",
+    "adultFirst": true,
+    "requireParentConsentUnderAge": 18
+  }
+}

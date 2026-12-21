@@ -1,0 +1,128 @@
+{
+  "id": "ncert-class9-motion",
+  "kind": "ncert",
+  "title": "Motion: Distance, Displacement and Velocity",
+  "topicKeywords": ["motion", "velocity", "displacement", "speed", "acceleration", "गति"],
+  "gradeMin": 6,
+  "gradeMax": 12,
+  "sourceRef": "NCERT Science Class 9 Open Textbook, Chapter 7: Motion",
+  "revisionDate": "2026-04-01",
+  "license": "NCERT Open Educational Resource",
+  "summary": "Distance is the total path covered, Displacement is the shortest straight-line change in position with direction, Speed is distance per unit time, and Velocity is displacement per unit time.",
+  "keyTerms": [
+    {
+      "term": "Distance",
+      "simpleMeaning": {
+        "en": "Total path length travelled by an object",
+        "hi": "वस्तु द्वारा तय किए गए पूरे रास्ते की लंबाई",
+        "kn": "ವಸ್ತುವು ಕ್ರಮಿಸಿದ ಒಟ್ಟು ದಾರಿಯ ಉದ್ದ",
+        "ml": "ഒരു വസ്തു സഞ്ചരിച്ച ആകെ പാതയുടെ നീളം"
+      }
+    },
+    {
+      "term": "Displacement",
+      "simpleMeaning": {
+        "en": "Shortest straight-line distance from start to finish with direction",
+        "hi": "शुरुआत से अंत तक की सबसे छोटी सीधी दूरी (दिशा सहित)",
+        "kn": "ಪ್ರಾರಂಭದಿಂದ ಕೊನೆಯವರೆಗಿನ ದಿಕ್ಕಿನೊಂದಿಗೆ ಇರುವ ಅತಿ ಕಡಿಮೆ ನೇರ ದೂರ",
+        "ml": "ആരംഭത്തിൽ നിന്ന് അവസാനത്തിലേക്കുള്ള ദിശയോടുകൂടിയ ഏറ്റവും കുറഞ്ഞ നേർരേഖാ ദൂരം"
+      }
+    },
+    {
+      "term": "Velocity",
+      "simpleMeaning": {
+        "en": "Speed of an object in a given direction",
+        "hi": "किसी निश्चित दिशा में वस्तु की गति",
+        "kn": "ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿ ವಸ್ತುವಿನ ವೇಗ",
+        "ml": "ഒരു നിശ്ചിത ദിശയിലുള്ള വസ്തുവിന്റെ വേഗത"
+      }
+    }
+  ],
+  "explanations": {
+    "en": {
+      "5-7": "Distance is the full road you walk. Displacement is the straight line from where you started to where you stopped. Velocity tells both how fast you move and which direction you go.",
+      "8-10": "Distance is a scalar (total path length), while Displacement is a vector (shortest straight line from initial to final position). Speed equals distance divided by time, whereas Velocity is displacement per unit time and includes direction.",
+      "11-12": "In kinematics, Distance is path-dependent and non-negative, while Displacement is the change in position vector. Average Velocity equals net Displacement divided by elapsed time."
+    },
+    "hi": {
+      "5-7": "आप जितना पूरा रास्ता चलते हैं वह Distance है। शुरुआत से अंत की सीधी दूरी Displacement है। Velocity बताती है कि आप कितनी तेज और किस दिशा में चल रहे हैं।",
+      "8-10": "Distance तय किए गए पूरे पथ की लंबाई है, जबकि Displacement प्रारंभिक और अंतिम स्थान के बीच की सबसे छोटी सीधी दूरी (दिशा सहित) है। निश्चित दिशा में चाल को Velocity कहते हैं।",
+      "11-12": "Distance पथ पर निर्भर अदिश राशि है और Displacement स्थिति सदिश का परिवर्तन है। समय के साथ Displacement की दर को Velocity कहते हैं।"
+    },
+    "kn": {
+      "5-7": "ನೀವು ನಡೆದ ಒಟ್ಟು ದಾರಿ Distance. ಪ್ರಾರಂಭದಿಂದ ಕೊನೆಗೆ ಇರುವ ನೇರ ರೇಖೆ Displacement. ವೇಗ ಮತ್ತು ದಿಕ್ಕು ಎರಡನ್ನೂ Velocity ತಿಳಿಸುತ್ತದೆ.",
+      "8-10": "Distance ಎಂದರೆ ಕ್ರಮಿಸಿದ ಒಟ್ಟು ದಾರಿಯ ಉದ್ದ. Displacement ಎಂದರೆ ಪ್ರಾರಂಭ ಮತ್ತು ಅಂತಿಮ ಸ್ಥಾನದ ನಡುವಿನ ಅತಿ ಕಡಿಮೆ ನೇರ ದೂರ. ನಿರ್ದಿಷ್ಟ ದಿಕ್ಕಿನಲ್ಲಿನ ವೇಗವೇ Velocity.",
+      "11-12": "Distance ಪಥ-ಆಧಾರಿತ ಅದಿಶ ರಾಶಿ; Displacement ಸ್ಥಾನ ಸದಿಶದ ಬದಲಾವಣೆ. ಪ್ರತಿ ಏಕಮಾನ ಸಮಯದಲ್ಲಿನ Displacement ಅನ್ನು Velocity ಎನ್ನುತ್ತಾರೆ."
+    },
+    "ml": {
+      "5-7": "നിങ്ങൾ നടന്ന ആകെ വഴി Distance ആണ്. തുടക്കത്തിൽ നിന്ന് ഒടുക്കത്തിലേക്കുള്ള നേർവര Displacement ആണ്. വേഗതയും ദിശയും ഒരുമിച്ച് പറയുന്നതാണ് Velocity.",
+      "8-10": "Distance എന്നത് സഞ്ചരിച്ച ആകെ പാതയുടെ നീളമാണ്. Displacement എന്നത് ആരംഭവും അവസാനവും തമ്മിലുള്ള ഏറ്റവും കുറഞ്ഞ നേർരേഖാ ദൂരമാണ്. നിശ്ചിത ദിശയിലുള്ള വേഗതയാണ് Velocity.",
+      "11-12": "Distance പാതയെ ആശ്രയിക്കുന്ന അദിശ അളവാണ്; Displacement സ്ഥാനസദിശത്തിലെ മാറ്റമാണ്. സമയത്തിനനുസരിച്ചുള്ള Displacement മാറ്റനിരക്കാണ് Velocity."
+    }
+  },
+  "checkQuestions": [
+    {
+      "index": 1,
+      "prompt": {
+        "en": "If you walk 100 m east and return 100 m west to your starting point, what is your Displacement?",
+        "hi": "यदि आप 100 मीटर पूर्व चलकर 100 मीटर पश्चिम वापस शुरुआती बिंदु पर लौट आते हैं, तो Displacement कितना होगा?",
+        "kn": "ನೀವು 100 ಮೀ ಪೂರ್ವಕ್ಕೆ ನಡೆದು 100 ಮೀ ಪಶ್ಚಿಮಕ್ಕೆ ಆರಂಭದ ಸ್ಥಳಕ್ಕೆ ಮರಳಿದರೆ, Displacement ಎಷ್ಟು?",
+        "ml": "നിങ്ങൾ 100 മീറ്റർ കിഴക്കോട്ട് നടന്ന് 100 മീറ്റർ പടിഞ്ഞാറോട്ട് തുടക്കത്തിലേക്ക് മടങ്ങിയാൽ Displacement എത്രയാണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "0 m", "hi": "0 m", "kn": "0 m", "ml": "0 m" } },
+        { "id": "B", "text": { "en": "200 m", "hi": "200 m", "kn": "200 m", "ml": "200 m" } },
+        { "id": "C", "text": { "en": "100 m", "hi": "100 m", "kn": "100 m", "ml": "100 m" } }
+      ],
+      "correctOption": "A",
+      "explanation": {
+        "en": "Because the initial and final positions are the same, Displacement is 0 m (even though Distance is 200 m).",
+        "hi": "शुरुआती और अंतिम स्थान एक ही होने के कारण Displacement 0 मीटर है (जबकि Distance 200 मीटर है)।",
+        "kn": "ಪ್ರಾರಂಭ ಮತ್ತು ಅಂತಿಮ ಸ್ಥಾನ ಒಂದೇ ಆಗಿರುವುದರಿಂದ Displacement 0 ಮೀ ಆಗುತ್ತದೆ.",
+        "ml": "ആരംഭവും അവസാനവും ഒരേ സ്ഥാനമായതിനാൽ Displacement 0 മീറ്റർ ആണ്."
+      }
+    },
+    {
+      "index": 2,
+      "prompt": {
+        "en": "What extra information does Velocity include compared to Speed?",
+        "hi": "Speed की तुलना में Velocity में कौन सी अतिरिक्त जानकारी होती है?",
+        "kn": "Speed ಗೆ ಹೋಲಿಸಿದರೆ Velocity ಯಲ್ಲಿ ಯಾವ ಹೆಚ್ಚುವರಿ ಮಾಹಿತಿ ಇರುತ್ತದೆ?",
+        "ml": "Speed-മായി താരതമ്യം ചെയ്യുമ്പോൾ Velocity-യിൽ ഉള്ള അധിക വിവരം എന്താണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Colour", "hi": "रंग (Colour)", "kn": "ಬಣ್ಣ (Colour)", "ml": "നിറം (Colour)" } },
+        { "id": "B", "text": { "en": "Direction", "hi": "दिशा (Direction)", "kn": "ದಿಕ್ಕು (Direction)", "ml": "ദിശ (Direction)" } },
+        { "id": "C", "text": { "en": "Weight", "hi": "वज़न (Weight)", "kn": "ತೂಕ (Weight)", "ml": "ഭാരം (Weight)" } }
+      ],
+      "correctOption": "B",
+      "explanation": {
+        "en": "Velocity specifies both speed and the direction of motion.",
+        "hi": "Velocity चाल के साथ-साथ गति की दिशा भी बताती है।",
+        "kn": "Velocity ವೇಗ ಮತ್ತು ಚಲನೆಯ ದಿಕ್ಕು ಎರಡನ್ನೂ ಸೂಚಿಸುತ್ತದೆ.",
+        "ml": "Velocity വേഗതയും ചലനദിശയും ഒരുമിച്ച് വ്യക്തമാക്കുന്നു."
+      }
+    },
+    {
+      "index": 3,
+      "prompt": {
+        "en": "Which quantity measures the total path length covered?",
+        "hi": "तय किए गए पूरे रास्ते की लंबाई को कौन सी राशि मापती है?",
+        "kn": "ಕ್ರಮಿಸಿದ ಒಟ್ಟು ದಾರಿಯ ಉದ್ದವನ್ನು ಯಾವ ಪ್ರಮಾಣ ಅಳೆಯುತ್ತದೆ?",
+        "ml": "സഞ്ചരിച്ച ആകെ പാതയുടെ നീളം അളക്കുന്നത് ഏതാണ്?"
+      },
+      "options": [
+        { "id": "A", "text": { "en": "Temperature", "hi": "Temperature", "kn": "Temperature", "ml": "Temperature" } },
+        { "id": "B", "text": { "en": "Mass", "hi": "Mass", "kn": "Mass", "ml": "Mass" } },
+        { "id": "C", "text": { "en": "Distance", "hi": "Distance", "kn": "Distance", "ml": "Distance" } }
+      ],
+      "correctOption": "C",
+      "explanation": {
+        "en": "Distance is the total path length travelled regardless of direction.",
+        "hi": "Distance दिशा की परवाह किए बिना तय किए गए पूरे पथ की लंबाई है।",
+        "kn": "Distance ದಿಕ್ಕನ್ನು ಲೆಕ್ಕಿಸದೆ ಕ್ರಮಿಸಿದ ಒಟ್ಟು ದಾರಿಯ ಉದ್ದವಾಗಿದೆ.",
+        "ml": "ദിശ നോക്കാതെ സഞ്ചരിച്ച ആകെ പാതയുടെ നീളമാണ് Distance."
+      }
+    }
+  ]
+}

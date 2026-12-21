@@ -1,0 +1,3562 @@
+[
+  {
+    "name": "booking_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "नमस्ते! याद दिला दूँ: {{1}} में आपका {{2}} {{3}} पर है। मिलते हैं!",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hi! Just a reminder: your {{1}} at {{2}} is on {{3}}. See you then!",
+        "example": {
+          "body_text": [
+            [
+              "haircut",
+              "Glow Salon",
+              "Tue 10 Nov, 6:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നമസ്കാരം! ഒരു ഓർമ്മപ്പെടുത്തൽ: {{1}}-ൽ നിങ്ങളുടെ {{2}} ബുക്കിംഗ് {{3}} ആണ്. കാണാം!",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಮಸ್ಕಾರ! ನೆನಪಿಸುತ್ತಿದ್ದೇನೆ: {{1}}-ನಲ್ಲಿ ನಿಮ್ಮ {{2}} ಬುಕಿಂಗ್ ಇದೆ ({{3}}). ಅಲ್ಲಿ ಸಿಗೋಣ!",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "बुक हो गया! {{1}}, {{2}}। आपका {{3}} जमा हमें मिल गया। नहीं आ पा रहे? शुरू होने से कम से कम {{4}} घंटे पहले रद्द कर दीजिए, आपका जमा वापस मिल जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "You're booked! {{1}}, {{2}}. We got your {{3}} deposit. Can't make it? Cancel at least {{4}} hours before and your deposit comes back.",
+        "example": {
+          "body_text": [
+            [
+              "Haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ബുക്ക് ആയി! {{1}}, {{2}}. നിങ്ങളുടെ {{3}} അഡ്വാൻസ് കിട്ടി. വരാൻ പറ്റില്ലെങ്കിൽ {{4}} മണിക്കൂർ മുമ്പെങ്കിലും റദ്ദാക്കൂ, അഡ്വാൻസ് തിരികെ കിട്ടും.",
+        "example": {
+          "body_text": [
+            [
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಬುಕ್ ಆಗಿದೆ! {{1}}, {{2}}. ನಿಮ್ಮ {{3}} ಮುಂಗಡ ಹಣ ಸಿಕ್ಕಿದೆ. ಬರಲು ಆಗದಿದ್ದರೆ ಕನಿಷ್ಠ {{4}} ಗಂಟೆ ಮೊದಲು ರದ್ದು ಮಾಡಿ, ಮುಂಗಡ ಹಣ ಮರಳಿ ಸಿಗುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_not_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका {{1}} जमा मिल गया है, पर {{2}} अभी हमारे कैलेंडर में पक्का नहीं हो पाया, इसलिए बुकिंग नहीं हुई है। मैंने मालिक को बता दिया है, वे आपसे बात करेंगे।",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_not_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "We got your {{1}} deposit, but I couldn't confirm {{2}} in our calendar yet, so it's not booked. I've told the owner, and they'll get in touch with you.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "Tue 10 Nov, 6:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_not_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} അഡ്വാൻസ് കിട്ടി, പക്ഷേ {{2}} ഞങ്ങളുടെ കലണ്ടറിൽ ഉറപ്പിക്കാൻ ഇതുവരെ പറ്റിയില്ല, അതുകൊണ്ട് ബുക്ക് ആയിട്ടില്ല. ഉടമയെ അറിയിച്ചിട്ടുണ്ട്, അവർ നിങ്ങളെ ബന്ധപ്പെടും.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_not_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಮುಂಗಡ ಹಣ ಸಿಕ್ಕಿದೆ, ಆದರೆ ನಮ್ಮ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ {{2}} ಇನ್ನೂ ಖಚಿತವಾಗಿಲ್ಲ, ಹಾಗಾಗಿ ಬುಕ್ ಆಗಿಲ್ಲ. ಮಾಲೀಕರಿಗೆ ತಿಳಿಸಿದ್ದೇನೆ, ಅವರು ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತಾರೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_rescheduled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "हो गया! आपका {{1}} अब {{2}} पर है।",
+        "example": {
+          "body_text": [
+            [
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_rescheduled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Done! Your {{1}} is now on {{2}}.",
+        "example": {
+          "body_text": [
+            [
+              "haircut",
+              "Tue 10 Nov, 6:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_rescheduled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "മാറ്റിയിട്ടുണ്ട്! {{1}}, പുതിയ സമയം: {{2}}.",
+        "example": {
+          "body_text": [
+            [
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_rescheduled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಆಯಿತು! {{1}} ಹೊಸ ಸಮಯ: {{2}}.",
+        "example": {
+          "body_text": [
+            [
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_approved",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "खुशखबरी: मालिक ने आपका रिफंड मंज़ूर कर दिया है। {{1}} आपको वापस भेजा जा रहा है।",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_approved",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Good news: the owner approved your refund. {{1}} is on its way to you.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_approved",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "സന്തോഷവാർത്ത: ഉടമ നിങ്ങളുടെ റീഫണ്ട് അംഗീകരിച്ചു. {{1}} നിങ്ങൾക്ക് തിരികെ വരുന്നുണ്ട്.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_approved",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಳ್ಳೆಯ ಸುದ್ದಿ: ಮಾಲೀಕರು ನಿಮ್ಮ ರೀಫಂಡ್ ಒಪ್ಪಿದ್ದಾರೆ. {{1}} ನಿಮಗೆ ಮರಳಿ ಬರುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_confirmed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपका {{1}} का रिफंड पक्का हो गया है और आपको वापस भेजा जा रहा है।",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_confirmed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Your {{1}} refund is confirmed and on its way back to you.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_confirmed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} റീഫണ്ട് ഉറപ്പായി, തിരികെ വരുന്നുണ്ട്.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_refund_confirmed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ರೀಫಂಡ್ ಖಚಿತವಾಗಿದೆ, ಅದು ನಿಮಗೆ ಮರಳಿ ಬರುತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_paid_twice",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपने जमा दो बार भर दिया। एक्स्ट्रा {{1}} आपको वापस किया जा रहा है।",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_paid_twice",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "You paid the deposit twice. We're refunding the extra {{1}} to you.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_paid_twice",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങൾ അഡ്വാൻസ് രണ്ടു തവണ അടച്ചു. അധികം അടച്ച {{1}} തിരികെ നൽകുന്നുണ്ട്.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "deposit_paid_twice",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೀವು ಮುಂಗಡ ಹಣವನ್ನು ಎರಡು ಬಾರಿ ಕಟ್ಟಿದ್ದೀರಿ. ಹೆಚ್ಚುವರಿ {{1}} ನಿಮಗೆ ಮರಳಿ ಕಳುಹಿಸುತ್ತಿದ್ದೇವೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_request",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रिफंड के लिए आपकी हाँ चाहिए: ग्राहक {{1}} ({{2}}, {{3}}) को {{4}}। {{5}} घंटे के अंदर \"approve {{6}}\" या \"deny {{7}}\" लिखकर भेजिए।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "₹200",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_request",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A refund needs your OK: {{1}} to {{2}} ({{3}}, {{4}}). Reply \"approve {{5}}\" or \"deny {{6}}\" within {{7}} hours.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111",
+              "haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "K7M2QX",
+              "K7M2QX",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_request",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "റീഫണ്ടിന് നിങ്ങളുടെ അനുമതി വേണം. കസ്റ്റമർ {{1}} ({{2}}, {{3}}): {{4}}. {{5}} മണിക്കൂറിനുള്ളിൽ \"approve {{6}}\" അല്ലെങ്കിൽ \"deny {{7}}\" എന്ന് മറുപടി അയക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "₹200",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_request",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಪ್ಪಿಗೆ ಬೇಕು: {{1}} ಅವರಿಗೆ {{2}} ರೀಫಂಡ್ ({{3}}, {{4}}). {{5}} ಗಂಟೆಯೊಳಗೆ \"approve {{6}}\" ಅಥವಾ \"deny {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "24",
+              "K7M2QX",
+              "K7M2QX"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "कीमत पर आपकी मंज़ूरी चाहिए: {{1}} {{2}} के लिए {{3}} माँग रहे हैं (आपकी कीमत {{4}} है)। ठीक {{5}} मानने के लिए \"approve {{6}} {{7}}\" या मना करने के लिए \"deny {{8}} {{9}}\" लिखें।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "₹400",
+              "₹450",
+              "₹400",
+              "b-3",
+              "Q7RM2X",
+              "b-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A price needs your OK: {{1}} asks {{2}} for {{3}} (your price is {{4}}). Reply \"approve {{5}} {{6}}\" to agree to exactly {{7}}, or \"deny {{8}} {{9}}\".",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹400",
+              "haircut",
+              "₹450",
+              "b-3",
+              "Q7RM2X",
+              "₹400",
+              "b-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒരു വിലയ്ക്ക് നിങ്ങളുടെ അനുമതി വേണം: {{1}} {{2}}-ന് {{3}} ചോദിക്കുന്നു (നിങ്ങളുടെ വില {{4}}). കൃത്യം {{5}} സമ്മതിക്കാൻ \"approve {{6}} {{7}}\", അല്ലെങ്കിൽ \"deny {{8}} {{9}}\" എന്ന് മറുപടി അയയ്ക്കുക.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "₹400",
+              "₹450",
+              "₹400",
+              "b-3",
+              "Q7RM2X",
+              "b-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_discount_ask",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಂದು ಬೆಲೆಗೆ ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ಬೇಕು: {{1}} ಅವರು {{2}} ಗೆ {{3}} ಕೇಳುತ್ತಿದ್ದಾರೆ (ನಿಮ್ಮ ಬೆಲೆ {{4}}). ಸರಿಯಾಗಿ {{5}} ಗೆ ಒಪ್ಪಲು \"approve {{6}} {{7}}\", ಇಲ್ಲವಾದರೆ \"deny {{8}} {{9}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ಹೇರ್ ಕಟ್",
+              "₹400",
+              "₹450",
+              "₹400",
+              "b-3",
+              "Q7RM2X",
+              "b-3",
+              "Q7RM2X"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancellation",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "देर से रद्द: ग्राहक {{1}} ने {{2}}, {{3}} शुरू होने से {{4}} घंटे से कम पहले रद्द किया। उनका जमा {{5}} है। लौटाने के लिए \"approve {{6}}\" लिखिए, रखने के लिए \"deny {{7}}\" लिखिए।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "24",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancellation",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Late cancellation: {{1}} cancelled the {{2}} on {{3}}, less than {{4}} hours before the start. Their deposit is {{5}}. Reply \"approve {{6}}\" to refund it or \"deny {{7}}\" to keep it.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "24",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancellation",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "വൈകിയുള്ള റദ്ദാക്കൽ: കസ്റ്റമർ {{1}} ({{2}}, {{3}}) തുടങ്ങാൻ {{4}} മണിക്കൂറിൽ കുറവുള്ളപ്പോൾ റദ്ദാക്കി. അഡ്വാൻസ് {{5}}. തിരികെ നൽകാൻ \"approve {{6}}\" എന്നും, അഡ്വാൻസ് വയ്ക്കാൻ \"deny {{7}}\" എന്നും അയക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "24",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_late_cancellation",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ತಡವಾದ ರದ್ದತಿ: {{1}} ಅವರು {{2}} ಬುಕಿಂಗ್ ({{3}}) ಶುರುವಾಗಲು {{4}} ಗಂಟೆಗಿಂತ ಕಡಿಮೆ ಇರುವಾಗ ರದ್ದು ಮಾಡಿದ್ದಾರೆ. ಅವರ ಮುಂಗಡ ಹಣ {{5}}. ಮರಳಿ ಕೊಡಲು \"approve {{6}}\" ಎಂದು, ಇಟ್ಟುಕೊಳ್ಳಲು \"deny {{7}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "24",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_cant_confirm",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ज़रा देख लीजिए: ग्राहक {{1}} का {{2}}, {{3}} कैलेंडर में नहीं चढ़ा, इसलिए बुकिंग पक्की नहीं है। उनका {{4}} जमा दर्ज है। कैलेंडर फिर आज़माने के लिए \"retry {{5}}\" लिखिए, या बुकिंग रद्द करके जमा लौटाने के लिए \"approve {{6}}\" लिखिए।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_cant_confirm",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Please check: the {{1}} on {{2}} for {{3}} didn't go into the calendar, so it's NOT booked. Their {{4}} deposit is recorded. Reply \"retry {{5}}\" to try the calendar again, or \"approve {{6}}\" to cancel it and refund the deposit.",
+        "example": {
+          "body_text": [
+            [
+              "haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "+91 98111 11111",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_cant_confirm",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒന്ന് നോക്കണം: കസ്റ്റമർ {{1}} ({{2}}, {{3}}) കലണ്ടറിൽ കയറിയില്ല, അതുകൊണ്ട് ബുക്ക് ആയിട്ടില്ല. അവരുടെ {{4}} അഡ്വാൻസ് രേഖപ്പെടുത്തിയിട്ടുണ്ട്. കലണ്ടറിൽ വീണ്ടും ശ്രമിക്കാൻ \"retry {{5}}\" എന്ന് അയക്കൂ, അല്ലെങ്കിൽ ബുക്കിംഗ് റദ്ദാക്കി അഡ്വാൻസ് തിരികെ നൽകാൻ \"approve {{6}}\" എന്ന് അയക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_cant_confirm",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರ {{2}} ಬುಕಿಂಗ್ ({{3}}) ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಸೇರಲಿಲ್ಲ, ಹಾಗಾಗಿ ಬುಕ್ ಆಗಿಲ್ಲ. ಅವರ {{4}} ಮುಂಗಡ ಹಣ ದಾಖಲಾಗಿದೆ. ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಲು \"retry {{5}}\" ಎಂದು, ಬುಕಿಂಗ್ ರದ್ದು ಮಾಡಿ ಮುಂಗಡ ಹಣ ಮರಳಿ ಕೊಡಲು \"approve {{6}}\" ಎಂದು ಉತ್ತರಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "₹200",
+              "b-3",
+              "b-3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_not_booked",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: ग्राहक {{1}} के {{2}}, {{3}} की बुकिंग नहीं बन पाई, क्योंकि कैलेंडर या पेमेंट लिंक ने काम नहीं किया। कुछ भी बुक नहीं हुआ है।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_not_booked",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: I couldn't set up the {{1}} on {{2}} for {{3}}, because the calendar or the payment link didn't work. Nothing is booked.",
+        "example": {
+          "body_text": [
+            [
+              "haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_not_booked",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: കസ്റ്റമർ {{1}} ({{2}}, {{3}}) ബുക്ക് ചെയ്യാൻ പറ്റിയില്ല, കലണ്ടറോ പേയ്മെന്റ് ലിങ്കോ ശരിയായില്ല. ഒന്നും ബുക്ക് ആയിട്ടില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_not_booked",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರಿಗೆ {{2}} ಬುಕಿಂಗ್ ({{3}}) ಸಿದ್ಧಪಡಿಸಲು ಆಗಲಿಲ್ಲ, ಏಕೆಂದರೆ ಕ್ಯಾಲೆಂಡರ್ ಅಥವಾ ಪಾವತಿ ಲಿಂಕ್ ಕೆಲಸ ಮಾಡಲಿಲ್ಲ. ಏನೂ ಬುಕ್ ಆಗಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_move_failed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: ग्राहक {{1}} का {{2}} कैलेंडर में {{3}} पर नहीं जा पाया। कृपया उनकी बुकिंग देख लीजिए।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_move_failed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: I couldn't move the {{1}} for {{2}} to {{3}} in the calendar. Please check their booking.",
+        "example": {
+          "body_text": [
+            [
+              "haircut",
+              "+91 98111 11111",
+              "Tue 10 Nov, 6:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_move_failed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: കസ്റ്റമർ {{1}} ({{2}}) പുതിയ സമയത്തേക്ക് ({{3}}) കലണ്ടറിൽ മാറ്റാൻ പറ്റിയില്ല. ദയവായി അവരുടെ ബുക്കിംഗ് ഒന്ന് നോക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_move_failed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರ {{2}} ಬುಕಿಂಗ್ ಅನ್ನು ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಬದಲಾಯಿಸಲು ಆಗಲಿಲ್ಲ (ಹೊಸ ಸಮಯ: {{3}}). ದಯವಿಟ್ಟು ಅವರ ಬುಕಿಂಗ್ ನೋಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_paid_twice",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: ग्राहक {{1}} ने {{2}}, {{3}} के लिए जमा दो बार भर दिया। एक्स्ट्रा {{4}} उन्हें वापस कर दिया गया है।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_paid_twice",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: {{1}} paid the deposit twice for the {{2}} on {{3}}. The extra {{4}} was refunded to them.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_paid_twice",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: കസ്റ്റമർ {{1}}, {{2}} ({{3}}), അഡ്വാൻസ് രണ്ടു തവണ അടച്ചു. അധികം അടച്ച {{4}} തിരികെ നൽകി.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_paid_twice",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರು {{2}} ಬುಕಿಂಗ್‌ಗೆ ({{3}}) ಮುಂಗಡ ಹಣವನ್ನು ಎರಡು ಬಾರಿ ಕಟ್ಟಿದ್ದಾರೆ. ಹೆಚ್ಚುವರಿ {{4}} ಅವರಿಗೆ ಮರಳಿ ಕಳುಹಿಸಲಾಗಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_unused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: ग्राहक {{1}} ने {{2}} के लिए {{3}} भेजे, पर वह बुकिंग अब खुली नहीं थी (स्लॉट की रोक खत्म हो गई थी, या बुकिंग रद्द हो गई थी)। {{4}} उन्हें वापस कर दिया गया है।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "₹200",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_unused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: {{1}} paid {{2}} for {{3}}, but that booking was no longer open (its hold had ended, or it was cancelled). {{4}} was refunded to them.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "Tue 10 Nov, 6:00 pm",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_unused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: കസ്റ്റമർ {{1}} {{2}} അടച്ചു ({{3}}), പക്ഷേ ആ ബുക്കിംഗ് അപ്പോൾ തുറന്നിരുന്നില്ല (മാറ്റിവച്ച സമയം കഴിഞ്ഞിരുന്നു, അല്ലെങ്കിൽ റദ്ദാക്കിയിരുന്നു). {{4}} തിരികെ നൽകി.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_payment_unused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರು {{2}} ಕಟ್ಟಿದ್ದಾರೆ (ಬುಕಿಂಗ್: {{3}}), ಆದರೆ ಆ ಬುಕಿಂಗ್ ಆಗ ತೆರೆದಿರಲಿಲ್ಲ (ಸ್ಲಾಟ್ ಕಾಯ್ದಿರಿಸಿದ ಸಮಯ ಮುಗಿದಿತ್ತು, ಅಥವಾ ರದ್ದಾಗಿತ್ತು). {{4}} ಅವರಿಗೆ ಮರಳಿ ಕಳುಹಿಸಲಾಗಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_message_held",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: ग्राहक {{1}} को जाने वाला एक मैसेज मैंने रोक लिया, क्योंकि वह बुकिंग रिकॉर्ड से मेल नहीं खाता था। कुछ भी नहीं भेजा गया।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_message_held",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: I held back a message to {{1}} because it didn't match the booking record. Nothing was sent.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_message_held",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}} നമ്പറിലേക്കുള്ള ഒരു മെസ്സേജ് ബുക്കിംഗ് രേഖയുമായി ചേരാത്തതുകൊണ്ട് ഞാൻ നിർത്തിവച്ചു. ഒന്നും അയച്ചിട്ടില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_message_held",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರಿಗೆ ಕಳುಹಿಸಬೇಕಿದ್ದ ಒಂದು ಮೆಸೇಜ್ ಬುಕಿಂಗ್ ದಾಖಲೆಗೆ ಹೊಂದಿಕೆಯಾಗದ ಕಾರಣ ತಡೆಹಿಡಿದಿದ್ದೇನೆ. ಏನೂ ಕಳುಹಿಸಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: ग्राहक {{1}} ने STOP भेजा है, इसलिए अब मैं उन्हें मैसेज नहीं करूँगा।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: {{1}} sent STOP, so I won't message them again.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: കസ്റ്റമർ {{1}} STOP അയച്ചു, അതുകൊണ്ട് ഇനി അവർക്ക് മെസ്സേജ് അയക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_customer_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}} ಅವರು STOP ಕಳುಹಿಸಿದ್ದಾರೆ, ಹಾಗಾಗಿ ಇನ್ನು ಅವರಿಗೆ ಮೆಸೇಜ್ ಮಾಡುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_wants_to_talk",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "एक ग्राहक आपसे बात करना चाहते हैं: {{1}}। समय मिलते ही उन्हें मैसेज कर दीजिए।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_wants_to_talk",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A customer would like to talk to you: {{1}}. Please message them when you can.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_wants_to_talk",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒരു കസ്റ്റമർ നിങ്ങളോട് സംസാരിക്കാൻ ആഗ്രഹിക്കുന്നു: {{1}}. സൗകര്യം പോലെ അവർക്ക് മെസ്സേജ് അയക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_wants_to_talk",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಬ್ಬ ಗ್ರಾಹಕರು ನಿಮ್ಮೊಂದಿಗೆ ಮಾತನಾಡಲು ಬಯಸುತ್ತಾರೆ: {{1}}. ಸಾಧ್ಯವಾದಾಗ ಅವರಿಗೆ ಮೆಸೇಜ್ ಮಾಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_allowance_used",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: {{1}} का इस महीने का AI कोटा खत्म हो गया है, इसलिए अभी मैं बटन और लिस्ट से जवाब दे रहा हूँ। बुकिंग फिर भी चलती रहेगी और आपकी सारी सीमाएँ पहले जैसी लागू हैं। जिसने मुझे सेट किया है, उसे पता है। अगले महीने सब पहले जैसा हो जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_allowance_used",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: this month's AI allowance for {{1}} is used up, so I'm answering with buttons and lists for now. I still take bookings, and all your limits still apply. The person who set me up knows. Normal service is back next month.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_allowance_used",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ ഈ മാസത്തെ AI പരിധി തീർന്നു, അതുകൊണ്ട് തൽക്കാലം ബട്ടണുകളും ലിസ്റ്റുകളും ഉപയോഗിച്ചാണ് ഞാൻ മറുപടി തരുന്നത്. ബുക്കിംഗ് തുടർന്നും എടുക്കും, നിങ്ങളുടെ എല്ലാ പരിധികളും ബാധകമാണ്. എന്നെ സെറ്റ് ചെയ്ത വ്യക്തിക്ക് അറിയാം. അടുത്ത മാസം പഴയതുപോലെ ആകും.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_allowance_used",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}}-ನ ಈ ತಿಂಗಳ AI ಮಿತಿ ಮುಗಿದಿದೆ, ಹಾಗಾಗಿ ಈಗ ಬಟನ್ ಮತ್ತು ಪಟ್ಟಿಗಳ ಮೂಲಕ ಉತ್ತರಿಸುತ್ತಿದ್ದೇನೆ. ಬುಕಿಂಗ್ ಇನ್ನೂ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ, ನಿಮ್ಮ ಎಲ್ಲಾ ಮಿತಿಗಳೂ ಹಾಗೆಯೇ ಇರುತ್ತವೆ. ನನ್ನನ್ನು ಸಿದ್ಧಪಡಿಸಿದವರಿಗೆ ಗೊತ್ತಿದೆ. ಮುಂದಿನ ತಿಂಗಳು ಎಂದಿನಂತೆ ನಡೆಯುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_switched_off",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: {{1}} के मैसेज पढ़ने वाला AI अभी बंद है। मैं बटन और लिस्ट से बुकिंग लेता रहूँगा, और आपकी सारी सीमाएँ पहले जैसी लागू हैं। जिसने मुझे सेट किया है, उसे पता है।",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_switched_off",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: the AI that reads messages for {{1}} is switched off for now. I keep taking bookings with buttons and lists, and all your limits still apply. The person who set me up knows.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_switched_off",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ മെസ്സേജുകൾ വായിക്കുന്ന AI തൽക്കാലം ഓഫ് ആണ്. ബട്ടണുകളും ലിസ്റ്റുകളും ഉപയോഗിച്ച് ഞാൻ ബുക്കിംഗ് എടുക്കുന്നത് തുടരും, നിങ്ങളുടെ എല്ലാ പരിധികളും ബാധകമാണ്. എന്നെ സെറ്റ് ചെയ്ത വ്യക്തിക്ക് അറിയാം.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_switched_off",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}}-ನ ಮೆಸೇಜ್ ಓದುವ AI ಸದ್ಯಕ್ಕೆ ಆಫ್ ಆಗಿದೆ. ಬಟನ್ ಮತ್ತು ಪಟ್ಟಿಗಳಿಂದ ಬುಕಿಂಗ್ ತೆಗೆದುಕೊಳ್ಳುತ್ತಿದ್ದೇನೆ, ನಿಮ್ಮ ಎಲ್ಲಾ ಮಿತಿಗಳೂ ಹಾಗೆಯೇ ಇರುತ್ತವೆ. ನನ್ನನ್ನು ಸಿದ್ಧಪಡಿಸಿದವರಿಗೆ ಗೊತ್ತಿದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_not_answering",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: {{1}} के मैसेज पढ़ने वाला AI अभी जवाब नहीं दे रहा, इसलिए मैं बटन और लिस्ट से काम कर रहा हूँ। बुकिंग फिर भी चलती रहेगी और आपकी सारी सीमाएँ पहले जैसी लागू हैं। कुछ मिनट बाद मैं AI को फिर आज़माऊँगा।",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_not_answering",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: the AI that reads messages for {{1}} isn't answering right now, so I'm using buttons and lists. I still take bookings, and all your limits still apply. I'll try the AI again in a few minutes.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_not_answering",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ മെസ്സേജുകൾ വായിക്കുന്ന AI ഇപ്പോൾ മറുപടി തരുന്നില്ല, അതുകൊണ്ട് ഞാൻ ബട്ടണുകളും ലിസ്റ്റുകളും ഉപയോഗിക്കുന്നു. ബുക്കിംഗ് തുടർന്നും എടുക്കും, നിങ്ങളുടെ എല്ലാ പരിധികളും ബാധകമാണ്. കുറച്ച് മിനിറ്റ് കഴിഞ്ഞ് ഞാൻ AI വീണ്ടും നോക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_ai_not_answering",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}}-ನ ಮೆಸೇಜ್ ಓದುವ AI ಈಗ ಉತ್ತರಿಸುತ್ತಿಲ್ಲ, ಹಾಗಾಗಿ ಬಟನ್ ಮತ್ತು ಪಟ್ಟಿಗಳನ್ನು ಬಳಸುತ್ತಿದ್ದೇನೆ. ಬುಕಿಂಗ್ ಇನ್ನೂ ತೆಗೆದುಕೊಳ್ಳುತ್ತೇನೆ, ನಿಮ್ಮ ಎಲ್ಲಾ ಮಿತಿಗಳೂ ಹಾಗೆಯೇ ಇರುತ್ತವೆ. ಕೆಲವು ನಿಮಿಷ ಬಿಟ್ಟು AI ಮತ್ತೆ ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_settled",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रिफंड हो गया: ग्राहक {{1}} को {{2}}। आपका एजेंट सेट करने वाले ने इसे जाँचकर भेजा हुआ दर्ज कर दिया है, इसलिए यह दोबारा नहीं जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_settled",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund done: {{1}} to {{2}}. The person who set up your agent checked it and marked it as made, so it won't be sent a second time.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_settled",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "റീഫണ്ട് കഴിഞ്ഞു: {{1}} നമ്പറിലേക്ക് {{2}}. നിങ്ങളുടെ ഏജന്റ് സെറ്റ് ചെയ്ത വ്യക്തി ഇത് പരിശോധിച്ച് അയച്ചതായി രേഖപ്പെടുത്തി, അതുകൊണ്ട് ഇത് വീണ്ടും അയക്കില്ല.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_refund_settled",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ರೀಫಂಡ್ ಆಗಿದೆ: {{1}} ಅವರಿಗೆ {{2}}. ನಿಮ್ಮ ಏಜೆಂಟ್ ಸಿದ್ಧಪಡಿಸಿದವರು ಇದನ್ನು ನೋಡಿ ಆಗಿದೆ ಎಂದು ಗುರುತಿಸಿದ್ದಾರೆ, ಹಾಗಾಗಿ ಇದು ಎರಡನೇ ಬಾರಿ ಹೋಗುವುದಿಲ್ಲ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_closed",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "जवाब देने की ज़रूरत नहीं: दूसरों ने ग्राहक {{1}} को {{2}} का रिफंड मंज़ूर कर दिया है। शुक्रिया!",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_closed",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "No need to answer: the others have approved the {{1}} refund to {{2}}. Thank you!",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_closed",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "മറുപടി വേണ്ട: {{1}} നമ്പറിലേക്കുള്ള {{2}} റീഫണ്ടിന് മറ്റുള്ളവർ അനുമതി നൽകി. നന്ദി!",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_closed",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಉತ್ತರಿಸುವ ಅಗತ್ಯವಿಲ್ಲ: {{1}} ಅವರಿಗೆ {{2}} ರೀಫಂಡ್‌ಗೆ ಇತರರು ಈಗಾಗಲೇ ಒಪ್ಪಿದ್ದಾರೆ. ಧನ್ಯವಾದ!",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_refused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "रिफंड मंज़ूर करने वालों में से एक ने ग्राहक {{1}} को {{2}} के रिफंड के लिए मना कर दिया, इसलिए वह नहीं भेजा जाएगा। मैं ग्राहक को बता दूँगा।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_refused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "One of the people who approve refunds said no to the {{1}} refund to {{2}}, so it won't be sent. I'll let the customer know.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_refused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "റീഫണ്ടിന് അനുമതി നൽകുന്നവരിൽ ഒരാൾ {{1}} നമ്പറിലേക്കുള്ള {{2}} റീഫണ്ടിന് \"വേണ്ട\" എന്ന് പറഞ്ഞു, അതുകൊണ്ട് അത് അയക്കില്ല. കസ്റ്റമറെ ഞാൻ അറിയിക്കാം.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_approval_refused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಒಪ್ಪಿಗೆ ಕೊಡುವವರಲ್ಲಿ ಒಬ್ಬರು {{1}} ಅವರಿಗೆ {{2}} ರೀಫಂಡ್ ಬೇಡ ಎಂದಿದ್ದಾರೆ, ಹಾಗಾಗಿ ಅದನ್ನು ಕಳುಹಿಸುವುದಿಲ್ಲ. ಗ್ರಾಹಕರಿಗೆ ತಿಳಿಸುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_paused",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: {{1}} की ऑनलाइन बुकिंग अभी रुकी हुई है। आपकी पुरानी बुकिंग, कैंसिल और रिफंड पहले की तरह चलते रहेंगे। इसके लिए कृपया {{2}} से बात कर लीजिए।",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_paused",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: online booking for {{1}} is paused for now. Bookings you already have, cancellations and refunds still go through. To sort it out, please contact {{2}}.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_paused",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}}-ന്റെ ഓൺലൈൻ ബുക്കിംഗ് തൽക്കാലം നിർത്തിവച്ചിരിക്കുകയാണ്. ഇപ്പോഴുള്ള ബുക്കിംഗുകളും റദ്ദാക്കലുകളും റീഫണ്ടുകളും പതിവുപോലെ നടക്കും. ഇത് ശരിയാക്കാൻ ദയവായി {{2}}-നെ ബന്ധപ്പെടൂ.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_paused",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}}-ನ ಆನ್‌ಲೈನ್ ಬುಕಿಂಗ್ ಸದ್ಯಕ್ಕೆ ನಿಲ್ಲಿಸಲಾಗಿದೆ. ಈಗಾಗಲೇ ಇರುವ ಬುಕಿಂಗ್‌ಗಳು, ರದ್ದತಿಗಳು ಮತ್ತು ರೀಫಂಡ್‌ಗಳು ಮೊದಲಿನಂತೆಯೇ ನಡೆಯುತ್ತವೆ. ಇದನ್ನು ಸರಿಪಡಿಸಲು ದಯವಿಟ್ಟು {{2}} ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_stopped",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ध्यान दें: {{1}} की ऑनलाइन बुकिंग बंद हो गई है, क्योंकि {{2}} की सेवा खत्म हो गई है। आज के बाद आपके कैलेंडर में {{3}} बुकिंग बाकी हैं। किसी दूसरे लोकल पार्टनर के साथ इसे जारी रखना हो तो hello@geometer.dev पर लिखिए, Geometer आपको मिलवा देगा।",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital",
+              "3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_stopped",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Heads up: online booking for {{1}} has stopped, because the service from {{2}} has ended. Bookings still in your calendar after today: {{3}}. To keep it going with another local partner, write to hello@geometer.dev and Geometer will put you in touch.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital",
+              "3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_stopped",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "അറിയിപ്പ്: {{1}} നൽകിയിരുന്ന സേവനം അവസാനിച്ചതുകൊണ്ട് {{2}}-ന്റെ ഓൺലൈൻ ബുക്കിംഗ് നിന്നു. ഇന്നിന് ശേഷം നിങ്ങളുടെ കലണ്ടറിലുള്ള ബുക്കിംഗുകൾ: {{3}}. മറ്റൊരു പ്രാദേശിക പാർട്ണറുമായി തുടരാൻ hello@geometer.dev എന്ന വിലാസത്തിലേക്ക് എഴുതൂ, Geometer നിങ്ങളെ ബന്ധിപ്പിക്കും.",
+        "example": {
+          "body_text": [
+            [
+              "Divya, Sri Sai Digital",
+              "Glow Salon",
+              "3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_service_stopped",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗಮನಿಸಿ: {{1}}-ನ ಆನ್‌ಲೈನ್ ಬುಕಿಂಗ್ ನಿಂತಿದೆ, ಏಕೆಂದರೆ {{2}} ಅವರ ಸೇವೆ ಮುಗಿದಿದೆ. ಇಂದಿನ ನಂತರ ನಿಮ್ಮ ಕ್ಯಾಲೆಂಡರ್‌ನಲ್ಲಿ ಇನ್ನೂ ಇರುವ ಬುಕಿಂಗ್‌ಗಳು: {{3}}. ಇನ್ನೊಬ್ಬ ಸ್ಥಳೀಯ ಪಾರ್ಟ್ನರ್ ಜೊತೆ ಮುಂದುವರಿಸಲು hello@geometer.dev ವಿಳಾಸಕ್ಕೆ ಬರೆಯಿರಿ, Geometer ನಿಮ್ಮನ್ನು ಜೋಡಿಸುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon",
+              "Divya, Sri Sai Digital",
+              "3"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed_upi",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "बुक हो गया! {{1}}, {{2}}। मालिक ने आपका {{3}} जमा पक्का कर दिया है। नहीं आ पा रहे? शुरू होने से कम से कम {{4}} घंटे पहले रद्द कर दीजिए, आपका जमा वापस मिल जाएगा।",
+        "example": {
+          "body_text": [
+            [
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed_upi",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "You're booked! {{1}}, {{2}}. The owner has confirmed your {{3}} deposit. Can't make it? Cancel at least {{4}} hours before and your deposit comes back.",
+        "example": {
+          "body_text": [
+            [
+              "Haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed_upi",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ബുക്ക് ആയി! {{1}}, {{2}}. നിങ്ങളുടെ {{3}} അഡ്വാൻസ് ഉടമ ഉറപ്പിച്ചു. വരാൻ പറ്റില്ലെങ്കിൽ {{4}} മണിക്കൂർ മുമ്പെങ്കിലും റദ്ദാക്കൂ, അഡ്വാൻസ് തിരികെ കിട്ടും.",
+        "example": {
+          "body_text": [
+            [
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_confirmed_upi",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಬುಕ್ ಆಗಿದೆ! {{1}}, {{2}}. ನಿಮ್ಮ {{3}} ಮುಂಗಡ ಹಣವನ್ನು ಮಾಲೀಕರು ಖಚಿತಪಡಿಸಿದ್ದಾರೆ. ಬರಲು ಆಗದಿದ್ದರೆ ಕನಿಷ್ಠ {{4}} ಗಂಟೆ ಮೊದಲು ರದ್ದು ಮಾಡಿ, ಮುಂಗಡ ಹಣ ಮರಳಿ ಸಿಗುತ್ತದೆ.",
+        "example": {
+          "body_text": [
+            [
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "₹200",
+              "24"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_upi_after_hold",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने आपका {{1}} का पेमेंट {{2}} की रोक खत्म होने के बाद पक्का किया, इसलिए बुकिंग नहीं हुई है। दोबारा बुकिंग या पैसे वापस भेजने के बारे में मालिक आपसे बात करेंगे।",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_upi_after_hold",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner confirmed your {{1}} payment, but only after the hold on {{2}} had ended, so it's not booked. The owner will get in touch about booking again or sending your money back.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "Tue 10 Nov, 6:00 pm"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_upi_after_hold",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} പേയ്മെന്റ് ഉടമ ഉറപ്പിച്ചത് സ്ലോട്ട് ({{2}}) മാറ്റിവച്ച സമയം കഴിഞ്ഞാണ്, അതുകൊണ്ട് ബുക്ക് ആയിട്ടില്ല. വീണ്ടും ബുക്ക് ചെയ്യുന്ന കാര്യമോ പണം തിരികെ അയക്കുന്ന കാര്യമോ ഉടമ നിങ്ങളെ ബന്ധപ്പെട്ട് പറയും.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "booking_upi_after_hold",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ಪಾವತಿಯನ್ನು ಮಾಲೀಕರು ಖಚಿತಪಡಿಸಿದರು, ಆದರೆ {{2}} ಸ್ಲಾಟ್ ಕಾಯ್ದಿರಿಸಿದ ಸಮಯ ಮುಗಿದ ಮೇಲೆ, ಹಾಗಾಗಿ ಬುಕ್ ಆಗಿಲ್ಲ. ಮತ್ತೆ ಬುಕ್ ಮಾಡುವ ಬಗ್ಗೆ ಅಥವಾ ಹಣ ಮರಳಿ ಕಳುಹಿಸುವ ಬಗ್ಗೆ ಮಾಲೀಕರು ನಿಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸುತ್ತಾರೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_coming",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक {{1}} UPI से आपको वापस भेजेंगे। जब वे भेजा हुआ दर्ज कर देंगे, मैं आपको मैसेज करूँगा।",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_coming",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner will send {{1}} back to you by UPI. I'll message you once they mark it as sent.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_coming",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഉടമ {{1}} UPI വഴി നിങ്ങൾക്ക് തിരികെ അയക്കും. അയച്ചതായി ഉടമ രേഖപ്പെടുത്തിയാൽ ഞാൻ മെസ്സേജ് അയക്കാം.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_coming",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಮಾಲೀಕರು ನಿಮಗೆ UPI ಮೂಲಕ {{1}} ಮರಳಿ ಕಳುಹಿಸುತ್ತಾರೆ. ಅವರು ಕಳುಹಿಸಿದೆ ಎಂದು ಗುರುತಿಸಿದ ಮೇಲೆ ನಾನು ನಿಮಗೆ ಮೆಸೇಜ್ ಮಾಡುತ್ತೇನೆ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_marked_sent",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "मालिक ने आपका {{1}} का रिफंड UPI से भेजा हुआ दर्ज किया है। कृपया अपना UPI ऐप देख लीजिए।",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_marked_sent",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "The owner has marked your {{1}} refund as sent by UPI. Please check your UPI app.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_marked_sent",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങളുടെ {{1}} റീഫണ്ട് UPI വഴി അയച്ചതായി ഉടമ രേഖപ്പെടുത്തി. ദയവായി നിങ്ങളുടെ UPI ആപ്പ് ഒന്ന് നോക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "upi_refund_marked_sent",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನಿಮ್ಮ {{1}} ರೀಫಂಡ್ UPI ಮೂಲಕ ಕಳುಹಿಸಲಾಗಿದೆ ಎಂದು ಮಾಲೀಕರು ಗುರುತಿಸಿದ್ದಾರೆ. ದಯವಿಟ್ಟು ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ.",
+        "example": {
+          "body_text": [
+            [
+              "₹200"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_check",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "जाँचने के लिए नई बुकिंग: {{1}}, {{2}}, ग्राहक {{3}}। वे UPI से {{4}} जमा भेजेंगे। अपने UPI ऐप में दिखे तो \"मिल गया\" दबाइए (या लिखिए: received {{5}}; रकम अलग हो तो उसे साथ में लिख दीजिए)।",
+        "example": {
+          "body_text": [
+            [
+              "हेयरकट",
+              "मंगलवार, 10 नवंबर, शाम 6:00 बजे",
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_check",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "New booking to check: {{1}}, {{2}}, {{3}}. They'll pay a {{4}} deposit by UPI. When you see it in your UPI app, tap Received (or reply: received {{5}}, adding the amount if it's different).",
+        "example": {
+          "body_text": [
+            [
+              "haircut",
+              "Tue 10 Nov, 6:00 pm",
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_check",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "പുതിയ ബുക്കിംഗ് പരിശോധിക്കാനുണ്ട്: {{1}}, {{2}}, {{3}}. {{4}} അഡ്വാൻസ് UPI വഴി അടയ്ക്കും. നിങ്ങളുടെ UPI ആപ്പിൽ കണ്ടാൽ \"കിട്ടി\" ടാപ്പ് ചെയ്യൂ (അല്ലെങ്കിൽ ഇങ്ങനെ മറുപടി അയക്കൂ: received {{5}}, തുക വേറെയാണെങ്കിൽ അതും കൂടെ എഴുതൂ).",
+        "example": {
+          "body_text": [
+            [
+              "ഹെയർകട്ട്",
+              "ചൊവ്വ, 10 നവംബർ, വൈകുന്നേരം 6:00",
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_check",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಚೆಕ್ ಮಾಡಬೇಕಾದ ಹೊಸ ಬುಕಿಂಗ್: {{1}}, {{2}}, {{3}}. ಅವರು UPI ಮೂಲಕ {{4}} ಮುಂಗಡ ಹಣ ಕಳುಹಿಸುತ್ತಾರೆ. ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಹಣ ಕಂಡಾಗ \"ಬಂದಿದೆ\" ಒತ್ತಿ (ಅಥವಾ ಹೀಗೆ ಉತ್ತರಿಸಿ: received {{5}}; ಬೇರೆ ಮೊತ್ತ ಬಂದಿದ್ದರೆ ಮೊತ್ತವನ್ನೂ ಸೇರಿಸಿ).",
+        "example": {
+          "body_text": [
+            [
+              "ಹೇರ್ ಕಟ್",
+              "ಮಂಗಳವಾರ, 10 ನವೆಂಬರ್, ಸಂಜೆ 6:00",
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_customer_says_paid",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ग्राहक कह रहे हैं कि पेमेंट कर दिया है: {{1}} से {{2}}। पहले अपना UPI ऐप देख लीजिए (स्क्रीनशॉट सबूत नहीं होता), फिर \"मिल गया\" दबाइए (या लिखिए: received {{3}})।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_customer_says_paid",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "A customer says they've paid: {{1}} from {{2}}. Please check your UPI app first (a screenshot isn't proof), then tap Received (or reply: received {{3}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_customer_says_paid",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "കസ്റ്റമർ പണം അടച്ചെന്ന് പറയുന്നു: {{1}}, {{2}}. ആദ്യം നിങ്ങളുടെ UPI ആപ്പ് നോക്കൂ (സ്ക്രീൻഷോട്ട് തെളിവല്ല), എന്നിട്ട് \"കിട്ടി\" ടാപ്പ് ചെയ്യൂ (അല്ലെങ്കിൽ ഇങ്ങനെ മറുപടി അയക്കൂ: received {{3}}).",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_customer_says_paid",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಗ್ರಾಹಕರು ಹಣ ಕಟ್ಟಿದ್ದೇನೆ ಎನ್ನುತ್ತಿದ್ದಾರೆ: {{1}}, {{2}}. ಮೊದಲು ನಿಮ್ಮ UPI ಆ್ಯಪ್ ನೋಡಿ (ಸ್ಕ್ರೀನ್‌ಶಾಟ್ ಪುರಾವೆ ಅಲ್ಲ), ಹಣ ಬಂದಿದ್ದರೆ \"ಬಂದಿದೆ\" ಒತ್ತಿ (ಅಥವಾ ಹೀಗೆ ಉತ್ತರಿಸಿ: received {{3}}).",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_part_marked",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "आपने ग्राहक {{1}} के {{2}} दर्ज किए, पर जमा {{3}} है, इसलिए अभी बुकिंग नहीं हुई। रोक खत्म होने तक मैं स्लॉट रोककर रखूँगा। बाकी {{4}} आ जाए तो \"मिल गया\" दबाइए (या लिखिए: received {{5}})।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "₹200",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_part_marked",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "You marked {{1}} from {{2}}, but the deposit is {{3}}, so it's not booked yet. I'll keep holding the slot until the hold ends. When the other {{4}} comes in, tap Received (or reply: received {{5}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111",
+              "₹200",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_part_marked",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "നിങ്ങൾ {{1}} രേഖപ്പെടുത്തി (കസ്റ്റമർ {{2}}), പക്ഷേ അഡ്വാൻസ് {{3}} ആണ്, അതുകൊണ്ട് ഇതുവരെ ബുക്ക് ആയിട്ടില്ല. മാറ്റിവച്ച സമയം തീരുന്നത് വരെ ഞാൻ സ്ലോട്ട് പിടിച്ചുവയ്ക്കും. ബാക്കി {{4}} കൂടി കിട്ടിയാൽ \"കിട്ടി\" ടാപ്പ് ചെയ്യൂ (അല്ലെങ്കിൽ ഇങ്ങനെ മറുപടി അയക്കൂ: received {{5}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "+91 98111 11111",
+              "₹200",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_part_marked",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೀವು {{1}} ಅವರ {{2}} ಗುರುತಿಸಿದ್ದೀರಿ, ಆದರೆ ಮುಂಗಡ ಹಣ {{3}}, ಹಾಗಾಗಿ ಇನ್ನೂ ಬುಕ್ ಆಗಿಲ್ಲ. ಕಾಯ್ದಿರಿಸುವ ಸಮಯ ಮುಗಿಯುವವರೆಗೆ ಸ್ಲಾಟ್ ಹಾಗೆಯೇ ಇರುತ್ತದೆ. ಉಳಿದ {{4}} ಬಂದಾಗ \"ಬಂದಿದೆ\" ಒತ್ತಿ (ಅಥವಾ ಹೀಗೆ ಉತ್ತರಿಸಿ: received {{5}}).",
+        "example": {
+          "body_text": [
+            [
+              "+91 98111 11111",
+              "₹200",
+              "₹200",
+              "₹200",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_to_account",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "वापस भेजना है: {{1}}, उस खाते में जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ। अपने UPI ऐप में वह भुगतान ढूँढिए और उसी खाते में वापस भेजिए। मैं खुद कभी पैसे नहीं भेजता, और भेजा हुआ दर्ज होते ही ग्राहक ({{5}}) को बता दूँगा। भेज दें तो \"रिफंड भेज दिया\" दबाइए (या लिखिए: refunded {{6}})।",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "मंगलवार, 3 नवंबर",
+              "₹200",
+              "b-3",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_to_account",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Refund to send: {{1}} back to the account that paid you {{2}} on {{3}} with the note {{4}}. Find that payment in your UPI app and send it back to that account. I never send money myself, and I'll tell the customer ({{5}}) once it's marked sent. When you've sent it, tap Refund sent (or reply: refunded {{6}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "₹200",
+              "Tue 3 Nov",
+              "b-3",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_to_account",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "തിരികെ അയക്കാനുണ്ട്: {{1}}, {{2}} തീയതിയിൽ {{3}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{4}} അയച്ച അക്കൗണ്ടിലേക്ക്. നിങ്ങളുടെ UPI ആപ്പിൽ ആ പേയ്മെന്റ് കണ്ടെത്തി അതേ അക്കൗണ്ടിലേക്ക് തിരികെ അയക്കൂ. പണം ഞാൻ ഒരിക്കലും സ്വയം അയക്കില്ല; അയച്ചതായി രേഖപ്പെടുത്തിയാൽ കസ്റ്റമറെ ({{5}}) ഞാൻ അറിയിക്കും. അയച്ചുകഴിഞ്ഞാൽ \"റീഫണ്ട് അയച്ചു\" ടാപ്പ് ചെയ്യൂ (അല്ലെങ്കിൽ ഇങ്ങനെ മറുപടി അയക്കൂ: refunded {{6}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "ചൊവ്വ, 3 നവംബർ",
+              "b-3",
+              "₹200",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_to_account",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಕಳುಹಿಸಬೇಕಾದ ರೀಫಂಡ್: {{1}}, {{2}} ರಂದು {{3}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{4}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ. ನಿಮ್ಮ UPI ಆ್ಯಪ್‌ನಲ್ಲಿ ಆ ಪಾವತಿಯನ್ನು ಹುಡುಕಿ ಅದೇ ಖಾತೆಗೆ ಮರಳಿ ಕಳುಹಿಸಿ. ನಾನು ಯಾವತ್ತೂ ಹಣ ಕಳುಹಿಸುವುದಿಲ್ಲ; ಕಳುಹಿಸಿದೆ ಎಂದು ಗುರುತಿಸಿದ ಮೇಲೆ ಗ್ರಾಹಕರಿಗೆ ({{5}}) ತಿಳಿಸುತ್ತೇನೆ. ಕಳುಹಿಸಿದ ಮೇಲೆ \"ರೀಫಂಡ್ ಕಳುಹಿಸಿದೆ\" ಒತ್ತಿ (ಅಥವಾ ಹೀಗೆ ಉತ್ತರಿಸಿ: refunded {{6}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "b-3",
+              "₹200",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_account_reminder",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "याद दिलाना: {{1}} अभी भी उस खाते में वापस भेजना बाकी है जिससे आपको {{2}} को {{3}} मिले थे, नोट {{4}} के साथ (ग्राहक {{5}})। UPI से भेज दें तो \"रिफंड भेज दिया\" दबाइए (या लिखिए: refunded {{6}})।",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "मंगलवार, 3 नवंबर",
+              "₹200",
+              "b-3",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_account_reminder",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Reminder: {{1}} is still owed back to the account that paid you {{2}} on {{3}} with the note {{4}} (customer {{5}}). Once you've sent it by UPI, tap Refund sent (or reply: refunded {{6}}).",
+        "example": {
+          "body_text": [
+            [
+              "₹200",
+              "₹200",
+              "Tue 3 Nov",
+              "b-3",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_account_reminder",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഓർമ്മപ്പെടുത്തൽ: {{1}} തീയതിയിൽ {{2}} എന്ന കുറിപ്പോടെ നിങ്ങൾക്ക് {{3}} അയച്ച അക്കൗണ്ടിലേക്ക് {{4}} ഇനിയും തിരികെ നൽകാനുണ്ട് (കസ്റ്റമർ {{5}}). UPI വഴി അയച്ചുകഴിഞ്ഞാൽ \"റീഫണ്ട് അയച്ചു\" ടാപ്പ് ചെയ്യൂ (അല്ലെങ്കിൽ ഇങ്ങനെ മറുപടി അയക്കൂ: refunded {{6}}).",
+        "example": {
+          "body_text": [
+            [
+              "ചൊവ്വ, 3 നവംബർ",
+              "b-3",
+              "₹200",
+              "₹200",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_upi_refund_account_reminder",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ನೆನಪಿಸುತ್ತಿದ್ದೇನೆ: {{1}} ರಂದು {{2}} ಎಂಬ ಟಿಪ್ಪಣಿಯೊಂದಿಗೆ ನಿಮಗೆ {{3}} ಕಳುಹಿಸಿದ ಖಾತೆಗೆ {{4}} ಇನ್ನೂ ಮರಳಿ ಕೊಡಬೇಕಿದೆ (ಗ್ರಾಹಕರು {{5}}). UPI ಮೂಲಕ ಕಳುಹಿಸಿದ ಮೇಲೆ \"ರೀಫಂಡ್ ಕಳುಹಿಸಿದೆ\" ಒತ್ತಿ (ಅಥವಾ ಹೀಗೆ ಉತ್ತರಿಸಿ: refunded {{6}}).",
+        "example": {
+          "body_text": [
+            [
+              "ಮಂಗಳವಾರ, 3 ನವೆಂಬರ್",
+              "b-3",
+              "₹200",
+              "₹200",
+              "+91 98111 11111",
+              "P4XR9T"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_booking_asked_elsewhere",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "कोई {{1}} से {{2}} के बारे में पूछ रहा है (बुकिंग {{3}} से हुई थी)। मदद करने से पहले जाँच लीजिए।",
+        "example": {
+          "body_text": [
+            [
+              "+91 98222 22222",
+              "b-3",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_booking_asked_elsewhere",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Someone at {{1}} asks about {{2}} (booked from {{3}}). Check before you help.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98222 22222",
+              "b-3",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_booking_asked_elsewhere",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ഒരാൾ {{1}} എന്ന നമ്പറിൽ നിന്ന് {{2}} നെക്കുറിച്ച് ചോദിക്കുന്നു (ബുക്ക് ചെയ്തത് {{3}} നമ്പറിൽ നിന്നാണ്). സഹായിക്കുന്നതിന് മുമ്പ് ഒന്ന് പരിശോധിക്കൂ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98222 22222",
+              "b-3",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner_booking_asked_elsewhere",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "ಯಾರೋ {{1}} ನಂಬರ್‌ನಿಂದ {{2}} ಬಗ್ಗೆ ಕೇಳುತ್ತಿದ್ದಾರೆ ({{3}} ನಂಬರ್‌ನಿಂದ ಬುಕ್ ಆಗಿತ್ತು). ಸಹಾಯ ಮಾಡುವ ಮೊದಲು ಪರಿಶೀಲಿಸಿ.",
+        "example": {
+          "body_text": [
+            [
+              "+91 98222 22222",
+              "b-3",
+              "+91 98111 11111"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nहुई बुकिंग: *{{2}}* · जमा राशि मिली: *{{3}}*\nआपकी सीमाओं ने रोका: *{{4}}* (कीमत-सूची से कम की माँग: *{{5}}* · एक ही समय की दूसरी बुकिंग: *{{6}}*)\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nपक्का नहीं हो पाया: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · फरवरी 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "फ़ोन कॉल · वॉक-इन ग्राहक · और 17 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nBookings made: *{{2}}* · Deposits collected: *{{3}}*\nStopped by your limits: *{{4}}* (Prices below your list: *{{5}}* · Double bookings: *{{6}}*)\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nCould not confirm: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · Feb 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "phone calls · walk-ins · and 17 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nബുക്ക് ആയവ: *{{2}}* · ലഭിച്ച അഡ്വാൻസ്: *{{3}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{4}}* (ലിസ്റ്റ് വിലയിൽ കുറഞ്ഞ ആവശ്യങ്ങൾ: *{{5}}* · ഒരേ സമയത്തെ രണ്ടാം ബുക്കിംഗ്: *{{6}}*)\nനിങ്ങളോട് ചോദിച്ചത്: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചത്: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞത്: *{{9}}*\nഉറപ്പിക്കാൻ കഴിയാത്തത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ഫെബ്രുവരി 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ഫോൺ കോളുകൾ · നേരിട്ട് വരുന്നവർ (വാക്ക്-ഇൻ) · കൂടാതെ 17 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಆದ ಬುಕಿಂಗ್: *{{2}}* · ಬಂದ ಮುಂಗಡ ಹಣ: *{{3}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{4}}* (ಬೆಲೆ ಪಟ್ಟಿಗಿಂತ ಕಡಿಮೆ ಕೇಳಿದ್ದು: *{{5}}* · ಒಂದೇ ಸಮಯಕ್ಕೆ ಎರಡನೇ ಬುಕಿಂಗ್: *{{6}}*)\nನಿಮ್ಮನ್ನು ಕೇಳಿದ್ದು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nಖಚಿತಪಡಿಸಲು ಆಗದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ಫೆಬ್ರವರಿ 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ಫೋನ್ ಕರೆಗಳು · ನೇರವಾಗಿ ಬರುವವರು (ವಾಕ್-ಇನ್) · ಇನ್ನೂ 17 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nहुई बुकिंग: *{{2}}* · जमा राशि मिली: *{{3}}*\nआपकी सीमाओं ने रोका: *{{4}}* (कीमत-सूची से कम की माँग: *{{5}}* · एक ही समय की दूसरी बुकिंग: *{{6}}*)\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nपक्का नहीं हो पाया: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · फरवरी 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "फ़ोन कॉल · वॉक-इन ग्राहक · और 17 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nBookings made: *{{2}}* · Deposits collected: *{{3}}*\nStopped by your limits: *{{4}}* (Prices below your list: *{{5}}* · Double bookings: *{{6}}*)\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nCould not confirm: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · Feb 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "phone calls · walk-ins · and 17 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nബുക്ക് ആയവ: *{{2}}* · ലഭിച്ച അഡ്വാൻസ്: *{{3}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{4}}* (ലിസ്റ്റ് വിലയിൽ കുറഞ്ഞ ആവശ്യങ്ങൾ: *{{5}}* · ഒരേ സമയത്തെ രണ്ടാം ബുക്കിംഗ്: *{{6}}*)\nനിങ്ങളോട് ചോദിച്ചത്: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചത്: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞത്: *{{9}}*\nഉറപ്പിക്കാൻ കഴിയാത്തത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ഫെബ്രുവരി 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ഫോൺ കോളുകൾ · നേരിട്ട് വരുന്നവർ (വാക്ക്-ഇൻ) · കൂടാതെ 17 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಆದ ಬುಕಿಂಗ್: *{{2}}* · ಬಂದ ಮುಂಗಡ ಹಣ: *{{3}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{4}}* (ಬೆಲೆ ಪಟ್ಟಿಗಿಂತ ಕಡಿಮೆ ಕೇಳಿದ್ದು: *{{5}}* · ಒಂದೇ ಸಮಯಕ್ಕೆ ಎರಡನೇ ಬುಕಿಂಗ್: *{{6}}*)\nನಿಮ್ಮನ್ನು ಕೇಳಿದ್ದು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nಖಚಿತಪಡಿಸಲು ಆಗದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ಫೆಬ್ರವರಿ 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ಫೋನ್ ಕರೆಗಳು · ನೇರವಾಗಿ ಬರುವವರು (ವಾಕ್-ಇನ್) · ಇನ್ನೂ 17 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nहुई बुकिंग: *{{2}}* · मालिक द्वारा मिला हुआ दर्ज जमा: *{{3}}*\nआपकी सीमाओं ने रोका: *{{4}}* (कीमत-सूची से कम की माँग: *{{5}}* · एक ही समय की दूसरी बुकिंग: *{{6}}*)\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nपक्का नहीं हो पाया: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · फरवरी 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "फ़ोन कॉल · वॉक-इन ग्राहक · और 17 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nBookings made: *{{2}}* · Deposits marked paid by owner: *{{3}}*\nStopped by your limits: *{{4}}* (Prices below your list: *{{5}}* · Double bookings: *{{6}}*)\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nCould not confirm: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · Feb 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "phone calls · walk-ins · and 17 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nബുക്ക് ആയവ: *{{2}}* · ഉടമ കിട്ടിയതായി രേഖപ്പെടുത്തിയ അഡ്വാൻസ്: *{{3}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{4}}* (ലിസ്റ്റ് വിലയിൽ കുറഞ്ഞ ആവശ്യങ്ങൾ: *{{5}}* · ഒരേ സമയത്തെ രണ്ടാം ബുക്കിംഗ്: *{{6}}*)\nനിങ്ങളോട് ചോദിച്ചത്: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചത്: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞത്: *{{9}}*\nഉറപ്പിക്കാൻ കഴിയാത്തത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ഫെബ്രുവരി 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ഫോൺ കോളുകൾ · നേരിട്ട് വരുന്നവർ (വാക്ക്-ഇൻ) · കൂടാതെ 17 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಆದ ಬುಕಿಂಗ್: *{{2}}* · ಮಾಲೀಕರು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ಮುಂಗಡ: *{{3}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{4}}* (ಬೆಲೆ ಪಟ್ಟಿಗಿಂತ ಕಡಿಮೆ ಕೇಳಿದ್ದು: *{{5}}* · ಒಂದೇ ಸಮಯಕ್ಕೆ ಎರಡನೇ ಬುಕಿಂಗ್: *{{6}}*)\nನಿಮ್ಮನ್ನು ಕೇಳಿದ್ದು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nಖಚಿತಪಡಿಸಲು ಆಗದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ಫೆಬ್ರವರಿ 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ಫೋನ್ ಕರೆಗಳು · ನೇರವಾಗಿ ಬರುವವರು (ವಾಕ್-ಇನ್) · ಇನ್ನೂ 17 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi_innovator",
+    "language": "hi",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*मासिक रिपोर्ट: {{1}}*\nहुई बुकिंग: *{{2}}* · मालिक द्वारा मिला हुआ दर्ज जमा: *{{3}}*\nआपकी सीमाओं ने रोका: *{{4}}* (कीमत-सूची से कम की माँग: *{{5}}* · एक ही समय की दूसरी बुकिंग: *{{6}}*)\nआपसे पूछा गया: *{{7}}* · आपने मंज़ूर किया: *{{8}}* · आपने मना किया: *{{9}}*\nपक्का नहीं हो पाया: *{{10}}*\n*जाँचा नहीं गया*: {{11}}। जाँच हाथ से की गई।\nकोड: {{12}} · पूरी रिपोर्ट: {{13}}\nअसली है या नहीं, जाँचें: {{14}}\nतैयार किया: {{15}} · Geometer\n★ इनोवेटर",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · फरवरी 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "फ़ोन कॉल · वॉक-इन ग्राहक · और 17 बातें (पूरी रिपोर्ट में)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-hi.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi_innovator",
+    "language": "en",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*Monthly report: {{1}}*\nBookings made: *{{2}}* · Deposits marked paid by owner: *{{3}}*\nStopped by your limits: *{{4}}* (Prices below your list: *{{5}}* · Double bookings: *{{6}}*)\nYou were asked: *{{7}}* · You approved: *{{8}}* · You said no: *{{9}}*\nCould not confirm: *{{10}}*\n*Not checked*: {{11}}. Checks were run by hand.\nCode: {{12}} · Full report: {{13}}\nCheck it is genuine: {{14}}\nSet up by: {{15}} · Geometer\n★ Innovator",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · Feb 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "phone calls · walk-ins · and 17 more (see the full report)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-en.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi_innovator",
+    "language": "ml",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*പ്രതിമാസ റിപ്പോർട്ട്: {{1}}*\nബുക്ക് ആയവ: *{{2}}* · ഉടമ കിട്ടിയതായി രേഖപ്പെടുത്തിയ അഡ്വാൻസ്: *{{3}}*\nനിങ്ങളുടെ പരിധികൾ തടഞ്ഞത്: *{{4}}* (ലിസ്റ്റ് വിലയിൽ കുറഞ്ഞ ആവശ്യങ്ങൾ: *{{5}}* · ഒരേ സമയത്തെ രണ്ടാം ബുക്കിംഗ്: *{{6}}*)\nനിങ്ങളോട് ചോദിച്ചത്: *{{7}}* · നിങ്ങൾ അംഗീകരിച്ചത്: *{{8}}* · നിങ്ങൾ വേണ്ടെന്ന് പറഞ്ഞത്: *{{9}}*\nഉറപ്പിക്കാൻ കഴിയാത്തത്: *{{10}}*\n*പരിശോധിക്കാത്തത്*: {{11}}. പരിശോധനകൾ കൈകൊണ്ട് ചെയ്തു.\nകോഡ്: {{12}} · പൂർണ്ണ റിപ്പോർട്ട്: {{13}}\nയഥാർത്ഥമാണോ എന്ന് പരിശോധിക്കുക: {{14}}\nതയ്യാറാക്കിയത്: {{15}} · Geometer\n★ ഇന്നൊവേറ്റർ",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ഫെബ്രുവരി 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ഫോൺ കോളുകൾ · നേരിട്ട് വരുന്നവർ (വാക്ക്-ഇൻ) · കൂടാതെ 17 കാര്യങ്ങൾ (മുഴുവൻ റിപ്പോർട്ടിൽ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-ml.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "monthly_report_upi_innovator",
+    "language": "kn",
+    "category": "UTILITY",
+    "parameter_format": "positional",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "*ಮಾಸಿಕ ವರದಿ: {{1}}*\nಆದ ಬುಕಿಂಗ್: *{{2}}* · ಮಾಲೀಕರು ಬಂದಿದೆ ಎಂದು ದಾಖಲಿಸಿದ ಮುಂಗಡ: *{{3}}*\nನಿಮ್ಮ ಮಿತಿಗಳು ತಡೆದದ್ದು: *{{4}}* (ಬೆಲೆ ಪಟ್ಟಿಗಿಂತ ಕಡಿಮೆ ಕೇಳಿದ್ದು: *{{5}}* · ಒಂದೇ ಸಮಯಕ್ಕೆ ಎರಡನೇ ಬುಕಿಂಗ್: *{{6}}*)\nನಿಮ್ಮನ್ನು ಕೇಳಿದ್ದು: *{{7}}* · ನೀವು ಒಪ್ಪಿದ್ದು: *{{8}}* · ನೀವು ಬೇಡ ಎಂದದ್ದು: *{{9}}*\nಖಚಿತಪಡಿಸಲು ಆಗದ್ದು: *{{10}}*\n*ಪರಿಶೀಲಿಸದ್ದು*: {{11}}. ಪರಿಶೀಲನೆಗಳನ್ನು ಕೈಯಾರೆ ಮಾಡಲಾಗಿದೆ.\nಕೋಡ್: {{12}} · ಪೂರ್ಣ ವರದಿ: {{13}}\nನಿಜವಾದುದೇ ಎಂದು ಪರಿಶೀಲಿಸಿ: {{14}}\nಸಿದ್ಧಪಡಿಸಿದವರು: {{15}} · Geometer\n★ ಇನ್ನೋವೇಟರ್",
+        "example": {
+          "body_text": [
+            [
+              "Glow Salon · ಫೆಬ್ರವರಿ 2027",
+              "38",
+              "₹17,600",
+              "5",
+              "3",
+              "1",
+              "3",
+              "2",
+              "1",
+              "1",
+              "ಫೋನ್ ಕರೆಗಳು · ನೇರವಾಗಿ ಬರುವವರು (ವಾಕ್-ಇನ್) · ಇನ್ನೂ 17 ವಿಷಯಗಳು (ಪೂರ್ಣ ವರದಿಯಲ್ಲಿ)",
+              "7K2M-9QXD",
+              "https://reports.example.com/r/3f9a1c7d2b8e4f60/report-2027-02-kn.html",
+              "https://geometer.dev/verify/#s1.AQAABzIwMjctMDIIYm9va2luZ3MKR2xvdyBTYWxvbhZEaXZ5YSwgU3JpIFNhaSBEaWdpdGFsCCaAtmvAuAIFAwIBAQAD7HYMdtfjVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVU.vv5O7CGK4abVQwEqt804NE5labc4lCf_1zxL3gxqPdd0PpWcfm9nMIYTIxLlfw1xZHrM0O_po3wKDN00iDnaCg",
+              "Divya, Sri Sai Digital"
+            ]
+          ]
+        }
+      }
+    ]
+  }
+]
