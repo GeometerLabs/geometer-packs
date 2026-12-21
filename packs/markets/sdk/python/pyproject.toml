@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geometer-markets"
+version = "0.1.0"
+description = "Self-hosted strategy SDK and Order Guard client for Geometer Markets."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [
+  { name = "Geometer Labs" },
+]
+keywords = ["trading", "order-guard", "risk-limits", "backtest", "geometer-markets"]
+classifiers = [
+  "Private :: Do Not Upload",
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: MacOS",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+dependencies = []
+
+[project.scripts]
+geometer-markets = "geometer_markets.cli:main"
+
+[project.urls]
+Homepage = "https://markets.geometer.dev"
+Documentation = "https://docs.geometer.dev/markets/"
+Releases = "https://markets.geometer.dev/releases"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["geometer_markets*"]
+
+[tool.setuptools.package-data]
+geometer_markets = ["bin/*"]

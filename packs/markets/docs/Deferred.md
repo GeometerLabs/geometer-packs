@@ -1,0 +1,19 @@
+# Geometer Markets: Deferred Items
+
+- **Date:** 2026-12-05
+- **Purpose:** Explicit register of scope deliberately deferred out of early phases so nothing is forgotten and no premature complexity leaks into Phase 0–4.
+
+---
+
+| # | Item | Deferred From | Target Phase / Trigger | Reason & Current Guardrail |
+|---|---|---|---|---|
+| **D1** | **Stripping inert perpetual / ADL / liquidation logic from `core/sim`** | Phase 0 (Dedun copy) | Post-Phase 4 cleanup | In Dedun, `core/sim`'s margin, liquidation, and ADL code lives tightly coupled in one package with spot/derivatives matching. Removing crypto-only `runtime/schedule.go`, `runtime/protect.go`, `hedge.go`, `risk/collateral.go`, and `costs/funding.go` happens in Phase 0, while inert `sim` perp branches stay uninvoked. **Guardrail:** A Phase 4 test fails if any Indian cash or F&O backtest emits a funding, margin-call, or liquidation event. |
+| **D2** | **Upstox drop-in API and other broker drop-in APIs** | Phase 1 / Phase 3a | Phase 3b (Upstox); on user demand (Fyers, XTS, Noren) | Phase 1 and 3a focus on the universal Geometer Order API (`/v1/...`) plus the Zerodha Kite Connect v3 drop-in (`/kite/...`), covering the largest retail Python bot base first. |
+| **D3** | **AngelOne and Dhan broker adapters** | Phase 3 | Post-Phase 3b (when users ask) | Fair already has working adapters for Zerodha, Upstox, XTS/Composite, Noren, Fyers, and Groww; AngelOne and Dhan require fresh adapter builds and live accounts. |
+| **D4** | **AWS static address provisioning (`address create --aws`)** | Phase 2 | Phase 3b | Fair's proven Terraform/egress design targets Google Cloud (`asia-south1`). Phase 2 delivers `address create --gcp` and generic `address use <ipv6>` (which already works on any AWS/Lightsail/EC2 Linux VM manually). |
+| **D5** | **WhatsApp daily report delivery via Geometer Agents** | Phase 1 | Post-Phase 5 integration | Phase 1 delivers the daily report as local HTML/JSON files plus user-configured SMTP email so there is zero external runtime dependency on Geometer Agents. |
+| **D6** | **Phase 6 hosted IPv6 egress pool (paid add-on)** | Phase 2 | Phase 6 (requires owner's explicit yes + legal answers L2 and L3) | Self-hosted Mumbai VM (`address create --gcp`) satisfies static IP requirements immediately with zero Geometer operational custody or recurring infra cost. Phase 6 will add a custom Go mTLS HTTPS `CONNECT` proxy (no Squid / no GPLv2) across two `asia-south1` VMs with reserved `/96` IPv6 space. |
+| **D7** | **Kite GTT orders (`/kite/gtt/*`) and position conversion (`PUT /kite/portfolio/positions`)** | Phase 1 / Phase 3a | Post-Phase 3a (if users need it) | GTT triggers fire outside real-time pre-trade checks, and MIS↔NRML/CNC conversion alters product/margin exposure. Both are refused fail-closed on `/kite/*` in v1 (ADR 2) rather than forwarded unguarded. |
+| **D8** | **B2B broker compliance / IP-audit product line** | All initial phases | Post-retail launch | Mentioned in Product Plan §5 (~₹15–30 per API client/month for brokers auditing algo clients); explicitly out of scope until the retail self-hosted product is proven. |
+| **D9** | **Bot-builder / multi-client managed deployment mode** | All initial phases | Gated on Legal Question L1 | Running bots for other people's capital is a regulated activity; Geometer Markets targets individual self-directed traders (and family accounts under Pro) until L1 is resolved. |
+| **D10** | **Year-end chartered-accountant tax export integration** | Phase 1 | Post-Phase 4 (reusing Geometer Agents' accounting module where it fits) | Daily records and itemized fills already capture every charge line (`brokerage`, `stt`, `exchange_txn`, `sebi_fee`, `stamp_duty`, `gst`, `rate_card_version`), making the year-end export a clean downstream transform over verified chains. |

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AP2 Payment Mandate Claims",
+  "description": "Pinned reference schema for FIDO/AP2 W3C Verifiable Credential payment mandate claims.",
+  "type": "object",
+  "required": ["mandate_id", "iss", "aud", "currency", "max_amount_minor", "exp"],
+  "properties": {
+    "mandate_id": { "type": "string" },
+    "iss": { "type": "string" },
+    "sub": { "type": "string" },
+    "aud": { "type": "string" },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "max_amount_minor": { "type": "integer", "minimum": 1 },
+    "nbf": { "type": "integer" },
+    "exp": { "type": "integer" },
+    "allowed_skus": { "type": "array", "items": { "type": "string" } },
+    "allowed_categories": { "type": "array", "items": { "type": "string" } },
+    "cart_sha256": { "type": "string" }
+  }
+}

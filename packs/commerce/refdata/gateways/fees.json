@@ -1,0 +1,24 @@
+{
+  "version": "2026-12-06",
+  "gateways": {
+    "razorpay": {
+      "currency": "INR",
+      "mdr_bps": 200,
+      "fixed_minor": 0,
+      "gst_on_fee_bps": 1800,
+      "upi_mdr_bps": 0
+    },
+    "stripe": {
+      "currency": "USD",
+      "mdr_bps": 290,
+      "fixed_minor": 30,
+      "gst_on_fee_bps": 0
+    },
+    "shadowpay": {
+      "currency": "INR",
+      "mdr_bps": 200,
+      "fixed_minor": 0,
+      "gst_on_fee_bps": 1800
+    }
+  }
+}

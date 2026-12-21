@@ -1,0 +1,28 @@
+services:
+  db:
+    image: mariadb:11
+    environment:
+      MYSQL_ROOT_PASSWORD: wc_root_dev_password
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: wc_dev_password
+  wordpress:
+    image: wordpress:6-php8.2-apache
+    depends_on: [db]
+    ports:
+      - "127.0.0.1:8088:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wc_dev_password
+      WORDPRESS_DB_NAME: wordpress
+  geometer-commerce:
+    build:
+      context: ../..
+      dockerfile: deploy/Dockerfile
+    ports:
+      - "127.0.0.1:8080:8080"
+    command: ["serve", "-dir", "/data", "-public-addr", "0.0.0.0:8080", "-admin-addr", "127.0.0.1:8081"]
+    read_only: true
+    volumes:
+      - ./data:/data
