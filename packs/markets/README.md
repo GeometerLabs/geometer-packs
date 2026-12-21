@@ -15,13 +15,17 @@ Apache-2.0 pure-Go deterministic trading & pre-trade risk kernel, crash-test sce
   - `attest/` — Local `Ed25519` hash-chain checkpoints and OpenTimestamps helpers.
 - [`scenarios/`](scenarios/) — The 13 Phase 1 safety & integrity crash scenarios (`scenarios.json` + `README.md`), including OPS bursts, fat-finger caps, daily loss limits, 5-loss cooloffs, terminal stop switch under load, bot privilege escalation, `outcome_unknown` recovery, duplicate `client_order_id`, naked short options, silent strategy subprocesses, tampered records, and outside-order detection.
 - [`refdata/`](refdata/) — Dated, sourced exchange (`venues/`) and broker (`brokers/`) reference data (data only, no executable code).
+- [`explore/`](explore/) — `geo/2` state-space exploration world wired to `../core`, `geometer-sdk/go`, and `geometer-enterprise/verticals/markets-app`.
+- [`sdk/python/`](sdk/python/) — Open-source Python SDK (`geometer-markets`) for strategy authoring, backtesting, and guard-client calls.
+- [`examples/`](examples/) & [`docs/`](docs/) — Go and Python example strategies, synthetic data fixtures, threat model, compliance notes, and ADRs.
 
 ## Standalone Verification
 
-`packs/markets/core/` is 100% standalone with zero third-party Go dependencies:
+`packs/markets/core/` is 100% standalone with zero third-party Go dependencies, and `packs/markets/explore/` verifies the `geo/2` exploration adapter:
 
 ```sh
 (cd packs/markets/core && GOWORK=off go test -count=1 ./...)
+(cd packs/markets/explore && GOWORK=off go test -count=1 ./...)
 ```
 
 ## Tools-Only Boundary

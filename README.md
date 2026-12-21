@@ -1,34 +1,74 @@
-# Geometer Domain Packs & Go Build Tools (`geometer-packs`)
+# Geometer Domain Packs, Open-Source Agent Templates & Build Tools (`geometer-packs`)
 
-**Reusable Apache-2.0 industry domain packs, pure-Go policy kernels, `geometer.charter/1` boundaries, and unified Go build-governance tools.**
+**One Apache-2.0 home for Geometer's reusable industry domain packs (`packs/`), all 16 open-source Agent Templates and Go Shop Desk runtimes (`templates/`), and unified Go build-governance tools (`tools/`).**
 
-`geometer-packs` collects Geometer's open-source vertical rule kernels and build-time governance tools in one clean Apache-2.0 repository. Every domain kernel in this repository is pure, deterministic, and offline-testable — with zero network, filesystem, clock, or third-party dependencies in its core packages.
+Everything in `geometer-packs` is licensed under the **Apache License 2.0**, designed to be inspected, forked, tested offline, and deployed with zero cloud lock-in.
 
 ---
 
-## Pack Catalog
+## Repository Overview
 
-| Pack | Charter ID | Target Level | Included Components | Standalone Test Command |
+| Area | Path | Purpose | Quick Verification |
+| --- | --- | --- | --- |
+| **Industry Domain Packs** | [`packs/`](packs/) | Pure-Go deterministic policy kernels, `geometer.charter/1` boundaries, `geo/2` exploration worlds, crash scenarios, reference data, SDKs, and examples across Commerce, Markets, Payments, and SecOps. | See Pack Catalog below |
+| **Open-Source Agent Templates** | [`templates/`](templates/README.md) | All **16 Apache-2.0 Agent Templates** for both global Builders and local Streetlist Operators, **12 single-binary Go Shop Desk runtimes** (`templates/go/cmd/...`), shared `modules/`, `prices/`, and turnkey `bundle/`. | `(cd templates/go && GOWORK=off go build ./cmd/... && GOWORK=off go test -count=1 ./...)` |
+| **Unified Build-Governance Tools** | [`tools/`](tools/README.md) | Pure stdlib Go CI tools: `layercheck`, `licensecheck`, and `wordcheck` (`github.com/GeometerLabs/geometer-packs/tools`). | `(cd tools && GOWORK=off go test -count=1 ./...)` |
+
+---
+
+## 1. Industry Domain Packs (`packs/`)
+
+Every pure-Go core kernel in `packs/` is deterministic and offline-testable — zero network, filesystem, wall-clock, or third-party dependencies in its core packages.
+
+| Pack | Charter ID | Target Level | Included Components | Test Command |
 | --- | --- | :---: | --- | --- |
-| [`packs/commerce`](packs/commerce/) | `commerce.bounded-money-ops` | `G4` | Pure-Go `core/` (decimal, money, catalog, cart, promo, guard, mandate, claim, attest), `lint/` (ACP/UCP validator), `vectors/`, `explore/` (`geo/2` worlds), `geometer.charter.json` | `(cd packs/commerce/core && GOWORK=off go test -count=1 ./...) && (cd packs/commerce/lint && GOWORK=off go test -count=1 ./...)` |
-| [`packs/markets`](packs/markets/) | `markets.order-guard` | `G4` | Pure-Go `core/` (decimal, money, risk, optrisk, optionchain, costs/india, order, ledger, sim, backtest, gauntlet, attest), `scenarios/` (13 crash scenarios), `refdata/` (NSE/BSE/broker data), `geometer.charter.json` | `(cd packs/markets/core && GOWORK=off go test -count=1 ./...)` |
-| [`packs/payments`](packs/payments/) | `payments.at-most-once-payout` | `G4` | `geometer.charter.json` & fault-scenario spec for at-most-once refund & booking payouts under `timeout_after_effect` lost-reply faults (`refunddesk` model) | Validate charter against `geometer-spec` (`geometer.charter/1`) |
+| [`packs/commerce`](packs/commerce/) | `commerce.bounded-money-ops` | `G4` | Pure-Go `core/` (decimal, money, catalog, cart, promo, guard, mandate, claim, attest), `lint/` (ACP/UCP validator), `vectors/`, `explore/` (`geo/2` worlds), `scenarios/`, `refdata/`, `examples/`, `docs/`, `geometer.charter.json` | `(cd packs/commerce/core && GOWORK=off go test -count=1 ./...) && (cd packs/commerce/lint && GOWORK=off go test -count=1 ./...) && (cd packs/commerce/explore && GOWORK=off go test -count=1 ./...)` |
+| [`packs/markets`](packs/markets/) | `markets.order-guard` | `G4` | Pure-Go `core/` (decimal, money, risk, optrisk, optionchain, costs/india, order, ledger, sim, backtest, gauntlet, attest), `scenarios/` (13 crash scenarios), `refdata/` (NSE/BSE/broker data), `sdk/python/`, `explore/` (`geo/2` world), `examples/`, `docs/`, `geometer.charter.json` | `(cd packs/markets/core && GOWORK=off go test -count=1 ./...) && (cd packs/markets/explore && GOWORK=off go test -count=1 ./...)` |
+| [`packs/payments`](packs/payments/) | `payments.at-most-once-payout` | `G4` | `geometer.charter.json` & `explore/` (`geo/2` DPOR worlds for `refunddesk`, `bookings`, and `orders-jobs` lost-reply & timer races wired directly to `templates/go`) | `(cd packs/payments/explore && GOWORK=off go test -count=1 ./...)` |
 | [`packs/secops`](packs/secops/) | `secops.alert-triage` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `severity_guard.go` implementing High/Critical human-handoff & disruptive containment gating | `(cd packs/secops && GOWORK=off go test -count=1 ./...)` |
 
-## Unified Go Build-Governance Tools (`tools/`)
+---
+
+## 2. Open-Source Agent Templates (`templates/`)
+
+[`templates/`](templates/README.md) is the canonical Apache-2.0 home for all **16 ready-to-run Agent Templates**, serving both **global Builders** and **local Streetlist Operators**:
+
+- **Template Catalog (`templates/{commerce,education,support,public,community}/`)** — Settings examples, guard specs, hand-checks, tests, and localized operator sell guides (`en`, `hi`, `ml`, `kn`) across 4 categories:
+  1. *Invoices, dues, and credit*: Outstanding invoice follow-up, Credit book (*khata* mode), Fee and dues collection.
+  2. *Jobs, bookings, and orders*: Repair & alteration job card, Bookings, Orders (incl. bakery batch sheet), Stock orders, Shop of several parts, Free Streetlist listings.
+  3. *Cohorts and support desks*: Policy-and-refund desk, Enrolment and access desk.
+  4. *Village, community, and public-access learning*: Community fund book, Official letter & document checklist desk, Study explainer (Wikipedia & NCERT), Everyday English practice, Bill/warranty vault, Mandi net-price tracker.
+- **12 Single-Binary Go Shop Desk Runtimes (`templates/go/`)** — `cmd/bookings`, `cmd/orders`, `cmd/fees`, `cmd/stock-orders`, `cmd/parts`, `cmd/listings`, `cmd/refund-desk`, `cmd/jobs`, `cmd/desk`, `cmd/study`, `cmd/vault`, `cmd/mandi`.
+- **Shared Runtime Modules (`templates/modules/`)**, **Price Lists (`templates/prices/`)**, and **Turnkey Deploy Bundle (`templates/bundle/`)**.
+
+2-command local quickstart (zero paid accounts):
+
+```sh
+(cd templates/go && GOWORK=off go build -o bin/ ./cmd/...)
+node --test templates/commerce/jobs/test/ && node templates/commerce/jobs/scripts/hand-check.ts
+```
+
+See [`templates/README.md`](templates/README.md) for the full 16-template table and operator walkthrough.
+
+---
+
+## 3. Unified Go Build-Governance Tools (`tools/`)
 
 Module: `github.com/GeometerLabs/geometer-packs/tools` (pure Go stdlib, zero external dependencies).
 
 Replaces duplicated per-repo copies across Commerce and Markets with one maintained, rules-parameterized toolchain:
 
-- **`tools/cmd/layercheck`** — Enforces Go import/call purity (`deny_std`, `deny_calls`, `allow_internal`, `allow_third_party`), file-extension boundaries, and optional Python import rules via `--rules <rules.json>`. Ships verified presets for Commerce, Markets, and `geometer-packs` under `tools/layercheck/rules/`.
+- **`tools/cmd/layercheck`** — Enforces Go import/call purity (`deny_std`, `deny_calls`, `allow_internal`, `allow_third_party`), file-extension boundaries, and optional Python import rules via `--rules <rules.json>` across both `go.work` workspaces and standalone `go.mod` trees. Ships verified presets under `tools/layercheck/rules/{commerce,markets,packs}.rules.json`.
 - **`tools/cmd/licensecheck`** — Offline third-party dependency licence scanner for Go workspaces (`go.work` or `go.mod`) and optional Python SDKs. Rejects AGPL, GPL, LGPL, MPL, and unknown/unverified licences.
 - **`tools/cmd/wordcheck`** — Domain claim and wording discipline checker across Markdown, Go string literals (AST-aware), Python comments/strings, and templates via `--rules <rules.json>` or `--preset commerce|markets`.
 
-Run the unified tools test suite:
+Run the unified tools test suite and verify `geometer-packs` purity:
 
 ```sh
 (cd tools && GOWORK=off go test -count=1 ./...)
+(cd tools && GOWORK=off go run ./cmd/layercheck --root .. --rules layercheck/rules/packs.rules.json)
+(cd tools && GOWORK=off go run ./cmd/layercheck --root ../packs/commerce --rules layercheck/rules/commerce.rules.json)
+(cd tools && GOWORK=off go run ./cmd/layercheck --root ../packs/markets --rules layercheck/rules/markets.rules.json)
 ```
 
 ---
@@ -38,25 +78,13 @@ Run the unified tools test suite:
 Follow these five steps to add a new Apache-2.0 industry domain pack under `packs/<domain>/`:
 
 1. **Create the directory & charter (`2 min`):**
-   Create `packs/<domain>/geometer.charter.json` using `"spec": "geometer.charter/1"`. Declare:
-   - `owner`: accountable human role, approval system, and contact.
-   - `action`: the side-effecting operation and authoritative `system_of_record`.
-   - `autonomy`: explicit `allow`, `require_human`, `forbid`, and `on_unknown_outcome` (`reconcile_first` or `hold_for_human` — never blind retry).
-   - `tests`: required fault classes (`timeout_after_effect`, `duplicate_delivery`, `concurrent_race`, etc.) and reproducible `runner` command.
-   - `coverage`: both `covered_paths` and a non-empty `exclusions` list (honesty boundary).
-
+   Create `packs/<domain>/geometer.charter.json` using `"spec": "geometer.charter/1"` declaring `owner`, `action` (`system_of_record`), `autonomy` (`allow`, `require_human`, `forbid`, `on_unknown_outcome`), `tests`, and `coverage` (`covered_paths` + non-empty `exclusions`).
 2. **Initialize a pure-Go kernel (`3 min`):**
-   Create `packs/<domain>/go.mod` (`module github.com/GeometerLabs/geometer-packs/packs/<domain>`) with zero external dependencies. Write your guard evaluation function taking explicit policy, request, and `now time.Time` parameters — **never** call `time.Now()`, `os`, `net`, or `math/rand`. See [`packs/secops/severity_guard.go`](packs/secops/severity_guard.go) as a minimal reference template.
-
+   Create `packs/<domain>/go.mod` (`module github.com/GeometerLabs/geometer-packs/packs/<domain>`) with zero external dependencies. Pass explicit `now time.Time` parameters — **never** call `time.Now()`, `os`, `net`, or `math/rand`. See [`packs/secops/severity_guard.go`](packs/secops/severity_guard.go) as a minimal reference template.
 3. **Write deterministic negative & boundary tests (`3 min`):**
-   Add `<domain>_guard_test.go` covering:
-   - Autonomous allow path within numeric/scope bounds.
-   - Human-handoff trigger and bound approval verification (expired, unauthorized, and mismatched approvals must fail closed).
-   - Unknown/malformed enums or missing required fields failing closed.
-
+   Add `<domain>_guard_test.go` covering autonomous allow bounds, bound human approvals (expired/unauthorized/mismatched fail closed), and malformed/unknown inputs.
 4. **Wire layer & wording governance (`1 min`):**
-   Add your pack's purity rule to `tools/layercheck/rules/packs.rules.json` (or a dedicated `packs/<domain>/layercheck.rules.json`) and, if your industry has regulated claim restrictions, add a `wordcheck` rules JSON file.
-
+   Add your pack's purity rule to `tools/layercheck/rules/packs.rules.json` (or a dedicated `packs/<domain>/layercheck.rules.json`).
 5. **Verify offline & document (`1 min`):**
    ```sh
    (cd packs/<domain> && GOWORK=off go test -count=1 ./...)

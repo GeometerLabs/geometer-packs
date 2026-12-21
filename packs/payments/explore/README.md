@@ -1,15 +1,15 @@
-# `agents/go/explore` — `geo-search` + `geo-replay` Adapter for Go Shop Runtimes
+# `packs/payments/explore` — `geo-search` + `geo-replay` Adapter for Go Shop Runtimes
 
-Standalone Go module (`github.com/GeometerLabs/agents/go/explore`) that wires Geometer's `geo/2` stdio adapter protocol (`geo explore`, `geo ci`, `geo replay`) directly onto the production Go shop runtimes (`internal/bookings`, `internal/refunddesk`, `internal/orders`, `internal/jobs`) with fresh SQLite databases per trial, virtual clocks (`TimerAlternative`), and lost-acknowledgement fault injection (`FaultAlternative` `timeout_after_effect`).
+Standalone Go module (`github.com/GeometerLabs/agents/go/explore`) that wires Geometer's `geo/2` stdio adapter protocol (`geometer-sdk/go`, `geo explore`, `geo ci`, `geo replay`) directly onto the production Go shop runtimes in [`../../../templates/go/`](../../../templates/go/) (`internal/bookings`, `internal/refunddesk`, `internal/orders`, `internal/jobs`) with fresh SQLite databases per trial, virtual clocks (`TimerAlternative`), and lost-acknowledgement fault injection (`FaultAlternative` `timeout_after_effect`).
 
-Because `agents/go/explore` has its own `go.mod`, `agents/go/go.mod` and the production `FROM scratch` shop binaries remain completely untouched with zero extra dependencies.
+Because `packs/payments/explore` has its own `go.mod`, `templates/go/go.mod` and the production `FROM scratch` shop binaries remain completely untouched with zero extra dependencies.
 
 ## Build & Test
 
 ```bash
-cd agents/go/explore
-go test -v ./...
-go build -o /tmp/agents-explore-adapter .
+cd packs/payments/explore
+GOWORK=off go test -count=1 -v ./...
+GOWORK=off go build -o /tmp/agents-explore-adapter .
 ```
 
 ## Modes
@@ -22,7 +22,7 @@ go build -o /tmp/agents-explore-adapter .
 
 ## Running `geo explore`, `geo replay`, and `geo ci`
 
-Assuming `GEO` points to the compiled `geo` CLI binary (e.g. `monorepo/target/debug/geo`):
+Assuming `GEO` points to the compiled `geo` CLI binary (e.g. `geometer/target/debug/geo`):
 
 ### 1. Bookings timer + lost-ack race (clean vs buggy + shrink + replay)
 

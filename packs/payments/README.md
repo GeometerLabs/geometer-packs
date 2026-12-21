@@ -6,7 +6,13 @@ Apache-2.0 `geometer.charter/1` specification and fault-scenario reference for *
 
 Payment and booking-refund workflows fail catastrophically under one classic distributed-systems sequence: a worker sends a payout to an upstream payment gateway, the gateway commits the money movement, the HTTP acknowledgement is lost in transit (`timeout_after_effect`), and a concurrent retry or webhook fires before upstream billing state has caught up.
 
-[`geometer.charter.json`](geometer.charter.json) codifies the operational boundary and three core invariants extracted from Geometer's `refunddesk` DPOR exploration world (`agents/go/explore/refunddesk_world.go`).
+[`geometer.charter.json`](geometer.charter.json) codifies the operational boundary and three core invariants enforced by the live `geo/2` DPOR exploration worlds in [`explore/`](explore/) (`refunddesk_world.go`, `bookings_world.go`, and `orders_jobs_world.go`), wired directly to [`templates/go/`](../../templates/go/) and `geometer-sdk/go`.
+
+## Standalone Verification
+
+```sh
+(cd packs/payments/explore && GOWORK=off go test -count=1 ./...)
+```
 
 ## Core Invariants
 
