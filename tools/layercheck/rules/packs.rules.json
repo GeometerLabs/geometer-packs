@@ -12,8 +12,10 @@
   ],
   "files": [
     {"name": "commerce core holds Go only", "under": "packs/commerce/core", "deny_ext": [".py", ".js", ".ts"]},
+    {"name": "commerce refdata holds data, not code", "under": "packs/commerce/refdata", "deny_ext": [".go", ".py", ".js", ".ts", ".sh"]},
     {"name": "markets core holds Go only", "under": "packs/markets/core", "deny_ext": [".py", ".js", ".ts"]},
     {"name": "markets refdata holds data, not code", "under": "packs/markets/refdata", "deny_ext": [".go", ".py", ".js", ".ts", ".sh"]},
+    {"name": "markets python sdk holds no Go", "under": "packs/markets/sdk/python", "deny_ext": [".go"]},
     {"name": "secops pack holds Go, JSON, and docs only", "under": "packs/secops", "deny_ext": [".py", ".js", ".ts", ".sh"]}
   ],
   "baseline": []

@@ -9,7 +9,7 @@ import (
 
 	"github.com/GeometerLabs/markets/app/stresscheck"
 	"github.com/GeometerLabs/markets/explore"
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
 )
 
 func main() {

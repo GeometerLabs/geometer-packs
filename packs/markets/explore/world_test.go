@@ -4,7 +4,7 @@ import (
 	"testing"
 
 	"github.com/GeometerLabs/markets/app/stresscheck"
-	"github.com/GeometerLabs/monorepo/contracts/go/geocontracts"
+	"github.com/GeometerLabs/geometer-sdk/go/geocontracts"
 )
 
 func testCtx(gen uint64) geocontracts.ExecutionContext {

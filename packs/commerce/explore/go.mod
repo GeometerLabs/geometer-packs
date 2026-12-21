@@ -6,7 +6,7 @@ require (
 	github.com/GeometerLabs/commerce/adapters v0.0.0
 	github.com/GeometerLabs/commerce/app v0.0.0
 	github.com/GeometerLabs/commerce/core v0.0.0
-	github.com/GeometerLabs/monorepo/contracts/go v0.0.0
+	github.com/GeometerLabs/geometer-sdk/go v0.0.0
 )
 
 require (
@@ -23,10 +23,13 @@ require (
 )
 
 replace (
-	github.com/GeometerLabs/commerce/adapters => ../../../../commerce/adapters
-	github.com/GeometerLabs/commerce/app => ../../../../commerce/app
+	// Pure-Go Commerce domain kernel and ACP/UCP linter live in this pack.
 	github.com/GeometerLabs/commerce/core => ../core
 	github.com/GeometerLabs/commerce/lint => ../lint
-	github.com/GeometerLabs/commerce/verify => ../../../../commerce/verify
-	github.com/GeometerLabs/monorepo/contracts/go => ../../../../monorepo/contracts/go
+	// Canonical geo/2 adapter & contract SDK lives in sibling geometer-sdk repo.
+	github.com/GeometerLabs/geometer-sdk/go => ../../../../geometer-sdk/go
+	// Explore worlds exercise commerce/app/explorebridge & adapters/ports in geometer-enterprise.
+	github.com/GeometerLabs/commerce/app => ../../../../geometer-enterprise/verticals/commerce-app
+	github.com/GeometerLabs/commerce/adapters => ../../../../geometer-enterprise/verticals/commerce-app/adapters
+	github.com/GeometerLabs/commerce/verify => ../../../../geometer-enterprise/verticals/commerce-app/verify
 )

@@ -13,7 +13,7 @@ import (
 	"sync"
 	"syscall"
 
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
 )
 
 type cleanupWorld interface {

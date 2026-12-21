@@ -7,6 +7,10 @@
 //
 // Architectural boundary: pure Go stdlib only, zero I/O, zero wall-clock calls,
 // zero randomness (Ed25519 signing is deterministic; keys are generated outside core).
+//
+// Shared primitive: see github.com/GeometerLabs/geometer-sdk/go/geoattest for the
+// canonical cross-domain Ed25519 hash-chain primitive. This domain-owned package
+// preserves commerce pure-core zero-dependency isolation and exported API stability.
 package attest
 
 import (

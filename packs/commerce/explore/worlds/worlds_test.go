@@ -5,8 +5,8 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
-	"github.com/GeometerLabs/monorepo/contracts/go/geocontracts"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geocontracts"
 )
 
 func runSchedule(t *testing.T, w geoadapter.World, choices []string) []geoadapter.ObservationSpec {

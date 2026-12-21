@@ -23,6 +23,10 @@
 //   - Verification needs only the entries, the checkpoints and the public
 //     key, and reports the first point where the record stops being
 //     consistent.
+//
+// Shared primitive: see github.com/GeometerLabs/geometer-sdk/go/geoattest for the
+// canonical cross-domain Ed25519 hash-chain primitive. This domain-owned package
+// preserves markets pure-core zero-dependency isolation and exported API stability.
 package attest
 
 import (

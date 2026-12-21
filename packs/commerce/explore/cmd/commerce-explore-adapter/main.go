@@ -26,7 +26,7 @@ import (
 	"os"
 
 	"github.com/GeometerLabs/commerce/explore/worlds"
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
 )
 
 func main() {

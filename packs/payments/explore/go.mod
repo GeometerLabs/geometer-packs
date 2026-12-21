@@ -4,7 +4,7 @@ go 1.27
 
 require (
 	github.com/GeometerLabs/agents/go v0.0.0
-	github.com/GeometerLabs/monorepo/contracts/go v0.0.0
+	github.com/GeometerLabs/geometer-sdk/go v0.0.0
 )
 
 require (
@@ -33,6 +33,8 @@ require (
 )
 
 replace (
-	github.com/GeometerLabs/agents/go => ..
-	github.com/GeometerLabs/monorepo/contracts/go => ../../../monorepo/contracts/go
+	// Production Go Shop Desk runtimes live in this repo under templates/go.
+	github.com/GeometerLabs/agents/go => ../../../templates/go
+	// Canonical geo/2 adapter & contract SDK lives in sibling geometer-sdk repo.
+	github.com/GeometerLabs/geometer-sdk/go => ../../../../geometer-sdk/go
 )

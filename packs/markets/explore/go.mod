@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/GeometerLabs/markets/app v0.0.0
-	github.com/GeometerLabs/monorepo/contracts/go v0.0.0
+	github.com/GeometerLabs/geometer-sdk/go v0.0.0
 )
 
 require (
@@ -28,9 +28,12 @@ require (
 )
 
 replace (
-	github.com/GeometerLabs/markets/adapters => ../adapters
-	github.com/GeometerLabs/markets/app => ../app
+	// Pure-Go Markets domain kernel lives in this pack.
 	github.com/GeometerLabs/markets/core => ../core
-	github.com/GeometerLabs/markets/verify => ../verify
-	github.com/GeometerLabs/monorepo/contracts/go => ../../monorepo/contracts/go
+	// Canonical geo/2 adapter & contract SDK lives in sibling geometer-sdk repo.
+	github.com/GeometerLabs/geometer-sdk/go => ../../../../geometer-sdk/go
+	// Explore world exercises markets/app/stresscheck in geometer-enterprise.
+	github.com/GeometerLabs/markets/app => ../../../../geometer-enterprise/verticals/markets-app/app
+	github.com/GeometerLabs/markets/adapters => ../../../../geometer-enterprise/verticals/markets-app/adapters
+	github.com/GeometerLabs/markets/verify => ../../../../geometer-enterprise/verticals/markets-app/verify
 )

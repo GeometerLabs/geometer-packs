@@ -35,7 +35,7 @@ func Load(root string) (Input, error) {
 // means the git toplevel of the working directory.
 func ResolveRoot(root string) (string, error) {
 	if root == "" {
-		out, err := run(".", "git", "rev-parse", "--show-toplevel")
+		out, err := run(".", nil, "git", "rev-parse", "--show-toplevel")
 		if err != nil {
 			return "", err
 		}
@@ -48,23 +48,35 @@ func ResolveRoot(root string) (string, error) {
 	return filepath.EvalSymlinks(abs)
 }
 
-// ListPackages lists the non-test packages of every module in root/go.work.
+// ListPackages lists the non-test packages of every module in root/go.work,
+// or — when root has no go.work — every Go module (go.mod) tracked under root.
 // Packages that go list reports with a load error are returned with Err set.
 func ListPackages(root string) ([]Package, error) {
-	out, err := run(root, "go", "work", "edit", "-json", "go.work")
-	if err != nil {
-		return nil, err
-	}
-	dirs, err := parseWorkDirs(out)
-	if err != nil {
-		return nil, err
+	var dirs []string
+	var goEnv []string
+	if _, err := os.Stat(filepath.Join(root, "go.work")); err == nil {
+		out, err := run(root, nil, "go", "work", "edit", "-json", "go.work")
+		if err != nil {
+			return nil, err
+		}
+		dirs, err = parseWorkDirs(out)
+		if err != nil {
+			return nil, err
+		}
+	} else {
+		files, err := ListFiles(root)
+		if err != nil {
+			return nil, err
+		}
+		dirs = findModDirs(files)
+		goEnv = []string{"GOWORK=off"}
 	}
 	var pkgs []Package
 	for _, d := range dirs {
 		if !filepath.IsAbs(d) {
 			d = filepath.Join(root, d)
 		}
-		out, err := run(d, "go", "list", "-e", "-json", "./...")
+		out, err := run(d, goEnv, "go", "list", "-e", "-json", "./...")
 		if err != nil {
 			return nil, err
 		}
@@ -81,10 +93,24 @@ func ListPackages(root string) ([]Package, error) {
 	return pkgs, nil
 }
 
+// findModDirs returns sorted, unique repo-relative directories containing go.mod.
+func findModDirs(files []string) []string {
+	var dirs []string
+	for _, f := range files {
+		if f == "go.mod" {
+			dirs = append(dirs, ".")
+		} else if strings.HasSuffix(f, "/go.mod") {
+			dirs = append(dirs, strings.TrimSuffix(f, "/go.mod"))
+		}
+	}
+	slices.Sort(dirs)
+	return slices.Compact(dirs)
+}
+
 // ListFiles lists tracked and unignored untracked files, repo-relative. Files
 // that git still lists but that are gone from disk are dropped.
 func ListFiles(root string) ([]string, error) {
-	out, err := run(root, "git", "ls-files", "-z", "--cached", "--others", "--exclude-standard")
+	out, err := run(root, nil, "git", "ls-files", "-z", "--cached", "--others", "--exclude-standard")
 	if err != nil {
 		return nil, err
 	}
@@ -97,10 +123,13 @@ func ListFiles(root string) ([]string, error) {
 	return files, nil
 }
 
-func run(dir, name string, args ...string) ([]byte, error) {
+func run(dir string, extraEnv []string, name string, args ...string) ([]byte, error) {
 	var stderr bytes.Buffer
 	cmd := exec.Command(name, args...)
 	cmd.Dir = dir
+	if len(extraEnv) > 0 {
+		cmd.Env = append(os.Environ(), extraEnv...)
+	}
 	cmd.Stderr = &stderr
 	out, err := cmd.Output()
 	if err != nil {

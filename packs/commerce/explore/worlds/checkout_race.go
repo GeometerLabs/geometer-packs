@@ -20,8 +20,8 @@ import (
 	"github.com/GeometerLabs/commerce/core/mandate"
 	"github.com/GeometerLabs/commerce/core/money"
 	"github.com/GeometerLabs/commerce/core/promo"
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
-	"github.com/GeometerLabs/monorepo/contracts/go/geocontracts"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geocontracts"
 )
 
 // CheckoutRaceConfig configures the concurrent checkout, coupon cap, TTL expiry,

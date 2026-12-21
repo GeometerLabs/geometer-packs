@@ -15,8 +15,8 @@ import (
 	"github.com/GeometerLabs/agents/go/internal/payments/razorpay"
 	"github.com/GeometerLabs/agents/go/internal/runtime"
 	"github.com/GeometerLabs/agents/go/internal/store"
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
-	"github.com/GeometerLabs/monorepo/contracts/go/geocontracts"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geocontracts"
 )
 
 const bookingsSettingsJSON = `{

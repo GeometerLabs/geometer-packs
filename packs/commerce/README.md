@@ -14,7 +14,8 @@ Apache-2.0 pure-Go domain kernel, feed/profile linter, exploration worlds, and `
   - `attest/` — Tamper-evident `Ed25519` hash-chain and dispute-pack structures.
 - [`lint/`](lint/) — Standalone stdlib-only validator (`commerce-lint`) for ACP product feeds (`.jsonl`/`.csv`, gzipped or plain) and UCP discovery profiles (`/.well-known/ucp`).
 - [`vectors/`](vectors/) — Shared deterministic test vectors (including taxonomy prefix matching vectors).
-- [`explore/`](explore/) — `geo/2` state-space exploration worlds (`promo-arbitrage` and `checkout-race`) for DPOR pruning and counterexample generation when paired with the full Commerce app/adapter stack and `monorepo/contracts/go`.
+- [`explore/`](explore/) — `geo/2` state-space exploration worlds (`promo-arbitrage` and `checkout-race`) for DPOR pruning and counterexample generation when paired with `geometer-sdk/go` and `geometer-enterprise/verticals/commerce-app`.
+- [`scenarios/`](scenarios/), [`refdata/`](refdata/), [`examples/`](examples/), [`docs/`](docs/) — Commerce scenarios, gateway/protocol reference schemas (`ACP`, `AP2`, `UCP`), sidecar deployment examples, and architecture ADRs.
 
 ## Standalone Verification
 

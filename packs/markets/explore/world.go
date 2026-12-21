@@ -9,8 +9,8 @@ import (
 	"time"
 
 	"github.com/GeometerLabs/markets/app/stresscheck"
-	"github.com/GeometerLabs/monorepo/contracts/go/geoadapter"
-	"github.com/GeometerLabs/monorepo/contracts/go/geocontracts"
+	"github.com/GeometerLabs/geometer-sdk/go/geoadapter"
+	"github.com/GeometerLabs/geometer-sdk/go/geocontracts"
 )
 
 // NewWorld constructs a conformant geoadapter.World for mode ("order-lifecycle"
