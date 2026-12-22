@@ -437,3 +437,117 @@ test("cloud-init's passwordless sudo is taken away at the end, leaving only the 
   } finally { s.done(); }
 });
 
+test("install.sh --help documents --check, and --check on a ready server exits 0 with PASS summary and zero sudo mutations", async () => {
+  const s = sandbox({
+    uname: "echo x86_64",
+    id: 'case "$1" in -u) echo 1000;; -un) echo builder;; *) exec /usr/bin/id "$@";; esac',
+    docker: 'case "$1" in compose) echo 2.29.1;; --version) echo "Docker version 28.0.0";; ps) exit 0;; esac',
+    node: 'case "$1" in --version) echo v26.13.0;; *) exit 0;; esac',
+    ss: "exit 0",
+    getent: '[ "$1" = ahostsv4 ] && echo "203.0.113.7 STREAM shops.example.com"; true',
+    ip: 'echo "2: eth0    inet 203.0.113.7/24 brd 203.0.113.255 scope global eth0"',
+  });
+  try {
+    const osFile = join(s.root, "os");
+    writeFileSync(osFile, 'ID=ubuntu\nVERSION_ID="24.04"\nVERSION_CODENAME=noble\n');
+
+    // --help documents --check
+    const help = await new Promise<{ code: number; out: string }>((resolve) => {
+      const child = spawn(BASH, [INSTALL, "--help"], { env: { PATH: `${s.bin}:/usr/bin:/bin:/usr/sbin:/sbin`, HOME: join(s.root, "home"), USER: "builder", STUB_LOG: join(s.root, "calls.log"), TMPDIR: s.root }, detached: true, stdio: ["ignore", "pipe", "pipe"] });
+      let out = ""; child.stdout.on("data", (c: Buffer) => { out += c; }); child.stderr.on("data", (c: Buffer) => { out += c; });
+      child.on("close", (code) => resolve({ code: code ?? 1, out }));
+    });
+    assert.equal(help.code, 0, help.out);
+    assert.match(help.out, /--check\s+pre-flight doctor/u);
+
+    // Full CLI --check with --use-this-checkout + --domain (ready server) -> exits 0, PASS summary, zero sudo calls!
+    const r = await new Promise<{ code: number; out: string }>((resolve) => {
+      const child = spawn(BASH, [INSTALL, "--check", "--use-this-checkout", "--domain", "shops.example.com"], {
+        env: { PATH: `${s.bin}:${process.env.PATH}`, HOME: join(s.root, "home"), USER: "builder", STUB_LOG: join(s.root, "calls.log"), OS_RELEASE: osFile, TMPDIR: s.root },
+        detached: true,
+        stdio: ["ignore", "pipe", "pipe"],
+      });
+      let out = ""; child.stdout.on("data", (c: Buffer) => { out += c; }); child.stderr.on("data", (c: Buffer) => { out += c; });
+      child.on("close", (code) => resolve({ code: code ?? 1, out }));
+    });
+    assert.equal(r.code, 0, r.out);
+    for (const pattern of [
+      /\[PASS\]\s+User & sudo:/u,
+      /\[PASS\]\s+OS & CPU: Ubuntu 24\.04 on amd64/u,
+      /\[PASS\]\s+Docker Engine:.*Compose v2\.29\.1/u,
+      /\[PASS\]\s+Node\.js: v26\.13\.0/u,
+      /\[PASS\]\s+Port 80: free/u,
+      /\[PASS\]\s+Port 443: free/u,
+      /\[PASS\]\s+Git & release pin:/u,
+      /\[PASS\]\s+Domain DNS: shops\.example\.com points at this server \(203\.0\.113\.7\)/u,
+      /Summary: PASS \([0-9]+ passed, 0 needs-action\)/u,
+    ]) assert.match(r.out, pattern);
+    assert.deepEqual(s.calls().filter((c) => c.startsWith("sudo")), [], "pre-flight --check invokes zero sudo commands");
+    assert.ok(!existsSync(join(s.root, "home", "geometer-server")), "pre-flight --check creates no server folder");
+
+    // Clean tagged release repository passes run_doctor without --use-this-checkout
+    const repo = join(s.root, "tagged-repo");
+    mkdirSync(join(repo, "bundle"), { recursive: true });
+    const git = (...a: string[]) => {
+      const gr = spawnSync("git", ["-C", repo, ...a], { encoding: "utf8", env: { ...process.env, GIT_AUTHOR_NAME: "t", GIT_AUTHOR_EMAIL: "t@t", GIT_COMMITTER_NAME: "t", GIT_COMMITTER_EMAIL: "t@t" } });
+      assert.equal(gr.status, 0, gr.stderr);
+    };
+    spawnSync("git", ["init", "-q", repo]);
+    releaseWith(join(repo, "bundle"), { agents_tag: "v0.9.0", release: "0.9.0" });
+    git("add", "."); git("commit", "-q", "-m", "release"); git("tag", "v0.9.0");
+    const tagged = await s.run(
+      `APP_DIR=${JSON.stringify(repo)} RELEASE_FILE=${JSON.stringify(join(repo, "bundle", "release.json"))} HTTP_PORT=80 HTTPS_PORT=443 DOMAIN="" USE_THIS_CHECKOUT=0; run_doctor`,
+      { OS_RELEASE: osFile, PATH: `${s.bin}:${process.env.PATH}` },
+    );
+    assert.equal(tagged.code, 0, tagged.out);
+    assert.match(tagged.out, /\[PASS\]\s+Git & release pin: release 0\.9\.0, tag v0\.9\.0.*clean working tree/u);
+    assert.match(tagged.out, /\[INFO\]\s+Domain DNS: skipped/u);
+    assert.deepEqual(s.calls().filter((c) => c.startsWith("sudo")), [], "zero sudo calls on tagged repo check");
+  } finally { s.done(); }
+});
+
+test("install.sh --check exits 1 with NEEDS-ACTION items for missing prerequisites (root, bad OS, old Compose, old Node, busy port, dirty repo, DNS mismatch) and zero sudo mutations", async () => {
+  const s = sandbox({
+    uname: "echo riscv64",
+    id: 'case "$1" in -u) echo 0;; -un) echo root;; *) exec /usr/bin/id "$@";; esac',
+    docker: 'case "$1" in compose) echo 2.10.0;; --version) echo "Docker version 24.0.0";; ps) echo nginx;; esac',
+    node: 'case "$1" in --version) echo v20.11.0;; *) exit 0;; esac',
+    ss: 'case "$*" in *":80 )"*) echo "LISTEN 0 4096 0.0.0.0:80 0.0.0.0:*";; esac',
+    getent: '[ "$1" = ahostsv4 ] && echo "198.51.100.9 STREAM shops.example.com"; true',
+    ip: 'echo "2: eth0    inet 203.0.113.7/24 brd 203.0.113.255 scope global eth0"',
+  });
+  try {
+    const osFile = join(s.root, "os-bad");
+    writeFileSync(osFile, 'ID=debian\nVERSION_ID="12"\n');
+    const repo = join(s.root, "dirty-repo");
+    mkdirSync(join(repo, "bundle"), { recursive: true });
+    const git = (...a: string[]) => {
+      const gr = spawnSync("git", ["-C", repo, ...a], { encoding: "utf8", env: { ...process.env, GIT_AUTHOR_NAME: "t", GIT_AUTHOR_EMAIL: "t@t", GIT_COMMITTER_NAME: "t", GIT_COMMITTER_EMAIL: "t@t" } });
+      assert.equal(gr.status, 0, gr.stderr);
+    };
+    spawnSync("git", ["init", "-q", repo]);
+    releaseWith(join(repo, "bundle"), { agents_tag: "v0.9.0", release: "0.9.0" });
+    git("add", "."); git("commit", "-q", "-m", "initial"); git("tag", "v0.9.0");
+    writeFileSync(join(repo, "bundle", "release.json"), `${readFileSync(join(repo, "bundle", "release.json"), "utf8")}\n`);
+
+    const r = await s.run(
+      `APP_DIR=${JSON.stringify(repo)} RELEASE_FILE=${JSON.stringify(join(repo, "bundle", "release.json"))} HTTP_PORT=80 HTTPS_PORT=443 DOMAIN=shops.example.com USE_THIS_CHECKOUT=0; run_doctor`,
+      { OS_RELEASE: osFile, PATH: `${s.bin}:${process.env.PATH}` },
+    );
+    assert.equal(r.code, 1, r.out);
+    for (const pattern of [
+      /\[NEEDS-ACTION\] User & sudo: running as root/u,
+      /\[NEEDS-ACTION\] OS & CPU: debian 12 on riscv64/u,
+      /\[NEEDS-ACTION\] Docker Engine:.*Compose plugin is 2\.10\.0 \(need >= 2\.20\.0\)/u,
+      /\[NEEDS-ACTION\] Node\.js: v20\.11\.0.*older than v26/u,
+      /\[NEEDS-ACTION\] Port 80: already in use \(nginx\)/u,
+      /\[PASS\]\s+Port 443: free/u,
+      /\[NEEDS-ACTION\] Git & release pin: tracked files have local changes at tag v0\.9\.0/u,
+      /\[NEEDS-ACTION\] Domain DNS: shops\.example\.com points at 198\.51\.100\.9, not this server \(203\.0\.113\.7\)/u,
+      /Summary: NEEDS-ACTION \(1 passed, 7 needs-action\)/u,
+    ]) assert.match(r.out, pattern);
+    assert.deepEqual(s.calls().filter((c) => c.startsWith("sudo")), [], "failing --check invokes zero sudo commands");
+    assert.ok(!existsSync(join(s.root, "home", "geometer-server")), "failing --check creates no server folder");
+  } finally { s.done(); }
+});
+

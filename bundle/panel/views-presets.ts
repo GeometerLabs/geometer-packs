@@ -10,21 +10,26 @@ import { setupOf } from "./setups.ts";
 import type { Template } from "./templates.ts";
 import { csrf, layout } from "./views.ts";
 import type { Ctx } from "./views.ts";
+import { quickSetupEntrySection } from "./views-quick-setup.ts";
 import { wizardBar } from "./views-wizard.ts";
 import { presetWords } from "./words-presets.ts";
 
 const languageOf = (c: Ctx): Language => (c.lang in { en: 1, hi: 1, ml: 1, kn: 1 } ? (c.lang as Language) : "en");
 
-/** The first screen: one big button for each trade whose template this server can set up (a preset whose template is missing is not offered), then "Something else". */
+/** The first screen: Quick Setup (3 Steps) up front with top functional presets, followed by every trade button and "Something else". */
 export function setupStartPage(c: Ctx, presets: readonly Preset[]): string {
   const w = c.w.setup;
   const pw = presetWords(c.w);
   const language = languageOf(c);
   return layout(c, w.title, html`${wizardBar(3, c.lang)}<h1>${w.title}</h1>
-<p class="big">${pw.question}</p>
-<div class="cards">${presets.map((p) => html`<form method="post" action="/setup">${csrf(c)}<input type="hidden" name="preset" value="${p.id}">
-  <button class="btn primary wide" type="submit">${p.names[language]}</button></form>`)}
-  <a class="btn wide" href="/setup/other">${pw.other}</a></div>`);
+${quickSetupEntrySection()}
+<section class="mt" aria-label="${pw.question}">
+  <h2>${pw.question}</h2>
+  <p class="note">Or start the full step-by-step setup for any trade below.</p>
+  <div class="cards">${presets.map((p) => html`<form method="post" action="/setup">${csrf(c)}<input type="hidden" name="preset" value="${p.id}">
+    <button class="btn wide" type="submit">${p.names[language]}</button></form>`)}
+    <a class="btn wide" href="/setup/other">${pw.other}</a></div>
+</section>`);
 }
 
 /**

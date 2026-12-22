@@ -35,6 +35,8 @@
 #   --expect-commit SHA         refuse unless this copy is exactly that commit (a pin from outside the repository, e.g. in cloud-init)
 #   --use-this-checkout         install this copy as it is, with no release pin (for a trial before a release); says so loudly
 #   --keep-sudo                 keep the passwordless sudo cloud-init gave this user (by default the install takes it away at the end; see narrow_sudo)
+#   --check                     pre-flight doctor: verify OS/CPU, non-root + sudo, Docker + Compose, Node 26+, ports, git release pin, and optional --domain DNS;
+#                               prints a PASS / NEEDS-ACTION summary and exits 0 (ready) or 1 (missing prerequisite) without changing anything or sending a code
 #   --dry-run                   print each step; change nothing; send no code
 #   --yes                       answer yes to every question: only for cloud-init, where nobody is there to answer
 set -euo pipefail
@@ -608,6 +610,172 @@ narrow_sudo() {
   say "To put it back: sudo passwd $USER (choose a password), then: echo '$USER ALL=(ALL) NOPASSWD:ALL' | sudo tee $grant"
 }
 
+# ---- pre-flight doctor (--check) -------------------------------------------------------------------------------------------------------------------------
+
+# Read-only pre-flight check for self-hosted builders. Inspects every prerequisite without modifying the machine,
+# calling sudo, writing any files, or sending a pairing code. Prints a PASS / NEEDS-ACTION summary and returns
+# 0 when every prerequisite is ready or 1 when anything needs action.
+run_doctor() {
+  local pass=0 fail=0
+  local os_id="" os_ver="" machine="" arch="" min_compose="" compose_ver="" docker_ver=""
+  local node_path="" node_ver="" node_major="" port="" holder=""
+  local tag="" release="" head="" tagged="" dirty="" resolved="" mine="" common=""
+
+  doctor_pass() { pass=$((pass + 1)); printf '  [PASS]         %s: %s\n' "$1" "$2"; }
+  doctor_fail() { fail=$((fail + 1)); printf '  [NEEDS-ACTION] %s: %s\n' "$1" "$2"; }
+  doctor_info() { printf '  [INFO]         %s: %s\n' "$1" "$2"; }
+
+  say "Geometer pre-flight doctor (--check): verifying server prerequisites (read-only; nothing is changed)."
+  say ""
+
+  # 1. Non-root user + sudo availability (never invokes sudo)
+  if [ "$(id -u)" = 0 ]; then
+    doctor_fail "User & sudo" "running as root. Log in as a normal user with sudo (adduser builder && usermod -aG sudo builder)."
+  elif ! have sudo; then
+    doctor_fail "User & sudo" "sudo is not installed. Install it as root (apt-get install sudo) and add $USER to the sudo group."
+  else
+    doctor_pass "User & sudo" "non-root user ($USER) with sudo available."
+  fi
+
+  # 2. Ubuntu 22.04/24.04 + supported CPU architecture
+  if [ -r "${OS_RELEASE:-/etc/os-release}" ]; then
+    os_id=$(sed -n 's/^ID=//p' "${OS_RELEASE:-/etc/os-release}" | tr -d '"')
+    os_ver=$(sed -n 's/^VERSION_ID=//p' "${OS_RELEASE:-/etc/os-release}" | tr -d '"')
+  fi
+  machine=$(uname -m 2>/dev/null || printf 'unknown')
+  case "$machine" in
+    x86_64 | amd64) arch=amd64 ;;
+    aarch64 | arm64) arch=arm64 ;;
+    *) arch="" ;;
+  esac
+  case "$os_id:$os_ver" in
+    ubuntu:22.04 | ubuntu:24.04)
+      if [ -n "$arch" ]; then
+        doctor_pass "OS & CPU" "Ubuntu $os_ver on $arch ($machine)."
+      else
+        doctor_fail "OS & CPU" "Ubuntu $os_ver on unsupported processor $machine (need x86_64/amd64 or aarch64/arm64)."
+      fi
+      ;;
+    *)
+      doctor_fail "OS & CPU" "${os_id:-unknown OS} ${os_ver:-unknown} on $machine (need Ubuntu 22.04 or 24.04 on x86_64 or arm64)."
+      ;;
+  esac
+
+  # 3. Docker Engine + Compose plugin version
+  min_compose=$(release_get docker_compose_min)
+  min_compose=${min_compose:-2.20.0}
+  if ! have docker; then
+    doctor_fail "Docker Engine" "docker is not installed (need Docker Engine + Compose >= $min_compose; install.sh can install it)."
+  else
+    docker_ver=$(docker --version 2>/dev/null || printf 'docker')
+    compose_ver=$(docker compose version --short 2>/dev/null | sed 's/^v//' || true)
+    if [ -n "$compose_ver" ] && version_at_least "$compose_ver" "$min_compose"; then
+      doctor_pass "Docker Engine" "$docker_ver, Compose v$compose_ver (>= $min_compose)."
+    else
+      doctor_fail "Docker Engine" "$docker_ver found, but Compose plugin is ${compose_ver:-missing} (need >= $min_compose)."
+    fi
+  fi
+
+  # 4. Node.js 26+
+  node_path=$(command -v node || true)
+  if [ -z "$node_path" ]; then
+    doctor_fail "Node.js" "node is not installed (need v26+; install.sh can install v$(release_get node_version) from nodejs.org)."
+  else
+    node_ver=$(node --version 2>/dev/null || true)
+    node_major=$(printf '%s' "$node_ver" | sed -n 's/^v\([0-9][0-9]*\).*/\1/p')
+    if [ "${node_major:-0}" -ge 26 ]; then
+      doctor_pass "Node.js" "$node_ver (>= v26) at $node_path."
+    else
+      doctor_fail "Node.js" "${node_ver:-unknown} at $node_path is older than v26 (need v26+; install.sh can install v$(release_get node_version))."
+    fi
+  fi
+
+  # 5. Ports 80 and 443 (or --http-port / --https-port) availability
+  if ! have ss; then
+    doctor_info "Ports $HTTP_PORT & $HTTPS_PORT" "ss (iproute2) not found; port availability check skipped."
+  else
+    for port in "$HTTP_PORT" "$HTTPS_PORT"; do
+      if ss -ltnH "( sport = :$port )" 2>/dev/null | grep . >/dev/null; then
+        holder=""
+        if have docker; then holder=$(docker ps --filter "publish=$port" --format '{{.Names}}' 2>/dev/null | head -n 1 || true); fi
+        case "$holder" in
+          geometer-*caddy*) doctor_pass "Port $port" "held by this server's own Geometer Caddy ($holder)." ;;
+          *) doctor_fail "Port $port" "already in use${holder:+ ($holder)}. Free port $port or use --http-port / --https-port." ;;
+        esac
+      else
+        doctor_pass "Port $port" "free."
+      fi
+    done
+  fi
+
+  # 6. Git checkout & bundle/release.json tag status
+  release=$(release_get release)
+  tag=$(release_get agents_tag)
+  if ! have git; then
+    doctor_fail "Git & release pin" "git is not installed (install with: sudo apt-get install git)."
+  else
+    head=$(git -C "$APP_DIR" rev-parse HEAD 2>/dev/null || true)
+    dirty=$(git -C "$APP_DIR" status --porcelain --untracked-files=no 2>/dev/null || true)
+    if [ -z "$head" ]; then
+      doctor_fail "Git & release pin" "$APP_DIR is not a git checkout of geometer-packs."
+    elif [ -n "${EXPECT_COMMIT:-}" ] && [ "$head" != "$EXPECT_COMMIT" ]; then
+      doctor_fail "Git & release pin" "checkout is at ${head:0:12}, not --expect-commit ${EXPECT_COMMIT:0:12}."
+    elif [ "${USE_THIS_CHECKOUT:-0}" = 1 ]; then
+      doctor_pass "Git & release pin" "using this checkout as-is (commit ${head:0:12}${dirty:+, with local changes}) via --use-this-checkout."
+    elif [ -z "$tag" ]; then
+      doctor_fail "Git & release pin" "bundle/release.json pins no agents_tag yet (pass --use-this-checkout for a trial)."
+    else
+      tagged=$(git -C "$APP_DIR" rev-parse -q --verify "refs/tags/$tag^{commit}" 2>/dev/null || true)
+      if [ -z "$tagged" ]; then
+        doctor_fail "Git & release pin" "release tag $tag is missing in this copy (run: git -C $APP_DIR fetch --tags && git -C $APP_DIR checkout $tag)."
+      elif [ "$head" != "$tagged" ]; then
+        doctor_fail "Git & release pin" "checkout is at ${head:0:12}, not pinned release tag $tag (${tagged:0:12}). Run: git -C $APP_DIR checkout $tag"
+      elif [ -n "$dirty" ]; then
+        doctor_fail "Git & release pin" "tracked files have local changes at tag $tag (revert them or pass --use-this-checkout)."
+      else
+        doctor_pass "Git & release pin" "release ${release:-$tag}, tag $tag (commit ${head:0:12}), clean working tree."
+      fi
+    fi
+  fi
+
+  # 7. Optional --domain DNS check
+  if [ -z "${DOMAIN:-}" ]; then
+    doctor_info "Domain DNS" "skipped (pass --domain <hostname> to check A/AAAA records)."
+  else
+    local check_domain
+    check_domain=$(printf '%s' "$DOMAIN" | tr '[:upper:]' '[:lower:]' | tr -d '[:space:]')
+    if ! valid_domain "$check_domain"; then
+      doctor_fail "Domain DNS" "\"$check_domain\" is not a valid hostname (use a bare domain like shops.example.com)."
+    elif local_domain "$check_domain"; then
+      doctor_pass "Domain DNS" "$check_domain is a local trial domain (Caddy uses a self-signed certificate)."
+    else
+      resolved=$({ getent ahostsv4 "$check_domain" 2>/dev/null; getent ahostsv6 "$check_domain" 2>/dev/null; } | awk '{print $1}' | sort -u || true)
+      mine=$(ip -o addr show scope global 2>/dev/null | awk '{print $4}' | cut -d/ -f1 | sort -u || true)
+      common=$(comm -12 <(printf '%s\n' "$resolved") <(printf '%s\n' "$mine") | grep . || true)
+      local mine_disp resolved_disp common_disp
+      mine_disp=$(printf '%s' "$mine" | tr '\n' ' ' | sed 's/ $//')
+      resolved_disp=$(printf '%s' "$resolved" | tr '\n' ' ' | sed 's/ $//')
+      common_disp=$(printf '%s' "$common" | tr '\n' ' ' | sed 's/ $//')
+      if [ -n "$common_disp" ]; then
+        doctor_pass "Domain DNS" "$check_domain points at this server ($common_disp)."
+      elif [ -z "$resolved_disp" ]; then
+        doctor_fail "Domain DNS" "$check_domain does not resolve yet. Add an A/AAAA record pointing at this server (${mine_disp:-check server IP})."
+      else
+        doctor_fail "Domain DNS" "$check_domain points at $resolved_disp, not this server (${mine_disp:-no global IP found})."
+      fi
+    fi
+  fi
+
+  say ""
+  if [ "$fail" -eq 0 ]; then
+    say "Summary: PASS ($pass passed, 0 needs-action). Server is ready; nothing was changed and no pairing code was sent."
+    return 0
+  else
+    say "Summary: NEEDS-ACTION ($pass passed, $fail needs-action). Fix the items marked NEEDS-ACTION and re-run with --check. Nothing was changed and no pairing code was sent."
+    return 1
+  fi
+}
+
 # ---- the questions and the plan --------------------------------------------------------------------------------------------------------------------------
 
 parse_args() {
@@ -630,6 +798,7 @@ parse_args() {
         printf '%s' "$EXPECT_COMMIT" | grep -Eq '^[0-9a-f]{40}$' || die "--expect-commit takes a whole commit id (40 hex characters)." ;;
       --use-this-checkout) USE_THIS_CHECKOUT=1; shift ;;
       --keep-sudo) KEEP_SUDO=1; shift ;;
+      --check) CHECK_ONLY=1; shift ;;
       --dry-run) DRY_RUN=1; shift ;;
       --yes) YES=1; shift ;;
       -h | --help) sed -n '2,/^set -euo/p' "$0" | sed '$d' | sed 's/^# \{0,1\}//'; exit 0 ;;
@@ -742,13 +911,17 @@ main() {
   APP_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
   RELEASE_FILE="$APP_DIR/bundle/release.json"
   [ -f "$RELEASE_FILE" ] || die "Run this from a copy of the geometer-packs repository (bundle/release.json is not next to it): git clone --branch <release tag> https://github.com/GeometerLabs/geometer-packs.git ~/geometer/agents && bash ~/geometer/agents/install.sh"
-  PAIR_MODE="" HTTP_PORT=80 HTTPS_PORT=443 SERVER_DIR="$HOME/geometer-server"
+  PAIR_MODE="" HTTP_PORT=80 HTTPS_PORT=443 SERVER_DIR="$HOME/geometer-server" CHECK_ONLY=0
   parse_args "$@"
   FLEET_URL=${FLEET_URL:-$(release_get fleet_url)}
   USER=${USER:-$(id -un)}
   REVIEWED_BY=${REVIEWED_BY:-$(printf '%s@%s' "$(id -un)" "${HOSTNAME%%.*}" | tr -c 'A-Za-z0-9._:/@+-' '-')}
   SERVER_DIR=${SERVER_DIR%/}
   check_inputs
+
+  if [ "${CHECK_ONLY:-0}" = 1 ]; then
+    if run_doctor; then exit 0; else exit 1; fi
+  fi
 
   say "Geometer: setting up this server for your shops."
   [ "${DRY_RUN:-0}" = 1 ] && say "(Dry run: each step is printed, nothing is changed, and no code is sent.)"

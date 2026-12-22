@@ -83,6 +83,9 @@ import { gatewayOf, providerById } from "../../modules/payments/providers/index.
 import { SETUPS, reportOf, setupOf } from "./setups.ts";
 import { PRESETS_DIR, applyPreset, cleanTrade, loadPresets, tradeLabel } from "./presets.ts";
 import { setupOtherPage, setupStartPage } from "./views-presets.ts";
+import { applyQuickStep1, applyQuickStep2, defaultQuickPreset, newQuickDraft, paymentSummaryLine, quickPresetById, quickPresetForDraft, quickWebhookUrl, sanitizePreviewJson, whatsappStatusOf } from "./quick-setup.ts";
+import { quickStep1Page, quickStep2Page, quickStep3Page } from "./views-quick-setup.ts";
+import type { QuickStep3View } from "./views-quick-setup.ts";
 import { presetWords } from "./words-presets.ts";
 import type { Body, Draft } from "./setup.ts";
 import { applyCharacter, characterDraftFromSettings, newCharacterDraft, withCharacter } from "./character.ts";
@@ -1379,46 +1382,38 @@ export function panelHandler(config: PanelConfig, deps: PanelDeps = {}): PanelHa
     redirect(r, `/setup/${d.id}/${n + 1}`);
   });
 
-  on("POST", /^\/setup\/([A-Za-z0-9_-]{12,40})\/save$/u, "user", async (r) => {
-    const d = loadDraft(r, r.params[0]);
-    const template = d && templates().find((t) => t.id === d.template);
-    if (!d || !template) return notFound(r);
-    if (needsTerms(r.account!)) return redirect(r, `/terms?next=${encodeURIComponent(`/setup/${d.id}/${template.steps.indexOf("checks") + 1}`)}`);
-    const back = firstOpen(d, template, template.steps.length);
-    if (back) return redirect(r, back);
-    if (!d.shopId) return notFound(r);
+  /** Shared shop-save pipeline used by both the classic 6-step setup and the 3-screen Quick Setup. */
+  async function saveDraftShop(r: Req, d: Draft, template: Template): Promise<{ ok: true } | { ok: false; status: 400 | 409; problems: string[] }> {
     const example = exampleOf(template);
     const own = setupOf(template.setup);
     // item 7 (17 Nov): a shop being changed starts from the settings it has saved, so what the form does not show is kept (keep.ts)
-    const before = d.editing ? rawSettings(shops, d.shopId) : undefined;
+    const before = d.editing ? rawSettings(shops, d.shopId as string) : undefined;
     const built = own ? own.build(d, example, before) : buildSettings(d, example, before);
     // What is written is what a builder would write: Fees' settings are checked into another shape (a student's "batch" becomes "batchId"), so its form keeps the shape it was checked from.
     // item 11i: the assistant block the shop had is kept as it was, with this step's character when the step was finished (character.ts withCharacter)
     const written = (b: typeof built): unknown => (b.ok ? withCharacter((b as { raw?: unknown }).raw ?? b.settings, d.character, before, d.shopId as string) : undefined);
     const w = r.ctx().w;
     const gateway = providerById(paymentModuleOf(d))?.gateway !== undefined; // B71: a payments service is named only for a shop that chose a gateway
-    // item 11b: the panel has no step for the WhatsApp provider yet, so an edit keeps the one runtime.json names (Gupshup and its app id, written by hand); without this,
-    // saving a Gupshup shop would turn it back to Meta's paths with Gupshup's token behind them
-    // the model as geometer.json names it now: the panel's first run may have chosen it after the panel started
+    // item 11b: an edit keeps any hand-written WhatsApp provider (Gupshup and its app id) in runtime.json
     const serverModel = readServerModel(config.serverDir) ?? config.serverModel;
-    const runtime = keepSpeech(keepWhatsAppProvider(own ? own.runtime(d.whatsapp.numberId, serverModel, gateway) : runtimeFor(d.calendar.use === "google" ? d.calendar.id : "", d.whatsapp.numberId, serverModel, gateway), d.editing ? shops.runtime(d.shopId) : undefined, d.whatsapp), d.editing ? shops.runtime(d.shopId) : undefined); // B29: an edit keeps the voice switch as it was
+    const runtime = keepSpeech(keepWhatsAppProvider(own ? own.runtime(d.whatsapp.numberId, serverModel, gateway) : runtimeFor(d.calendar.use === "google" ? d.calendar.id : "", d.whatsapp.numberId, serverModel, gateway), d.editing ? shops.runtime(d.shopId as string) : undefined, d.whatsapp), d.editing ? shops.runtime(d.shopId as string) : undefined); // B29: an edit keeps the voice switch as it was
     // editing a shop that exists keeps the pin it has: only `geometer update` moves a shop to another version, after the hand check on its own settings
-    const kept = d.editing ? shops.lock(d.shopId) : undefined;
+    const kept = d.editing ? shops.lock(d.shopId as string) : undefined;
     const lock = kept ?? `${template.id}@${own ? template.version : pathwayVersion()}`;
     const problems = built.ok ? shops.checkFolder(written(built), runtime, lock, kept !== undefined, { pathway: template.id, version: template.version }).map(w.setup.fallback) : built.errors.map(w.setup.fallback);
-    if (!built.ok || problems.length > 0) return page(r, 400, setupChecksPage(r.ctx(), { ...(await checksView(r, d, template, problems)), saved: false }));
-    try { shops.writeFolder(d.shopId, { settings: written(built), runtime, lock }, d.editing ? undefined : { account: r.account!, template: template.id }, r.account!); } catch (e) {
+    if (!built.ok || problems.length > 0) return { ok: false, status: 400, problems };
+    try { shops.writeFolder(d.shopId as string, { settings: written(built), runtime, lock }, d.editing ? undefined : { account: r.account!, template: template.id }, r.account!); } catch (e) {
       if ((e as NodeJS.ErrnoException).code !== "EEXIST") throw e;
       // Another shop took this name after step 1. Nothing of it was touched.
-      return page(r, 409, setupChecksPage(r.ctx(), { ...(await checksView(r, d, template, [w.setup.fallback("A shop with this name already exists on the server, so this one was not saved. Start the setup again with another name.")])), saved: false }));
+      return { ok: false, status: 409, problems: [w.setup.fallback("A shop with this name already exists on the server, so this one was not saved. Start the setup again with another name.")] };
     }
     // what the shop does (a trade button's id, or the Operator's own words) is kept in the meta, once, when the shop is first saved; an edit keeps what is there
-    shops.saveMeta(d.shopId, { ...shops.meta(d.shopId), ...(d.expectedBookings ? { expectedBookings: Number(d.expectedBookings) } : {}), ...(d.trade ? { trade: d.trade } : {}) });
+    shops.saveMeta(d.shopId as string, { ...shops.meta(d.shopId as string), ...(d.expectedBookings ? { expectedBookings: Number(d.expectedBookings) } : {}), ...(d.trade ? { trade: d.trade } : {}) });
     // Auto-claim Operator shop notification (strictly PII-free per ADR-0055) when a Fleet-linked Operator creates a new shop
     if (!d.editing && r.account!.fleetPartner) {
       try {
         const claim = buildOperatorClaimPayload({
-          shopId: d.shopId,
+          shopId: d.shopId as string,
           operatorPartnerId: r.account!.fleetPartner,
           template: template.id,
           isGateway: gateway,
@@ -1431,14 +1426,240 @@ export function panelHandler(config: PanelConfig, deps: PanelDeps = {}): PanelHa
       }
     }
     // item 11i: every mood drawn once into the shop's own data (shops/<shop>/character), only when the look changed; the deployer draws it on its next pass if this fails
-    try { const drawn = await ensureShopCharacter(config.serverDir, d.shopId, written(built)); if (drawn?.drawn) log(`shop ${d.shopId}: its character's pictures drawn (${drawn.version})`); }
+    try { const drawn = await ensureShopCharacter(config.serverDir, d.shopId as string, written(built)); if (drawn?.drawn) log(`shop ${d.shopId}: its character's pictures drawn (${drawn.version})`); }
     catch (e) { log(`shop ${d.shopId}: its character's pictures could not be drawn now (${(e as Error).message}); the deployer draws them`); }
     // 25 Nov 2026: the shop's WhatsApp templates go to its own account, in the background (a new shop's Guard is not running yet: the checks run tries again)
-    waTemplates.submit(d.shopId);
+    waTemplates.submit(d.shopId as string);
     d.saved = true; d.editing = true;
     d.lostDetails = (built as { lost?: string[] }).lost ?? []; // students whose old details could not be carried over: the checks page says so
     store.write(`drafts/${d.id}.json`, d);
     log(`shop ${d.shopId} saved by ${r.account!.id}`);
+    return { ok: true };
+  }
+
+  // ---- 3-Screen Quick Setup Mode (Step 1: Job & basics, Step 2: WhatsApp & ping, Step 3: Test & go live) ----
+  const quickPreviewJson = (d: Draft, template: Template): string | undefined => {
+    const own = setupOf(template.setup);
+    const saved = d.shopId && shops.exists(d.shopId) ? rawSettings(shops, d.shopId) : undefined;
+    if (saved) return sanitizePreviewJson(saved);
+    const built = own ? own.build(d, exampleOf(template)) : buildSettings(d, exampleOf(template));
+    return built.ok ? sanitizePreviewJson((built as { raw?: unknown }).raw ?? built.settings) : undefined;
+  };
+
+  async function quickStep3ViewOf(r: Req, d: Draft, template: Template, problems: string[]): Promise<QuickStep3View> {
+    const c = r.ctx();
+    const qp = quickPresetForDraft(d);
+    const settings = d.shopId && shops.exists(d.shopId) ? shops.settings(d.shopId) : undefined;
+    const read = d.shopId ? shops.status(d.shopId) : ({ ok: false, reason: "missing" } as const);
+    const status = read.ok ? read.status : undefined;
+    const unmet = d.shopId && settings ? goLive.unmet(d.shopId, settings) : (["hand-check"] as Unmet[]);
+    const meta = d.shopId ? shops.meta(d.shopId) : undefined;
+    const files = d.shopId ? goLive.documents(d.shopId, "go-live").filter((f) => f.endsWith(".html")) : [];
+    const ready = Boolean(meta?.readyAt) && unmet.length === 0;
+    const activation = ready && d.shopId && shops.exists(d.shopId)
+      ? (await activationFor(d.shopId, `/setup/quick/${d.id}/3`)).activation
+      : undefined;
+    const storedChecks = d.shopId ? goLive.stored(d.shopId) : undefined;
+    const own = setupOf(template.setup);
+    const lines = own ? own.limitLines(d, exampleOf(template), c.lang, settings) : Object.values(limitList(c, d));
+    const rawJson = quickPreviewJson(d, template);
+    return {
+      preset: qp,
+      draft: d,
+      ruleChecks: qp.ruleChecks(d),
+      limitLines: lines,
+      paymentSummary: paymentSummaryLine(d),
+      whatsappStatus: whatsappStatusOf(d, (meta?.receipts ?? {}) as Partial<Record<string, string>>, storedChecks),
+      saved: d.saved && Boolean(settings),
+      problems,
+      ...(storedChecks ? { checks: storedChecks } : {}),
+      ...(d.shopId && settings ? { waTemplates: waTemplates.view(d.shopId) } : {}),
+      ...(status?.deploy?.state === "applied" ? { deployApplied: { at: status.deploy.at } } : {}),
+      ...(status?.limits ? { limits: status.limits } : {}),
+      guardConfigured: Boolean(config.guardUrl),
+      unmet,
+      ready,
+      ...(d.shopId && files[0] ? { certificate: `/shops/${d.shopId}/docs/go-live/${files[0]}` } : {}),
+      ...(d.shopId && shops.exists(d.shopId) ? { shopId: d.shopId } : {}),
+      ...(activation ? { activation } : {}),
+      ...(rawJson ? { rawSettingsJson: rawJson } : {}),
+    };
+  }
+
+  const handleQuickStep1Post = (r: Req, existing?: Draft) => {
+    if (needsTerms(r.account!)) return redirect(r, "/terms?next=%2Fsetup%2Fquick");
+    const c = r.ctx();
+    const qp = existing ? quickPresetForDraft(existing) : (quickPresetById(r.form.quickPreset) ?? defaultQuickPreset());
+    const template = templates().find((t) => t.id === qp.template && (t.setup === "bookings" || setupOf(t.setup)));
+    if (!template) return notFound(r);
+    const id = existing ? existing.id : randomBytes(12).toString("hex");
+    const d = existing ?? newQuickDraft({ id, accountId: r.account!.id, quickPreset: qp, template, example: exampleOf(template), panelPresets: offeredPresets(), lang: c.lang, now: new Date(now()).toISOString() });
+    const provisionalId = d.shopId ?? (r.form.name?.trim() ? shopIdFromName(r.form.name.trim(), reservedIds(d.id)) : undefined);
+    const meta = provisionalId ? shops.meta(provisionalId) : { schema: 1 as const, receipts: {} };
+    const result = applyQuickStep1(d, qp, r.form, meta, c.w, c.lang);
+    let problems = result.problems;
+    if (problems.length === 0) {
+      if (!d.shopId) d.shopId = shopIdFromName(d.form.name, reservedIds(d.id));
+      if (!d.editing) d.shopId = unusedId(d, SECRET_NAMES as unknown as SecretName[]);
+      try { for (const s of result.secrets) inbox.put(d.shopId, s.name, s.text); } catch (e) {
+        if (!(e instanceof InboxTaken)) throw e;
+        problems = [c.w.setup.fallback("A file for this shop is already waiting in the server's inbox, so nothing was written. Start the setup again.")];
+      }
+      if (problems.length === 0) {
+        const after = shops.meta(d.shopId);
+        const { gateway: _drop, ...withoutGateway } = after;
+        const chosen = providerById(paymentModuleOf(d));
+        shops.saveMeta(d.shopId, {
+          ...(!chosen?.gateway ? withoutGateway : { ...after, gateway: { provider: chosen.id, mode: d.gateway.mode as "live" | "test", keyId: d.gateway.keyId } }),
+          ...(d.expectedBookings ? { expectedBookings: Number(d.expectedBookings) } : {}),
+        });
+      }
+    }
+    if (problems.length > 0) {
+      const receipts = (d.shopId ? shops.meta(d.shopId).receipts : meta.receipts) as Partial<Record<string, string>>;
+      const rawJson = quickPreviewJson(d, template);
+      return page(r, 400, quickStep1Page(c, { preset: qp, draft: d, ...(existing ? { draftId: d.id } : {}), problems, receipts, ...(rawJson ? { rawSettingsJson: rawJson } : {}) }));
+    }
+    d.saved = false;
+    d.done = Math.max(d.done, template.steps.length - 1);
+    store.write(`drafts/${d.id}.json`, d);
+    redirect(r, `/setup/quick/${d.id}/2`);
+  };
+
+  on("GET", /^\/setup\/quick$/u, "user", (r) => {
+    if (needsTerms(r.account!)) return redirect(r, "/setup/welcome?next=%2Fsetup%2Fquick");
+    const c = r.ctx();
+    const qp = quickPresetById(query(r).get("preset") ?? undefined) ?? defaultQuickPreset();
+    const template = templates().find((t) => t.id === qp.template && (t.setup === "bookings" || setupOf(t.setup)));
+    if (!template) return notFound(r);
+    const preview = newQuickDraft({ id: "preview", accountId: r.account!.id, quickPreset: qp, template, example: exampleOf(template), panelPresets: offeredPresets(), lang: c.lang, now: new Date(now()).toISOString() });
+    page(r, 200, quickStep1Page(c, { preset: qp, draft: preview, problems: [], receipts: {} }));
+  });
+  on("POST", /^\/setup\/quick$/u, "user", (r) => handleQuickStep1Post(r));
+  on("GET", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/1$/u, "user", (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template) return notFound(r);
+    const qp = quickPresetForDraft(d);
+    const receipts = (d.shopId ? shops.meta(d.shopId).receipts : {}) as Partial<Record<string, string>>;
+    const rawJson = quickPreviewJson(d, template);
+    page(r, 200, quickStep1Page(r.ctx(), { preset: qp, draft: d, draftId: d.id, problems: [], receipts, ...(rawJson ? { rawSettingsJson: rawJson } : {}) }));
+  });
+  on("POST", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/1$/u, "user", (r) => {
+    const d = loadDraft(r, r.params[0]);
+    if (!d) return notFound(r);
+    handleQuickStep1Post(r, d);
+  });
+
+  on("GET", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/2$/u, "user", (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template) return notFound(r);
+    const qp = quickPresetForDraft(d);
+    const receipts = (d.shopId ? shops.meta(d.shopId).receipts : {}) as Partial<Record<string, string>>;
+    const storedChecks = d.shopId ? goLive.stored(d.shopId) : undefined;
+    const pingDone = query(r).get("ping") === "1";
+    page(r, 200, quickStep2Page(r.ctx(), {
+      preset: qp,
+      draft: d,
+      problems: [],
+      status: whatsappStatusOf(d, receipts, storedChecks),
+      gupshupWebhookUrl: quickWebhookUrl(config, d.shopId, "gupshup-selfserve"),
+      metaWebhookUrl: quickWebhookUrl(config, d.shopId, "meta"),
+      receipts,
+      ...(pingDone ? { pingNotice: "Test ping completed. Check the status badge below." } : {}),
+    }));
+  });
+  on("POST", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/2$/u, "user", async (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template) return notFound(r);
+    const c = r.ctx();
+    const qp = quickPresetForDraft(d);
+    if (!d.shopId) d.shopId = shopIdFromName(d.form.name || qp.id, reservedIds(d.id));
+    if (!d.editing) d.shopId = unusedId(d, SECRET_NAMES as unknown as SecretName[]);
+    const meta = shops.meta(d.shopId);
+    const result = applyQuickStep2(d, r.form, meta, c.w, c.lang);
+    let problems = result.problems;
+    if (problems.length === 0) {
+      try { for (const s of result.secrets) inbox.put(d.shopId, s.name, s.text); } catch (e) {
+        if (!(e instanceof InboxTaken)) throw e;
+        problems = [c.w.setup.fallback("A file for this shop is already waiting in the server's inbox, so nothing was written. Start the setup again.")];
+      }
+      if (problems.length === 0) {
+        const after = shops.meta(d.shopId);
+        shops.saveMeta(d.shopId, { ...after, whatsapp: { businessNumber: d.whatsapp.businessNumber } });
+      }
+    }
+    if (problems.length > 0) {
+      const receipts = shops.meta(d.shopId).receipts as Partial<Record<string, string>>;
+      return page(r, 400, quickStep2Page(c, {
+        preset: qp,
+        draft: d,
+        problems,
+        status: whatsappStatusOf(d, receipts, goLive.stored(d.shopId)),
+        gupshupWebhookUrl: quickWebhookUrl(config, d.shopId, "gupshup-selfserve"),
+        metaWebhookUrl: quickWebhookUrl(config, d.shopId, "meta"),
+        receipts,
+      }));
+    }
+    d.saved = false;
+    d.done = Math.max(d.done, template.steps.length - 1);
+    store.write(`drafts/${d.id}.json`, d);
+    if (r.form.act === "ping") {
+      if (!needsTerms(r.account!)) {
+        const saved = await saveDraftShop(r, d, template);
+        if (saved.ok && d.shopId && shops.exists(d.shopId)) {
+          await goLive.run(d.shopId);
+          waTemplates.submit(d.shopId);
+        }
+      }
+      return redirect(r, `/setup/quick/${d.id}/2?ping=1`);
+    }
+    redirect(r, `/setup/quick/${d.id}/3`);
+  });
+
+  on("GET", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/3$/u, "user", async (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template) return notFound(r);
+    page(r, 200, quickStep3Page(r.ctx(), await quickStep3ViewOf(r, d, template, [])));
+  });
+  on("POST", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/save$/u, "user", async (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template || !d.shopId) return notFound(r);
+    if (needsTerms(r.account!)) return redirect(r, `/terms?next=${encodeURIComponent(`/setup/quick/${d.id}/3`)}`);
+    const saved = await saveDraftShop(r, d, template);
+    if (!saved.ok) return page(r, saved.status, quickStep3Page(r.ctx(), { ...(await quickStep3ViewOf(r, d, template, saved.problems)), saved: false }));
+    redirect(r, `/setup/quick/${d.id}/3`);
+  });
+  on("POST", /^\/setup\/quick\/([A-Za-z0-9_-]{12,40})\/(test|golive)$/u, "user", async (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template || !d.shopId) return notFound(r);
+    if (!shops.exists(d.shopId)) return redirect(r, `/setup/quick/${d.id}/3`);
+    if (r.params[1] === "test") {
+      await goLive.run(d.shopId);
+      waTemplates.submit(d.shopId);
+      return redirect(r, `/setup/quick/${d.id}/3`);
+    }
+    const owner = shops.servedBy(d.shopId);
+    const result = goLive.ready(d.shopId, owner ? preparedByOf(owner) : r.account!.name);
+    if (!result.ok) return page(r, 409, quickStep3Page(r.ctx(), await quickStep3ViewOf(r, d, template, [])));
+    redirect(r, `/setup/quick/${d.id}/3`);
+  });
+
+  on("POST", /^\/setup\/([A-Za-z0-9_-]{12,40})\/save$/u, "user", async (r) => {
+    const d = loadDraft(r, r.params[0]);
+    const template = d && templates().find((t) => t.id === d.template);
+    if (!d || !template) return notFound(r);
+    if (needsTerms(r.account!)) return redirect(r, `/terms?next=${encodeURIComponent(`/setup/${d.id}/${template.steps.indexOf("checks") + 1}`)}`);
+    const back = firstOpen(d, template, template.steps.length);
+    if (back) return redirect(r, back);
+    if (!d.shopId) return notFound(r);
+    const saved = await saveDraftShop(r, d, template);
+    if (!saved.ok) return page(r, saved.status, setupChecksPage(r.ctx(), { ...(await checksView(r, d, template, saved.problems)), saved: false }));
     redirect(r, `/setup/${d.id}/${template.steps.indexOf("checks") + 1}`);
   });
 

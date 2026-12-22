@@ -146,3 +146,24 @@ ul.moods img { width: 100%; max-width: 96px; height: auto; border-radius: 12px; 
 details.staff-login { margin-top: 24px; border-top: 1px solid var(--line); padding-top: 10px; }
 details.staff-login summary { cursor: pointer; color: var(--muted); font-size: 14px; padding: 6px 0; }
 details.staff-login[open] .staff-login-body { margin-top: 10px; }
+
+/* 3-Screen Quick Setup Mode & collapsible Advanced settings drawer (zero JS, strict CSP, phone-first). */
+.quick-setup-card { background: var(--card); border: 2px solid var(--green); border-radius: var(--radius); padding: 14px; margin: 12px 0 18px; }
+.quick-setup-card h2 { margin-top: 0; }
+.quick-preset-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+.quick-preset { display: flex; flex-direction: column; gap: 4px; padding: 12px; background: var(--bg); border: 1.5px solid var(--line); border-radius: 10px; color: var(--ink); text-decoration: none; min-height: 48px; }
+.quick-preset:hover, .quick-preset:focus-visible { border-color: var(--green); background: var(--green-tint); }
+.quick-preset.active { border: 2.5px solid var(--green-dark); background: var(--green-tint); }
+.quick-preset-title { font-weight: 700; color: var(--green-dark); font-size: 16px; }
+.quick-preset-desc { font-size: 13px; color: var(--muted); line-height: 1.35; }
+.rule-pair { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 10px 0 14px; }
+.rule-card { background: var(--card); border: 1.5px solid var(--line); border-left-width: 6px; border-radius: var(--radius); padding: 12px 14px; }
+.rule-card.happy { border-left-color: var(--green); background: var(--green-tint); }
+.rule-card.blocked { border-left-color: var(--amber-line); background: var(--amber-bg); color: var(--amber-ink); }
+.rule-badge { font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+.status-panel p.big { margin-bottom: 4px; }
+details.advanced-drawer { border-style: dashed; background: var(--bg); }
+details.advanced-drawer .advanced-drawer-body { padding-top: 8px; border-top: 1px solid var(--line); margin-top: 6px; }
+@media (min-width: 600px) {
+  .rule-pair { grid-template-columns: 1fr 1fr; }
+}

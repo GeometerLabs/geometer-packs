@@ -86,6 +86,8 @@ export interface Draft {
   upiWarnings?: string[];
   /** Banner summary from Quick Import (prefilled rows and any skipped lines), cleared on next step save. */
   quickImportNotice?: { imported: number; skipped: { line: number; text: string; reason: string }[]; warnings: string[] };
+  /** Metadata for the 3-screen Quick Setup mode (which top functional preset started the draft, plus optional initial learner line). */
+  quickSetup?: { presetId: string; firstLearner?: string };
 }
 
 /** The module is a provider's id (modules/payments/providers): UPI's ID and payee are kept here, a gateway's key in `Draft.gateway`. */
