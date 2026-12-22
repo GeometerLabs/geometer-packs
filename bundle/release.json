@@ -1,9 +1,9 @@
 {
   "about": "What install.sh installs, pinned. One flat object of strings, one per line, so the installer reads it before Node is on the machine. An empty value means not released yet: the installer refuses it rather than skip the check. The release runbook fills it in. go_image and go_image_digest name the official Go image the server compiles the shop programs in (bundle/lib/go-build.ts): the digest is the multi-arch index digest of go_image, looked up with `docker buildx imagetools inspect <go_image>`, and the tag is for people to read (what runs is golang@<digest>). Raise it only when the Go version in go/go.mod needs it.",
   "schema": "1",
-  "release": "0.1.0",
+  "release": "0.2.0",
   "agents_repository": "https://github.com/GeometerLabs/geometer-packs.git",
-  "agents_tag": "v0.1.0",
+  "agents_tag": "v0.2.0",
   "fleet_url": "https://fleet.geometer.dev",
   "guard_image": "geo-guard:0.1.0",
   "guard_licence_kid": "81d62df524ecd4fa",
