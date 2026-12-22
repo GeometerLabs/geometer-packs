@@ -11,7 +11,7 @@ The runtime holds no key, and the only things it can connect to are its own Guar
 On a new Ubuntu 22.04 or 24.04 server (a Hetzner CX22, a DigitalOcean droplet with 2 vCPU / 4 GB, any Ubuntu box), logged in as a normal user with `sudo`, with your domain's `A` record pointing at the server:
 
 ```sh
-git clone --branch <release tag> https://github.com/GeometerLabs/agents.git ~/geometer/agents
+git clone --branch <release tag> https://github.com/GeometerLabs/geometer-packs.git ~/geometer/agents
 bash ~/geometer/agents/install.sh
 ```
 
@@ -72,7 +72,7 @@ node --version                                       # v26.x
 **3. Get the bundle and the Guard image.**
 
 ```sh
-git clone https://github.com/GeometerLabs/agents.git && cd agents
+git clone https://github.com/GeometerLabs/geometer-packs.git ~/geometer/agents && cd ~/geometer/agents
 docker pull ghcr.io/geometerlabs/geo-guard:0.1.0 && docker tag ghcr.io/geometerlabs/geo-guard:0.1.0 geo-guard:0.1.0   # install.sh pulls it by the digest in bundle/release.json
 ```
 

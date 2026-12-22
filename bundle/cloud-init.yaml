@@ -33,7 +33,7 @@ packages: [git, curl, ca-certificates]
 
 runcmd:
   - [sh, -c, 'umask 077 && mkdir -p /run/geometer && printf "%s\n" "FILL IN: gfp_xxxx-xxxx-xxxx-xxxx-xxxx-xxxx" > /run/geometer/pairing-code && chown -R builder:builder /run/geometer']
-  - [sudo, -u, builder, -H, git, clone, --branch, "FILL IN: the release tag", "https://github.com/GeometerLabs/agents.git", /home/builder/geometer/agents]
+  - [sudo, -u, builder, -H, git, clone, --branch, "FILL IN: the release tag", "https://github.com/GeometerLabs/geometer-packs.git", /home/builder/geometer/agents]
   # --yes: the only place it belongs (nobody is there to answer). Add --expect-commit <the release's commit id> to pin the commit from here as well.
   - [sudo, -u, builder, -H, bash, /home/builder/geometer/agents/install.sh, --yes, --domain, "FILL IN: shops.example.com", --pairing-code-file, /run/geometer/pairing-code]
   - [rm, -rf, /run/geometer]
