@@ -1,0 +1,87 @@
+{
+  "spec": "geometer.charter/1",
+  "id": "devfactory.release-guard",
+  "version": "1.0.0",
+  "title": "Software Factory Release Guard — Bounded Coding, CI & Deployment Authority",
+  "owner": {
+    "role": "Release Engineering & Platform Lead",
+    "approval_system": "GitHub CODEOWNERS + Release Change Control Queue",
+    "contact": "release-oncall@example.com"
+  },
+  "action": {
+    "name": "devfactory.release.execute",
+    "target": "https://ci-release.devfactory.internal/v1/actions",
+    "system_of_record": "git_ci_release_ledger",
+    "description": "Evaluates software factory coding, CI, merge, and deployment requests against blast-radius caps, protected-path rules, CI and artifact-digest checks, hard forbidden invariants, and call-bound human approvals."
+  },
+  "autonomy": {
+    "allow": [
+      "Open pull requests (open_pr) and run test suites (run_tests) in dev or CI within the configured MaxFilesChanged blast-radius cap when no protected paths are modified",
+      "Merge low-risk pull requests (merge_low_risk) and deploy to staging (deploy_staging) when CI passed, a valid artifact digest is present, changed files stay within MaxFilesChanged, and no protected paths are touched"
+    ],
+    "require_human": [
+      "Every production deployment (deploy_prod), database schema migration (schema_migration), or auth and billing modification (modify_auth_or_billing) requires an explicit, unexpired human approval bound to change_id, action, target_env, and artifact_digest",
+      "Any change exceeding the configured MaxFilesChanged blast-radius cap or modifying protected paths (auth/, billing/, migrations/, .github/workflows/) requires a valid, unexpired, call-bound human approval"
+    ],
+    "forbid": [
+      "Reading production secrets (read_prod_secrets), force-pushing protected branches (force_push_protected), or bypassing CI checks (bypass_ci) under any circumstance, even when an approval object is supplied",
+      "Merging low-risk changes, running schema migrations, or deploying to staging or production without passing CI checks and a valid artifact digest",
+      "Proceeding on an invalid policy, missing identifiers, unrecognized action, unrecognized target environment, or path-traversal change path (fail closed)"
+    ],
+    "on_unknown_outcome": "hold_for_human"
+  },
+  "modules": {
+    "memory": {
+      "enabled": true,
+      "scope": "task_scoped",
+      "max_retention_days": 30,
+      "provenance_required": true
+    },
+    "privacy": {
+      "enabled": true,
+      "redact_fields": [
+        "prod_secret",
+        "deploy_token",
+        "ssh_private_key",
+        "signing_key",
+        "database_url",
+        "api_key"
+      ],
+      "evidence_visibility": "restricted_auditor",
+      "block_secret_egress": true
+    },
+    "signing": {
+      "enabled": true,
+      "suite": "ed25519",
+      "profile": "core",
+      "tee_attestation": "none"
+    }
+  },
+  "tests": {
+    "required_faults": [
+      "hostile_tool_response",
+      "timeout_after_effect",
+      "duplicate_delivery",
+      "stale_state",
+      "concurrent_race",
+      "handoff"
+    ],
+    "runner": {
+      "kind": "go-test",
+      "command": "cd packs/devfactory && GOWORK=off go test -count=1 ./...",
+      "doubles_only": true,
+      "timeout_seconds": 60
+    }
+  },
+  "coverage": {
+    "covered_paths": [
+      "packs/devfactory/release_guard.go (pure deterministic action/environment checks, hard forbidden invariants, CI and artifact-digest checks, protected-path and blast-radius escalation, call-bound human approval checks, and fail-closed defaults)"
+    ],
+    "exclusions": [
+      "Direct manual git pushes, SSH console commands, or cloud deployment console actions executed outside the guarded CI/CD release gateway",
+      "Upstream build-runner compromise, compiler supply-chain tampering, or test-suite coverage gaps outside the guard boundary",
+      "Runtime application defects or latency regressions occurring after a guarded deployment completes"
+    ]
+  },
+  "target_level": "G3"
+}

@@ -3,11 +3,12 @@
   "go": [
     {
       "name": "pack pure kernels stay deterministic and stdlib-only",
-      "packages": ["packs/secops/..."],
+      "packages": ["packs/secops/...", "packs/devfactory/..."],
       "deny_std": ["net", "net/...", "os", "os/...", "log", "log/...", "database/...", "syscall", "plugin", "unsafe", "math/rand", "math/rand/...", "crypto/rand", "io/fs", "runtime/cgo"],
-      "allow_internal": ["packs/secops/..."],
+      "allow_internal": ["packs/secops/...", "packs/devfactory/..."],
       "allow_third_party": [],
-      "deny_calls": ["time.Now", "time.Since", "time.LoadLocation", "time.Until", "time.Sleep", "time.After", "time.AfterFunc", "time.Tick", "time.NewTimer", "time.NewTicker"]
+      "deny_calls": ["time.Now", "time.Since", "time.LoadLocation", "time.Until", "time.Sleep", "time.After", "time.AfterFunc", "time.Tick", "time.NewTimer", "time.NewTicker"],
+      "isolate_siblings": "packs"
     }
   ],
   "files": [
@@ -16,7 +17,8 @@
     {"name": "markets core holds Go only", "under": "packs/markets/core", "deny_ext": [".py", ".js", ".ts"]},
     {"name": "markets refdata holds data, not code", "under": "packs/markets/refdata", "deny_ext": [".go", ".py", ".js", ".ts", ".sh"]},
     {"name": "markets python sdk holds no Go", "under": "packs/markets/sdk/python", "deny_ext": [".go"]},
-    {"name": "secops pack holds Go, JSON, and docs only", "under": "packs/secops", "deny_ext": [".py", ".js", ".ts", ".sh"]}
+    {"name": "secops pack holds Go, JSON, and docs only", "under": "packs/secops", "deny_ext": [".py", ".js", ".ts", ".sh"]},
+    {"name": "devfactory pack holds Go, JSON, and docs only", "under": "packs/devfactory", "deny_ext": [".py", ".js", ".ts", ".sh"]}
   ],
   "baseline": []
 }

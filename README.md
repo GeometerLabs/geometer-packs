@@ -10,7 +10,7 @@ Everything in `geometer-packs` is licensed under the **Apache License 2.0**, des
 
 | Area | Path | Purpose | Quick Verification |
 | --- | --- | --- | --- |
-| **Industry Domain Packs** | [`packs/`](packs/) | Pure-Go deterministic policy kernels, `geometer.charter/1` boundaries, `geo/2` exploration worlds, crash scenarios, reference data, SDKs, and examples across Commerce, Markets, Payments, and SecOps. | See Pack Catalog below |
+| **Industry Domain Packs** | [`packs/`](packs/) | Pure-Go deterministic policy kernels, `geometer.charter/1` boundaries, `geo/2` exploration worlds, crash scenarios, reference data, SDKs, and examples across Commerce, Markets, Payments, SecOps, and Software Factory. | See Pack Catalog below |
 | **Open-Source Agent Templates** | [`templates/`](templates/README.md) | All **16 Apache-2.0 Agent Templates** for both global Builders and local Streetlist Operators, backed by **12 single-binary Go Shop Desk runtimes** (`go/cmd/...`), shared `modules/`, `prices/`, `scripts/`, and turnkey `bundle/`. | `(cd go && GOWORK=off go build ./cmd/... && GOWORK=off go test -count=1 ./...)` |
 | **Unified Build-Governance Tools** | [`tools/`](tools/README.md) | Pure stdlib Go CI tools: `layercheck`, `licensecheck`, and `wordcheck` (`github.com/GeometerLabs/geometer-packs/tools`). | `(cd tools && GOWORK=off go test -count=1 ./...)` |
 
@@ -26,6 +26,7 @@ Every pure-Go core kernel in `packs/` is deterministic and offline-testable — 
 | [`packs/markets`](packs/markets/) | `markets.order-guard` | `G4` | Pure-Go `core/` (decimal, money, risk, optrisk, optionchain, costs/india, order, ledger, sim, backtest, gauntlet, attest), `scenarios/` (13 crash scenarios), `refdata/` (NSE/BSE/broker data), `sdk/python/`, `explore/` (`geo/2` world), `examples/`, `docs/`, `geometer.charter.json` | `(cd packs/markets/core && GOWORK=off go test -count=1 ./...) && (cd packs/markets/explore && GOWORK=off go test -count=1 ./...)` |
 | [`packs/payments`](packs/payments/) | `payments.at-most-once-payout` | `G4` | `geometer.charter.json` & `explore/` (`geo/2` DPOR worlds for `refunddesk`, `bookings`, and `orders-jobs` lost-reply & timer races wired directly to `go/`) | `(cd packs/payments/explore && GOWORK=off go test -count=1 ./...)` |
 | [`packs/secops`](packs/secops/) | `secops.alert-triage` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `severity_guard.go` implementing High/Critical human-handoff & disruptive containment gating | `(cd packs/secops && GOWORK=off go test -count=1 ./...)` |
+| [`packs/devfactory`](packs/devfactory/) | `devfactory.release-guard` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `release_guard.go` enforcing bounded PR/test/staging work, hard forbidden blocks, CI/digest checks, protected-path & blast-radius escalation, and call-bound approvals | `(cd packs/devfactory && GOWORK=off go test -count=1 ./...)` |
 
 ---
 
