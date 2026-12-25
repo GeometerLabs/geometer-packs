@@ -10,7 +10,7 @@ Wholesalers, electrical/hardware distributors, local B2B suppliers, and bookkeep
 2. **Approve the morning list**: At the scheduled hour (for example 10:00), the owner receives one WhatsApp summary listing the exact bills and total rupees ready to remind today. **Nothing goes to any buyer until the owner replies `approve batch-1`.**
 3. **Buyers reply cleanly**:
    - **Already paid / screenshot**: The agent checks the payment record, leaves the bill open, and alerts the owner to verify the NEFT/UPI UTR. It never marks a bill paid on a buyer's word.
-   - **Raise dispute**: Reminders pause immediately and the owner gets the dispute note. Clearing the dispute later still waits for the owner's next batch approval.
+   - **Raise dispute**: Reminders pause immediately and the owner gets the dispute note. Clearing the dispute later still needs the owner's approval in the next batch.
    - **STOP**: Stops all future reminders to that buyer permanently.
 4. **Mark NEFT/UPI receipts**: Reply `paid inv-1` (full) or `paid inv-1 8500 neft` (partial). Paid bills stop receiving reminders; partial payments carry only the exact remaining balance.
 

@@ -44,7 +44,7 @@ Groups decide things in meetings and then lose them. A self-help group agrees to
 3. **Nothing becomes a task, a reminder or a payment from the transcript alone.** Only from a confirmation by the named person.
 4. **The agent never moves money.** A decision that involves money creates a task for a person; the money moves in the group's own account.
 5. **Reminders stop once a task is marked done by the person responsible and confirmed by the chosen person.** Not before. "I'll do it" and "I did it" are not the same, and neither stops a reminder until the second person has seen the evidence.
-6. **Recording needs everyone's consent,** asked at the start and recorded. A person who says no, or who leaves, can have the recording stopped. The audio is **deleted after the decisions are confirmed** (DPDP).
+6. **Recording needs everyone's consent,** asked at the start and recorded. A person who declines, or who leaves, can have the recording stopped. The audio is **deleted after the decisions are confirmed** (DPDP).
 7. **A promise never counts as done.**
 8. **No message after STOP.**
 9. **Nobody is named to the group as late** by a message. Overdue tasks appear on the statement, with the name of the task's owner as the group decided, and nowhere else.
@@ -88,7 +88,7 @@ Code 8M3Q1T · scan or type it to check this statement is unchanged.
 ```
 
 - **The same statement is on every member's phone.** This is the "many witnesses" idea (B28): a quiet change to the record would not match the other copies. **B28's modules are built (signed statements, record, verify code: `modules/record`, `modules/papers`); this spec is not, and nothing here is claimed until a real group has used it.**
-- **Signed, with a code anyone can check** (planned; the verify page needs the owner's yes before it is deployed). A signature shows the statement is unchanged. It does not show a task was well done.
+- **Signed, with a code anyone can check** (planned; the verify page needs the owner's approval before it is deployed). A signature shows the statement is unchanged. It does not show a task was well done.
 - **Read aloud** on request (B29). **A paper copy** for the next meeting.
 - **A person can tap "this is wrong"** on any line. It is recorded and shown to the confirmer.
 
@@ -96,7 +96,7 @@ Code 8M3Q1T · scan or type it to check this statement is unchanged.
 
 - **A recording of a meeting is the most sensitive thing in this template.** People say things in meetings they do not say outside.
 - **Choose the lightest way:** a voice note of the decisions from one person, instead of a recording of the whole meeting, is the default. A full recording is an option the group chooses, with everyone's consent.
-- **Consent is asked first, recorded, and can be withdrawn.** If any person present says no, nothing is recorded.
+- **Consent is asked first, recorded, and can be withdrawn.** If any person present declines, nothing is recorded.
 - **The audio and the transcript are deleted after the decisions are confirmed,** and after the retention days if nobody confirms. The record keeps the confirmed decisions, who confirmed and when. It does not keep what people said.
 - **The model that drafts decisions sees the transcript** (a cost and a risk). Where it runs, and whether the transcript leaves the builder's server, must be chosen and said in the sell guide. We lean to speech and drafting engines that can run under the builder's control.
 - **People outside the group,** such as a vendor, receive only their own task, with their consent.

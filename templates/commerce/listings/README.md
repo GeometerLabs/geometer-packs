@@ -45,7 +45,7 @@ TypeScript before it went. What stays TypeScript here is what the deployer, the 
 ### Why not one container per shop
 
 A container per shop (with its Guards, forwarders, network and reports folder) is what a shop that **moves money or messages** needs, because the Guards are what stop it. A listings-only
-shop has nothing to guard: it takes no payment and sends no message. A container, a door and a network for each would cost more than the shop earns (nothing, by design), and would cap a
+shop has nothing to guard: it takes no payment and sends no message. A container, a door and a network for each would cost more than the shop brings in (nothing, by design), and would cap a
 server at a few hundred shops. One Go process holds a hundred shops in about 104 MB (go/TRIAL.md). What it costs is that the shops live in one process, so **the code keeps them apart by
 construction**, and the **one thing a shop can reach is the model Guard**.
 

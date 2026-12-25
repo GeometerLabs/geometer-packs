@@ -1,6 +1,6 @@
 # Policy-and-refund desk
 
-For small SaaS and D2C support teams, founders, and freelance builders handling disputed refunds, store credits, and policy exceptions.
+For small SaaS and D2C support teams, business owners, and freelance builders handling disputed refunds, store credits, and policy exceptions.
 
 It runs on a single compiled Go binary (`agents/go/cmd/refund-desk`) backed by crash-safe SQLite (`WAL` + `synchronous=FULL`) and pairs directly with [`agents/companies/`](../../../companies/README.md) OpenAPI-to-Guard when moving live money.
 

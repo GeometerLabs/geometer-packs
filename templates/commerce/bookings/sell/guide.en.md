@@ -99,7 +99,7 @@ This is the hosted demo shop. At the shop, open it on the owner's phone, or send
 
 The page also has a language choice at the top. All the demos are listed at `https://streetlist.in/demo`. It runs on test money, and nothing real is sent to anyone. It starts fresh each time it is opened, so nothing the owner types stays.
 
-The made-up example shop pages at `https://streetlist.in/examples/` are optional: they are only pictures of what a shop's page looks like, and their buttons do nothing.
+The sample shop pages at `https://streetlist.in/examples/` are optional: they are only pictures of what a shop's page looks like, and their buttons do nothing.
 
 Optional, 30 seconds: tap "Set up for this shop" and enter the shop's name, up to 4 services with the owner's own prices, the deposit and the opening hours. Do this before the visit if you have the price list.
 
@@ -129,7 +129,7 @@ Answer in your own words, but keep to what is true. Where the answer is "it depe
 
 ### "What if it makes a mistake?"
 
-> "It can make mistakes. That is why it works inside your limits, and why every month you see what it did, including its mistakes. If it gets something wrong, call me. We look at the record together and fix it."
+> "It can make mistakes. That is why it works inside your limits, and why every month you see what it did, including its mistakes. If it gets something wrong, call me. We review the record together and fix it."
 
 Never say it won't make mistakes.
 
@@ -166,7 +166,7 @@ Section 6 has the numbers.
 
 > "Your own WhatsApp keeps working as always, and you can answer customers yourself. The helper just stops answering until it is fixed. If it isn't sure, it sends nothing rather than guess. In the first week I check it myself every day, and you can call me any time."
 
-The owner's own app can send an alert to their phone when something needs them, once they turn alerts on when they first sign in. That has not been tried on a real phone yet (section 11). You do not get alerts yourself yet, so look at the record, as in the first week (section 9).
+The owner's own app can send an alert to their phone when something needs them, once they turn alerts on when they first sign in. That has not been tried on a real phone yet (section 11). You do not get alerts yourself yet, so review the record, as in the first week (section 9).
 
 ### "Can I switch it off?"
 
@@ -213,9 +213,9 @@ Three payments, three different people. Keep them apart. The amounts are from Ge
 
 The monthly amount is the price of your care: the first-month check-in, the tuning, the fixes and the report. Setup is paid once; looking after it is what the shop keeps paying for.
 
-1. **Geometer's plan: Basic ₹199 or Business ₹399 per live shop per month, before GST.** A shop counts for a month when it was live on 15 or more days. Basic holds bookings, reminders, prices and hours, no money moves, and includes 1,000 customer messages a month. Business adds deposits, refunds, the owner's OK on refunds above the limit and the monthly report, and includes 3,000 messages. A Bookings shop that takes a deposit is Business; one where no money moves is Basic. Business covers up to 2 services (templates) at one place, sharing its messages. Operations, ₹999 a month with 10,000 messages, is for a busy shop or service, for branches, or for 3 or more services together: ask Geometer's support before you quote it. You pay nothing to join: no joining fee, no kit, no paid training. The plan starts when a shop goes live. A builder who runs it on their own server, with their own AI key and WhatsApp account, pays ₹299 a month for each live client business instead, whatever the plan. The first 100 builders and Operators with a shop live get the Innovator badge and a vote on the next template: a badge, not a discount.
+1. **Geometer's plan: Basic ₹199 or Business ₹399 per live shop per month, before GST.** A shop counts for a month when it was live on 15 or more days. Basic holds bookings, reminders, prices and hours, no money moves, and includes 1,000 customer messages a month. Business adds deposits, refunds, the owner's approval for refunds above the limit and the monthly report, and includes 3,000 messages. A Bookings shop that takes a deposit is Business; one where no money moves is Basic. Business covers up to 2 services (templates) at one place, sharing its messages. Operations, ₹999 a month with 10,000 messages, is for a busy shop or service, for branches, or for 3 or more services together: ask Geometer's support before you quote it. You pay nothing to join: no joining fee, no kit, no paid training. The plan starts when a shop goes live. A builder who runs it on their own server, with their own AI key and WhatsApp account, pays ₹299 a month for each live client business instead, whatever the plan. The first 100 builders and Operators with a shop live get the Innovator badge and a vote on the next template: a badge, not a discount.
 2. **Pilot: Geometer's plan fee is free for every pilot shop until 31 March 2027.** If you join before 31 January 2027, Geometer does not charge its plan fee for your pilot shops until 31 March 2027, for up to 3 shops per Operator and 50 shops in all. After 31 March 2027, the list price above applies. This does not change your price to the shop: you still set it, and you keep it. The pilot has a limit of 50 free shops, so if you are unsure whether a shop still counts, write to hello@geometer.dev before you promise it. (Decided 14 November 2026: all free until 31 March 2027; this is not in the price list yet.)
-3. **Above the allowance, and your balance.** Extra messages cost ₹49 for each 1,000, from your prepaid balance, and only with your yes; you get a warning at 80%. Or you move the shop up a plan. The payment fee when you top the balance up is passed on at cost (2.36%). WhatsApp is separate: see the next point. Geometer never handles the money of shops or their customers.
+3. **Above the allowance, and your balance.** Extra messages cost ₹49 for each 1,000, from your prepaid balance, and only with your approval; you get a warning at 80%. Or you move the shop up a plan. The payment fee when you top the balance up is passed on at cost (2.36%). WhatsApp is separate: see the next point. Geometer never handles the money of shops or their customers.
 4. **WhatsApp is the shop's own cost.** In the pilot the shop has its own Gupshup account, and its own Gupshup wallet pays Meta's charges and Gupshup's fee, at cost. That money never passes through you or Geometer, so you add nothing to your bill. Tell the owner the estimate in the table, and that the wallet needs topping up in Gupshup's dashboard: when it is empty, messages stop. A shop that sends more messages pays more, and your service price stays yours.
 5. **The shop's price: a starting point; you decide.** For Basic, ₹600 to ₹1,000 a month and a setup of ₹1,000 to ₹2,000. For Business, ₹1,200 to ₹2,000 a month and a setup of ₹2,000 to ₹3,500. The setup is all yours. What you keep each month is your service price minus Geometer's plan (and nothing at all of the plan while the pilot is free, until 31 March 2027); WhatsApp is the shop's own cost, paid from its Gupshup wallet.
 6. **Write the price down** in the shop terms (section 8). The terms say: no surprise charges, the shop can cancel with one message, no automatic debit unless the owner clearly agreed.
@@ -291,7 +291,7 @@ Take your phone and the owner's phone. Go through the list in order, and tick ea
 
 1. **Week 1: check in.**
    - Be there, or on the phone, for the first real booking.
-   - For 7 days, look at the record every day. You are the alert for now.
+   - For 7 days, review the record every day. You are the alert for now.
    - At the end of the week, ask: "Did it say anything you would not have said?" A limit gets wider only when the owner says so, and it is written down.
    - With UPI, a customer's screenshot is not proof. The helper tells them the owner will confirm; the owner taps "Received" after seeing the money in their own UPI app.
    - Check that refunds owed are being sent: the owner sends each one from their own UPI app and marks it done.
@@ -303,7 +303,7 @@ Take your phone and the owner's phone. Go through the list in order, and tick ea
 
 1. **Stop the agent first.** In the panel, open the shop and press "Stop this shop", then "Yes, stop it". Nothing more goes out once the server has stopped it, which can take a minute, and only the server can say it has stopped. Try it once on a practice shop before your first visit. The owner can also disconnect it from their phone (section 5).
 2. **Call the owner before they find out.** "Something went wrong with [what]. I have stopped the helper. Here is what happened and what I am doing. Your own WhatsApp works as normal."
-3. **Look at the record.** Find the action, what was confirmed, and which limit said what. "Show what we did" shows it.
+3. **Review the record.** Find the action, what was confirmed, and which limit said what. "Show what we did" shows it.
 4. **Fix it, check it again, then switch it on.** If a customer was charged wrongly, sit with the owner while they refund it from their own Razorpay account. With UPI, the owner sends the refund from their own UPI app, and the helper tells the customer "sent" only after the owner marks it done.
 5. **Put it in the report.** It goes in the month's mistakes, and you tell Geometer's support the same day: write to hello@geometer.dev (10:00 to 19:00, answered the same day).
 

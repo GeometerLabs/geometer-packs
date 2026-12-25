@@ -58,7 +58,7 @@ Walk through the 7 printed situations: show how 6 expenses sum to ₹18,000 (₹
 
 - **Template software:** Open in this repository for FPO, NGO, agricultural-extension, and builder self-hosting.
 - **Pass-through costs paid directly by the host/FPO:** Small Linux server (or FPO office machine) and WhatsApp Business API (Gupshup/Meta) wallet charges for outbound daily rate alerts.
-- **No earnings claims:** Never promise how much extra money a farmer will earn at a mandi versus a village trader.
+- **No money claims:** Never promise how much extra money a farmer will make at a mandi versus a village trader.
 
 ## 7. Never say
 

@@ -25,7 +25,7 @@ practise with a friend → a friendly shop → a stranger's shop → letter of i
 | Tiffin and meal services that take orders a day ahead | A shop that only sells over the counter, with nothing to pre-order |
 | Bakeries and sweet shops with cakes and festival boxes to order | A shop that does not want to take an advance |
 | Caterers with small and medium orders | A shop with no WhatsApp number |
-| Home kitchens with a daily menu and a daily limit | An owner who wants the bot to give discounts: the helper never goes below the menu price |
+| Home kitchens with a daily menu and a daily limit | An owner who wants the AI to give discounts: the helper never goes below the menu price |
 
 Salons, studios and shops that take appointments: use the Bookings guide. Tuition and class fees: use the Fees guide.
 
@@ -90,7 +90,7 @@ Setup is the first step, so it is never the pitch. What you offer is that you st
 
 ## 4. Show it to the owner
 
-Orders has a hosted demo shop, at the address below. The five steps below tell its story as a walkthrough: one customer's order at Annapurna Tiffins, a made-up tiffin service that takes UPI, run on stand-in services with test money. Nothing real is sent to anyone.
+Orders has a hosted demo shop, at the address below. The five steps below tell its story as a walkthrough: one customer's order at Annapurna Tiffins, a sample tiffin service that takes UPI, run on stand-in services with test money. Nothing real is sent to anyone.
 
 `https://streetlist.in/demo/orders`
 
@@ -103,7 +103,7 @@ This is the hosted demo shop. At the shop, open it on the owner's phone, or send
 
 The page also has a language choice at the top. All the demos are listed at `https://streetlist.in/demo`. It runs on test money, and nothing real is sent to anyone. It starts fresh each time it is opened, so nothing the owner types stays.
 
-**Before you go in.** Read the five steps below, out loud, twice: once in English and once in the owner's language, until you can tell them without reading. At the shop, tell them as a story, with your phone in your hand. You can also show the made-up example shop pages at `https://streetlist.in/examples/`: they are pictures of what a page looks like, not the demo, and their buttons do nothing. Each step is what the customer, the helper and the owner really wrote in a run on stand-in services; none of it was typed in advance.
+**Before you go in.** Read the five steps below, out loud, twice: once in English and once in the owner's language, until you can tell them without reading. At the shop, tell them as a story, with your phone in your hand. You can also show the sample shop pages at `https://streetlist.in/examples/`: they are pictures of what a page looks like, not the demo, and their buttons do nothing. Each step is what the customer, the helper and the owner really wrote in a run on stand-in services; none of it was typed in advance.
 
 **Say first:** "This is a practice run. It uses test money. Nothing real is sent to anyone." The run says the same on its first line: "Stand-in services and test money: nothing real is sent."
 
@@ -160,7 +160,7 @@ The page also has a language choice at the top. All the demos are listed at `htt
    Agent to the owner: Thank you. The ₹120 refund for order o-1 is marked sent, and the customer has been told.
 ```
 
-> "Every refund is on a list until you mark it sent. A cancellation too late for a refund comes to you to say yes or no, and so does a refund above your limit."
+> "Every refund is on a list until you mark it sent. A cancellation too late for a refund needs your approval, and so does a refund above your limit."
 
 **Good to know**
 
@@ -176,7 +176,7 @@ Answer in your own words, but keep to what is true. Where the answer is "it depe
 
 ### "What if it makes a mistake?"
 
-> "It can make mistakes. That is why it works inside your limits, and why you can see what it did, including its mistakes. If it gets something wrong, call me. We look at the record together and fix it."
+> "It can make mistakes. That is why it works inside your limits, and why you can see what it did, including its mistakes. If it gets something wrong, call me. We review the record together and fix it."
 
 Never say it won't make mistakes.
 
@@ -213,7 +213,7 @@ Section 6 has the numbers.
 
 > "Your own WhatsApp keeps working as always, and you can message customers yourself. The helper just stops until it is fixed. If the AI that reads customers' messages is down, it answers with buttons instead, every limit still holds, and you are told. In the first week I check it myself every day, and you can call me any time."
 
-The owner's own app can send an alert to their phone when something needs them, once they turn alerts on when they first sign in. That has not been tried on a real phone yet (section 11). You do not get alerts yourself yet, so look at the record, as in the first week (section 9).
+The owner's own app can send an alert to their phone when something needs them, once they turn alerts on when they first sign in. That has not been tried on a real phone yet (section 11). You do not get alerts yourself yet, so review the record, as in the first week (section 9).
 
 ### "Can I switch it off?"
 
@@ -260,7 +260,7 @@ Answer your phone, and reply the same day. If you are stuck, write to hello@geom
 Say this, word for word: "No order confirmed without the payment record (or your confirmation for UPI); every refund tracked."
 
 - A customer's screenshot is not proof. The helper tells them the owner will confirm, and confirms nothing.
-- A shop that has, or wants, its own Razorpay account can use Razorpay instead: the helper then reads Razorpay's own record and refunds within your limit; above the limit, the refund waits for you. The shop opens that account itself.
+- A shop that has, or wants, its own Razorpay account can use Razorpay instead: the helper then reads Razorpay's own record and refunds within your limit; above the limit, the refund needs your approval. The shop opens that account itself.
 
 ### "What about the rest of the price?"
 
@@ -285,7 +285,7 @@ Three payments, three different people. Keep them apart. The amounts are from Ge
 
 The monthly amount is the price of your care: the first-month check-in, the tuning, the fixes and the report. Setup is paid once; looking after it is what the shop keeps paying for.
 
-1. **Geometer's fee: ₹399 per live shop per month, before GST.** Orders takes an advance, so it is on the Business plan, with 3,000 messages a month included. Extra messages are ₹49 for each 1,000, paid from your prepaid balance, and never charged without your yes. The payment fee when you top up the balance is passed on at cost. WhatsApp's own message fees are the shop's, not yours: see the WhatsApp point below. A builder who runs it on their own server, with their own AI key and WhatsApp account, pays ₹299 a month for each live client business instead. The first 100 builders and Operators with a shop live get the Innovator badge: a badge, not a discount. A shop counts for a month when it was live on 15 or more days. You pay nothing to join: no joining fee, no kit, no paid training. The fee starts when a shop goes live.
+1. **Geometer's fee: ₹399 per live shop per month, before GST.** Orders takes an advance, so it is on the Business plan, with 3,000 messages a month included. Extra messages are ₹49 for each 1,000, paid from your prepaid balance, and never charged without your approval. The payment fee when you top up the balance is passed on at cost. WhatsApp's own message fees are the shop's, not yours: see the WhatsApp point below. A builder who runs it on their own server, with their own AI key and WhatsApp account, pays ₹299 a month for each live client business instead. The first 100 builders and Operators with a shop live get the Innovator badge: a badge, not a discount. A shop counts for a month when it was live on 15 or more days. You pay nothing to join: no joining fee, no kit, no paid training. The fee starts when a shop goes live.
 2. **Pilot: Geometer's plan fee is free for every pilot shop until 31 March 2027.** If you join before 31 January 2027, Geometer does not charge its plan fee for your pilot shops until 31 March 2027, for up to 3 shops per Operator and 50 shops in all. After 31 March 2027, the list price above applies. This does not change your price to the shop: you still set it, and you keep it. The pilot has a limit of 50 free shops, so if you are unsure whether a shop still counts, write to hello@geometer.dev before you promise it. (Decided 14 November 2026: all free until 31 March 2027; this is not in the price list yet.)
 3. **The shop's price: a starting point; you decide.** The table gives the range. The setup is ₹2,000 to ₹3,500, and you keep all of it. What you keep each month is your service price minus Geometer's plan (and nothing at all of the plan while the pilot is free, until 31 March 2027).
 4. **Write the price down** in the shop terms (section 8). The terms say: no surprise charges, the shop can cancel with one message, no automatic debit unless the owner clearly agreed.
@@ -361,8 +361,8 @@ Take your phone and the owner's phone. Go through the list in order, and tick ea
   | Advance | "How much must a customer pay to confirm? All, or a part?" | "Half (50%), and the order is held for 30 minutes." |
   | Day's limits | "How many orders a day, and how many items in one order?" | "At most 8 orders a day and 10 items in one order." |
   | Cancellation | "Until when can a customer cancel for a refund?" | "Up to 6 hours before the slot. Later, you decide." |
-  | Refund limit | "Above what amount must a refund wait for you?" | "₹300. A refund is never more than the advance paid." |
-  | Approval line | "Above what order total do you want to say yes first?" | "₹1,000. Above that, the order waits for you before any payment is asked." |
+  | Refund limit | "Above what amount does a refund need your approval?" | "₹300. A refund is never more than the advance paid." |
+  | Approval line | "Above what order total do you want to approve an order first?" | "₹1,000. Above that, the order needs your approval before any payment is asked." |
 
 - [ ] **The owner's number for approvals.** This is the WhatsApp number where the helper asks "Approval needed" and tells the owner about new orders. For a big order or a late cancellation the owner replies "approve o-1" or "deny o-1". With UPI, the owner replies "received" and the code, or taps "Received", then "Refund sent". Practise one of each together. For a refund above the refund limit on a Razorpay shop, the approvals relay asks the owner and takes a one-use code. It is built, but it has only been tried on stand-in services (section 11).
 - [ ] **The checks on this shop's settings.** In the panel, fill in the shop's numbers from the list above, save, and press "Run the checks". A check that these settings can't express, for example an address outside the delivery area for a shop that does not deliver, is named as not run and is not counted. Read the result with the owner, including the "Not tested" line. Then press "Ready to go live": the panel makes the go-live certificate, and "Open the go-live certificate" shows it. It says what was tried, on which settings, and what was not checked. Read every line aloud in the owner's language, including "Not checked". (A builder with a laptop can run the same check from the command line: see the template's README.)
@@ -386,7 +386,7 @@ When a shop is live:
 
 1. **Stop the agent first.** In the panel, open the shop and press "Stop this shop", then "Yes, stop it". Nothing more goes out once the server has stopped it, which can take a minute, and only the server can say it has stopped. Try it once on a practice shop before your first visit. The owner can also disconnect it from their phone (section 5).
 2. **Call the owner before they find out.** "Something went wrong with [what]. I have stopped the helper. Here is what happened and what I am doing. Your own WhatsApp works as normal."
-3. **Look at the record.** Find the action, what was confirmed, and which limit said what.
+3. **Review the record.** Find the action, what was confirmed, and which limit said what.
 4. **Fix it, check it again, then switch it on.** If a customer paid and was not confirmed, or was confirmed and should not have been, sit with the owner and put it right with the customer first. If a refund is owed, the owner sends it from their own UPI app, and the helper tells the customer "sent" only after the owner marks it done.
 5. **Put it in the month's mistakes,** and tell Geometer's team the same day: write to hello@geometer.dev (10:00 to 19:00, answered the same day). The help line on the owner's sheet is: "Write to support. A person answers."
 

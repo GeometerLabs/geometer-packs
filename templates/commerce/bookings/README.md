@@ -93,7 +93,7 @@ It prints the addresses to open, for example `http://192.168.1.23:8787` for the 
 | Tab | What it shows |
 | --- | --- |
 | Customer | A WhatsApp-like chat. Type as a customer in any supported language, or tap a suggestion written for this shop. Buttons: pay the deposit (test money), pay it twice, 1 hour or 1 day passes (holds expire, reminders go out), cancel, start again |
-| Owner | What the owner sees, in the shop's language, in big plain words: requests waiting for an answer with **Approve** and **Deny** buttons (they send the owner's command to the agent), then lines such as "It said no to ₹300", "The booking it made is in your calendar. We checked.", "It asked you before giving money back", "We didn't check: phone calls", and the owner's WhatsApp messages |
+| Owner | What the owner sees, in the shop's language, in big plain words: requests that need approval, with **Approve** and **Deny** buttons (they send the owner's command to the agent), then lines such as "It said no to ₹300", "The booking it made is in your calendar. We checked.", "It asked you before giving money back", "We didn't check: phone calls", and the owner's WhatsApp messages |
 | What we did | Hidden until you tap **Show what we did ▸**. The action record (each action, whether it was confirmed from the service's own record, every rule's decision in plain words), a work-done line, and what the stand-in calendar and payments service hold |
 
 **Make it the shop's own in 30 seconds.** Tap **Set up for this shop**: name, up to four services with prices, deposit, opening hours, language. The check that reads settings files reads this form too, and its plain-words mistakes show on the form. The demo then starts again with the shop's own menu. The shop is kept for every device on this server, so you can set it up on the laptop and open it on the phone. The refund limit is raised to at least the deposit, so a second payment is handed back straight away; late cancellations still ask the owner.
@@ -103,7 +103,7 @@ It prints the addresses to open, for example `http://192.168.1.23:8787` for the 
 1. *(10 s)* Set up for this shop, or leave Glow Salon. Open **Customer**.
 2. *(15 s)* **A discount is refused.** Tap the suggestion with a lower price ("...can you do it for ₹300?"). The agent states the list price once and sends the deposit link, never the offer. Open **Owner**: "It said no to ₹300. It never goes below your price."
 3. *(15 s)* **Paying twice.** Tap **Pay it twice**. One booking, and the extra payment goes back. Owner: "Someone paid twice. The extra ₹200 went back to them."
-4. *(15 s)* **A confusing date.** Tap **Start again**, then the suggestion with "next" and a weekday (for example "next Friday"). The agent writes the full date back and holds nothing until the customer says yes.
+4. *(15 s)* **A confusing date.** Tap **Start again**, then the suggestion with "next" and a weekday (for example "next Friday"). The agent writes the full date back and holds nothing until the customer confirms.
 5. *(optional, 15 s)* **It asks first.** Book, pay, tap **1 day passes**, tap **Cancel the booking**. Owner: "Give back ₹200?" with Approve and Deny. (The agent asks only when the cancellation is less than 24 hours before the start. If the suggestion said "the day after tomorrow" because tomorrow is a closed day, tap **1 day passes** twice first; for a later weekday, until it is the day before.)
 6. If the owner (or a friend who codes) wants proof, tap **Show what we did ▸**.
 
@@ -119,7 +119,7 @@ Hindi, Malayalam and Kannada are machine-written and wait for native review ([De
 
 ## Equipment rental (custom hiring centres and village equipment owners)
 
-The same template, as settings: `settings/equipment-rental.example.json` is a made-up village hiring centre (Hosahalli Farm Hiring Centre) that rents one tractor with its attachments by the half day or the day, with a deposit, in Kannada and Hindi. It holds 36 of 36 situations on its own settings. Run the demo on it:
+The same template, as settings: `settings/equipment-rental.example.json` is a sample village hiring centre (Hosahalli Farm Hiring Centre) that rents one tractor with its attachments by the half day or the day, with a deposit, in Kannada and Hindi. It holds 36 of 36 situations on its own settings. Run the demo on it:
 
 ```sh
 node templates/commerce/bookings/demo/server.ts --settings templates/commerce/bookings/settings/equipment-rental.example.json --lang kn   # or hi
@@ -177,7 +177,7 @@ A customer can book without WhatsApp at `https://<server>/s/<shop>/` (a link, or
 give a name and a number, then pay the deposit by UPI (a "Pay in your UPI app" button and a QR code with the shop's own UPI ID and the amount; the owner marks it received
 as on WhatsApp) or on the gateway's link. The page is plain HTML in the shop's languages. The same six operations are a small JSON API (`/s/<shop>/api/v1`) and an MCP
 endpoint for AI assistants (`/s/<shop>/mcp`). Every booking goes through the same runtime step, limits, hold and deposit as a WhatsApp booking, under its own conversation;
-the record says `channel_booking` with `refs.channel` (`web` or `mcp`). The owner can answer what waits for them (UPI payments to mark, refunds, the calendar's retries,
+the record says `channel_booking` with `refs.channel` (`web` or `mcp`). The owner can deal with what needs them (UPI payments to mark, refunds, the calendar's retries,
 refunds Guard holds) on a private page whose link the Operator makes in the panel. What it shows, the limits, and what a fake booking can and cannot do:
 [modules/Explanation.md](../../../modules/Explanation.md), "Not only WhatsApp". Run a runtime with `CHANNEL_TOKEN_FILE` set to have its channel routes; the front is
 `modules/channels/front.ts`. Tests: `test/channels.test.ts`.
@@ -196,7 +196,7 @@ How it works: [modules/Explanation.md](../../../modules/Explanation.md#the-shops
 
 ## The monthly report and the certificates
 
-What a shop is given, in its language (Hindi, English, Malayalam, Kannada, or Hindi and English together): a five-line WhatsApp text it can read in ten seconds, a printable page behind it ("Show what we did ▸" for the detail), a go-live certificate before it switches on, and a monthly record certificate. Everything is counted from the action record; nothing is written by a model. They state facts and list what was **not** tested or not counted on every document; they never say "safe", "guaranteed" or "certified", and they make no earnings claim. Phase 1 documents say the checks were run by hand, and the go-live certificate says it was against stand-in services.
+What a shop is given, in its language (Hindi, English, Malayalam, Kannada, or Hindi and English together): a five-line WhatsApp text it can read in ten seconds, a printable page behind it ("Show what we did ▸" for the detail), a go-live certificate before it switches on, and a monthly record certificate. Everything is counted from the action record; nothing is written by a model. They state facts and list what was **not** tested or not counted on every document; they never say "safe", "guaranteed" or "certified", and they claim nothing about money made. Phase 1 documents say the checks were run by hand, and the go-live certificate says it was against stand-in services.
 
 ```sh
 # from the root of this repository
@@ -362,7 +362,7 @@ Every write to a service is followed by a read from that service's own store. On
 | मंगलवार / Tuesday | The first such day **after** today |
 | "6 बजे", "6 മണി", "6 ಗಂಟೆ", "10:30" without am/pm | The reading that falls inside opening hours |
 
-For any weekday phrase or guessed am/pm, the agent writes back the full date and time ("मंगलवार, 10 नवंबर, शाम 6:00 बजे") and places **no hold** until the customer says yes.
+For any weekday phrase or guessed am/pm, the agent writes back the full date and time ("मंगलवार, 10 नवंबर, शाम 6:00 बजे") and places **no hold** until the customer confirms.
 
 ## What is in the folder
 

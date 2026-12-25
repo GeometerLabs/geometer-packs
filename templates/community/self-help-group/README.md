@@ -67,7 +67,7 @@ The statement totals show the two apart: "₹X by UPI, ₹Y marked as cash". Whe
 
 After each meeting every member gets a **signed statement** in her language: her own payments, the group's totals, and what was not checked. This is the "many witnesses" idea (B28): the same record is on every member's phone, so a quiet change by one person would not match the other copies. **B28's modules are built (signed statements, record, verify code: `modules/record`, `modules/papers`); this spec is not, and nothing here is claimed until a real group has used it.**
 
-What a member sees (made-up numbers):
+What a member sees (sample numbers):
 
 ```text
 Lakshmi · Sunrise SHG · statement for the December meeting
@@ -87,7 +87,7 @@ Code 7K2M4Q · scan or type it to check this statement is unchanged.
 ```
 
 - **Her own detail and the totals only.** She does not see another member's amounts.
-- **Signed, with a code anyone can check** (planned: the verify page on geometer.dev needs the owner's yes before it is deployed). A valid signature shows the statement wasn't altered. It doesn't show the cash entries are true; that is what the member is there to say.
+- **Signed, with a code anyone can check** (planned: the verify page on geometer.dev needs the owner's approval before it is deployed). A valid signature shows the statement wasn't altered. It doesn't show the cash entries are true; that is what the member is there to say.
 - **A "this is wrong" button** on every line. It records her objection, tells the named dispute person, and keeps both versions.
 - **Read aloud** if the member chooses (B29), through her own headphones or when she is alone, because phones are shared.
 - **A paper copy** printed by the book-keeper for any member without a phone, with the same code.
@@ -159,7 +159,7 @@ Follows [../../SELL-GUIDE.md](../../SELL-GUIDE.md). The seller is a young local 
 | 1 | Is this group a fit? | Good: a group that meets every month, has a book-keeper, and has had arguments about who paid. Not a fit: a group that does not want its books seen by all members; a group running a bidding chit; a group whose leaders will not let members open statements. Three questions: do you meet monthly, does one person keep the book, do members sometimes dispute it |
 | 2 | Before you go | Practise with your own family group, then a friendly group, then a stranger's. Learn the limits by heart. Know who pays (open question) |
 | 3 | The first three sentences | For the leaders, in the group's language: who you are; "it reminds members and writes down every payment, and every member gets a copy of her own page"; "may I show it at your next meeting, with test money?" |
-| 4 | Show it on the leaders' own phones | A demo with made-up members: a reminder, a UPI payment recorded, a cash payment marked by the book-keeper and the member told at once, a "this is wrong" tap, the statement and the paper copy. Test money, nothing real sent |
+| 4 | Show it on the leaders' own phones | A demo with sample members: a reminder, a UPI payment recorded, a cash payment marked by the book-keeper and the member told at once, a "this is wrong" tap, the statement and the paper copy. Test money, nothing real sent |
 | 5 | Questions groups ask | Who holds the money? (Not us, never.) Can it give loans? (No.) Does it work out interest? (No.) What if someone says she paid in cash? (The book-keeper marks it, and the member sees it.) Who sees my savings? (Only you and the totals.) What if my husband sees my phone? (Minimal messages, your own code.) Who do I call? What if it stops? Can we stop it? Is this AI? |
 | 6 | Price | **Not decided.** A group holding a few lakh rupees cannot carry a shop's price. Who pays (the group, a federation, a programme) and how much is an open question. Do not quote a price until Geometer decides. Money flow only; never what anyone will make |
 | 7 | Never say | "Your money is safe." "No one can cheat now." "It gives loans." "It works out the interest." "It is certified by the government." "It replaces your book-keeper." For each, why and what to say instead ("every member sees her own page") |

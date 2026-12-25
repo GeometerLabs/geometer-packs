@@ -6,9 +6,9 @@ For local Operators (18 and over) and builders. Written 17 November 2026, in the
 
 **Your part, in one line.** You are the person who looks after this service with its owner: you know the shop, you tune its limits, you fix things when they go wrong, and you are the person the owner calls. Setting it up is only the first step and is never the pitch; what lasts is care and judgment.
 
-**What Stock orders does, in one breath.** The owner of a salon, a small shop or an input dealer writes on WhatsApp "order 10 boxes of hair colour from Ravi Traders". The helper works out the exact order from the owner's own supplier list and prices, shows it to the owner as a card, and only when the owner says yes does it send the order to the supplier, keep the month's budget for it, and ask again if the supplier goes quiet. When the goods come, the owner marks them received.
+**What Stock orders does, in one breath.** The owner of a salon, a small shop or an input dealer writes on WhatsApp "order 10 boxes of hair colour from Ravi Traders". The helper works out the exact order from the owner's own supplier list and prices, shows it to the owner as a card, and only when the owner approves does it send the order to the supplier, keep the month's budget for it, and ask again if the supplier goes quiet. When the goods come, the owner marks them received.
 
-**The one claim you may make,** word for word: "No order goes to a supplier without your yes, and it is always the exact order you saw."
+**The one claim you may make,** word for word: "No order goes to a supplier without your approval, and it is always the exact order you saw."
 
 **What the owner does today.** Most owners phone or WhatsApp the supplier themselves and keep the quantities in their head or a notebook. It is free and familiar. What goes wrong is small and costly: the same order sent twice because the supplier did not answer, a wrong pack ordered, or a month's spending nobody added up.
 
@@ -45,7 +45,7 @@ Help is one message away. Write before your first visit and say hello.
 
 1. "When you run low on colour or shampoo, you write the order on WhatsApp, the way you always do."
 2. "The helper turns it into the exact order, with the supplier, the pack, the price and the total, and shows it to you first."
-3. "Nothing goes to the supplier until you say yes, and it keeps your month's limit for you."
+3. "Nothing goes to the supplier until you approve it, and it keeps your month's limit for you."
 
 Setup is the first step, not the pitch: the pitch is that someone looks after it with the owner.
 
@@ -63,7 +63,7 @@ Then show the two things owners remember: if the owner writes "10 hair colour" a
 
 ## 5. Questions owners ask
 
-**"What if it makes a mistake?"** It cannot send an order you did not approve, and the card shows the exact supplier, item, pack, quantity, price and total. If anything changes after you saw the card, the old yes does not count and you are asked again.
+**"What if it makes a mistake?"** It cannot send an order you did not approve, and the card shows the exact supplier, item, pack, quantity, price and total. If anything changes after you saw the card, the old approval does not count and you are asked again.
 
 **"Who sees my messages?"** The owner and the supplier see their own conversation. The shop's record keeps what was done; a supplier's words are kept only as a fingerprint.
 
@@ -86,7 +86,7 @@ Three payments, three different people. Keep them apart. The amounts are from Ge
 | The shop | You | Setup, once. You keep all of it. | {{guide.business.setup-min}} to {{guide.business.setup-max}} |
 | The shop, from its own Gupshup wallet | Gupshup and WhatsApp, at cost | Message fees (an estimate, not a price) | about {{guide.business.whatsapp}} per shop per month |
 
-1. **Geometer's fee: {{plan.business.fee}} per live shop per month, before GST.** Extra messages are charged only with your yes.
+1. **Geometer's fee: {{plan.business.fee}} per live shop per month, before GST.** Extra messages are charged only with your approval.
 2. **The shop's price: a starting point; you decide.** The monthly amount is the price of your care: the first-month check-in, the tuning, the fixes and the report. Setup is paid once.
 3. **Write the price down** in the shop terms. No surprise charges; the shop can cancel with one message.
 4. **When to take money:** Stock orders is not live anywhere, so take no setup fee or first month and give no start date. Ask for a letter of intent.
@@ -106,7 +106,7 @@ When it starts I will look after it with you. You can call me on [your number].
 
 | Phrase | Why | Say instead |
 | --- | --- | --- |
-| "It orders for you automatically." | Nothing is sent without the owner's yes | "It prepares the exact order and you say yes." |
+| "It orders for you automatically." | Nothing is sent without the owner's approval | "It prepares the exact order and you approve it." |
 | "The supplier confirmed, so it is delivered." | Their OK is not delivery | "They said they will supply it; you mark it when it arrives." |
 | "It pays the supplier." | It pays nobody | "You pay as you do today." |
 | "It will save you money." | No claims about savings | "It keeps your monthly limit." |
@@ -127,7 +127,7 @@ Check in during week 1 (any order held or asked about?). Read the first monthly 
 
 ## 10. When something goes wrong
 
-Stop the agent, call the owner before they find out, look at the record, own it. A supplier who got an order they should not have: the record shows the card, the digest and the owner's yes.
+Stop the agent, call the owner before they find out, review the record, own it. A supplier who got an order they should not have: the record shows the card, the digest and the owner's approval.
 
 ## 11. Be honest about what's true today
 

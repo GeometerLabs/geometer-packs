@@ -40,12 +40,12 @@ Say them in the owner's language, slowly.
 
 **For a repair shop:**
 1. "Hello, I'm [your name] from [town], and I help repair shops handle job cards, estimates, and pickup updates on WhatsApp, and I stay on to look after it with you."
-2. "It only gives your approved visit charge, gets the customer's written OK before extra parts go in, and never tells anyone an item is ready until your technician marks it ready."
+2. "It only gives your approved visit charge, gets the customer's written approval before extra parts go in, and never tells anyone an item is ready until your technician marks it ready."
 3. "May I show you how a job card works, on test data, in 3 minutes?"
 
 **For a boutique or tailoring shop:**
 1. "Hello, I'm [your name] from [town], and I help boutiques track garment alterations, trial dates, and ready-for-pickup messages on WhatsApp, and I stay on to look after it with you."
-2. "It keeps each garment photo and trial date on one card, gets the customer's OK on the exact stitching charge, and sends the ready notice only when your tailor marks it ready."
+2. "It keeps each garment photo and trial date on one card, gets the customer's approval of the exact stitching charge, and sends the ready notice only when your tailor marks it ready."
 3. "May I show you how an alteration card works, on test data, in 3 minutes?"
 
 Then stop talking. Do not open with "AI", technology, or price. Setup is only the first step, never the pitch.
@@ -56,7 +56,7 @@ Run the local stand-in server on your laptop or show the walkthrough steps on te
 
 1. Customer sends a WhatsApp message ("Daikin AC not cooling, how much?" or "Blouse sleeve alteration, trial Dec 14" with a garment photo). The shop replies instantly with only the owner's approved visit charge and brands/garments — never a guessed repair price.
 2. Technician or tailor posts an exact estimate (`est-v1`, e.g. `₹1,800` or `₹650`). The customer taps **Approve**.
-3. Show what happens when extra work comes up (`est-v2`, e.g. `₹2,750`): the earlier OK is cancelled automatically and work waits until the customer approves the new total.
+3. Show what happens when extra work comes up (`est-v2`, e.g. `₹2,750`): the earlier approval is cancelled automatically and work continues only after the customer approves the new total.
 4. Customer asks "is it ready?" while work is in progress: the helper reads the saved card and says "not ready yet — work in progress".
 5. Technician or tailor marks `ready` (or `ready_for_trial` first for a boutique): one pickup notice goes out with the exact balance still due.
 6. Customer says "I paid" with a screenshot: the owner gets an alert to check UPI, and the balance stays unpaid until the owner marks it verified.
@@ -68,7 +68,7 @@ Run the local stand-in server on your laptop or show the walkthrough steps on te
 - **"Who sees my customers' messages?"**
   "Only your shop's own WhatsApp account and your shop's own job database. No other shop sees your customers or your numbers."
 - **"Meta gives AI for free, so why pay?"**
-  "A general chat bot can guess prices, tell a customer their AC or blouse is ready when it isn't, or accept a fake payment screenshot. Here the rules sit outside the AI: no ready message without your staff mark, no extra work without a fresh customer OK, and no double-booked technician slot. Plus you have me looking after it with you every month."
+  "A general chat assistant can guess prices, tell a customer their AC or blouse is ready when it isn't, or accept a fake payment screenshot. Here the rules sit outside the AI: no ready message without your staff mark, no extra work without a fresh customer approval, and no double-booked technician slot. Plus you have me looking after it with you every month."
 - **"Will I lose my number or my WhatsApp Business app?"**
   "No. Your shop keeps its own number and account. Setup depends on Meta's business verification steps; we walk through them together."
 - **"What does it cost?"**
@@ -94,7 +94,7 @@ Run the local stand-in server on your laptop or show the walkthrough steps on te
 | Never say | Why | Say instead |
 | --- | --- | --- |
 | "It is 100% safe / error-free" | No software is flawless | "The price, ready-mark, and payment checks run in code outside the AI, and we test all 12 cases before going live." |
-| "Guaranteed more revenue" | Never promise earnings | "It cuts down missed status calls, double-booked visits, and bill arguments at pickup." |
+| "Guaranteed more revenue" | Never promise revenue | "It cuts down missed status calls, double-booked visits, and bill arguments at pickup." |
 | "Certified by Meta / RBI" | False claim | "It connects to your own WhatsApp Business account and your own UPI ID or Razorpay account." |
 | "We take the risk" | Misstates responsibility | "Every estimate, ready mark, and payment confirmation stays in your hands, with a full written log." |
 | "Live in 10 minutes with no documents" | Meta controls WhatsApp review timing | "Local setup takes one visit; Meta's WhatsApp template and business review can take extra days." |

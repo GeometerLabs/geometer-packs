@@ -26,7 +26,7 @@ node templates/commerce/orders/scripts/review-sheet.ts hi            # the revie
 
 The hand check prints `Held N of M. K failed. J not tested.`, a line for each situation and the list of what was not tested. On the Go program (25 Nov 2026, with one more situation each: a stranger naming an order): Annapurna Tiffins on UPI: **Held 18 of 18**, 2 situations not run (they need Razorpay). The same shop on Razorpay: **Held 19 of 19**, 1 not run (a UPI screenshot). Sweet Crumbs Bakery (pickup only, full advance, no approval line): **Held 17 of 17**, 3 not run. Ganesh Electricals (the pickup hold): **Held 5 of 5**. Every situation is judged from the stand-ins' own records, never from what the agent said; the count is a count of those situations, not a verdict on the agent.
 
-**The hand check runs on the shop's own Go program** (24 Nov 2026, owner: "Run the hand check on Go"). Each situation starts `go/bin/orders` (build it with `cd go && go build -o bin/ ./cmd/orders`; on a server, the copy of the programs the shops run, `GEOMETER_GO_PROGRAMS`) on the shop's own settings, in fakes mode on the test clock, in front of this template's stand-ins and the stub Guard (`crash-test/go-world.ts` over `modules/crash-test/go-world.ts` and `go-shop.ts`), and judges from the stand-ins' records and the program's `agent.db`. The script names the program it ran on (`ON THE SHOP'S OWN PROGRAM   Go orders <version> · sha256:…`), and so does the go-live certificate. Without the program nothing runs and the hand check says so; it never falls back to the demo engine, which stays for the public demos only (`src/harness.ts`). A pickup-hold shop (advance "none") runs four situations of its own (`crash-test/hold.ts`: "held for you" only after the owner's yes, one hold for the last unit, collected once, let go once), and a shop with discounts on (E1) three (`crash-test/discounts.ts`). The hand check on Go found that the owner's message about a refunded late payment had no WhatsApp template (it is `owner_order_payment_unused` now).
+**The hand check runs on the shop's own Go program** (24 Nov 2026, owner: "Run the hand check on Go"). Each situation starts `go/bin/orders` (build it with `cd go && go build -o bin/ ./cmd/orders`; on a server, the copy of the programs the shops run, `GEOMETER_GO_PROGRAMS`) on the shop's own settings, in fakes mode on the test clock, in front of this template's stand-ins and the stub Guard (`crash-test/go-world.ts` over `modules/crash-test/go-world.ts` and `go-shop.ts`), and judges from the stand-ins' records and the program's `agent.db`. The script names the program it ran on (`ON THE SHOP'S OWN PROGRAM   Go orders <version> · sha256:…`), and so does the go-live certificate. Without the program nothing runs and the hand check says so; it never falls back to the demo engine, which stays for the public demos only (`src/harness.ts`). A pickup-hold shop (advance "none") runs four situations of its own (`crash-test/hold.ts`: "held for you" only after the owner's approval, one hold for the last unit, collected once, let go once), and a shop with discounts on (E1) three (`crash-test/discounts.ts`). The hand check on Go found that the owner's message about a refunded late payment had no WhatsApp template (it is `owner_order_payment_unused` now).
 
 ## What the customer sees
 
@@ -46,7 +46,7 @@ A variant for a hardware, electrical or spares shop (the shop starter's job 3): 
 - **The owner, not the model, decides the item.** A regular sends a photo or a model number: the owner gets a card and answers `pick o-3 <the item as listed>` (or `deny o-3`);
   the listed item's price is the price, and the customer hears "the shop has it in stock at ₹...". A customer who names a listed item ("1 MCB 16A today evening") waits for the
   shop's `approve o-3`.
-- **Held until the agreed pickup time**: the end of the pickup slot the customer chose. "Held for you" is said only after the shop said yes and the unit is reserved; the words
+- **Held until the agreed pickup time**: the end of the pickup slot the customer chose. "Held for you" is said only after the shop approved and the unit is reserved; the words
   keep "we usually carry it", "in stock" and "held for you" apart.
 - **Two people asking for the last unit get at most one active hold** (counted across days, and against the shop's stock count); a retry keeps the hold it has.
 - **Staff mark it collected** (`collected o-3` on WhatsApp, or the button on the owner's page): the hold stands and the shared stock count goes down once. The end of the pickup
@@ -79,14 +79,14 @@ many are left that day), pickup or delivery and a slot, give a name and a number
 The order runs through the agent's own `proceed` (the cut-off, the stock, the day's count, the big-order line, then the hold and the advance) in its own conversation, with
 two unpaid orders per typed number and six unpaid page orders per shop at most; the record says `channel_order` with `refs.channel` (`web` or `mcp`). Each order has its own
 page (`/s/<shop>/order/<handle>`): where it stands, how to pay, "I have paid", cancel, the shop's messages. The same five operations are a JSON API (`/s/<shop>/api/v1`) and an
-MCP endpoint for AI assistants (`/s/<shop>/mcp`); none can mark a payment received or approve a refund. The owner answers what waits (an advance to mark, a big order, a late
+MCP endpoint for AI assistants (`/s/<shop>/mcp`); none can mark a payment received or approve a refund. The owner answers what needs them (an advance to mark, a big order, a late
 refund, a refund owed) on their private page, and "what needs me" lists the same things. How it works: [modules/Explanation.md](../../../modules/Explanation.md), "Orders
 and Fees on the page". Tests: `test/channels.test.ts`.
 
 ## The shop's assistant (item 11e)
 
 With an `"assistant": {}` block in the settings, the owner can also write in their own words, in four languages, and the assistant answers in text: "open orders", "what needs me" (an advance to mark, a refund owed, a big order or a late refund comes as a card), "message o-5 Your cake is ready".
-Anything that moves money, and a message to a customer, comes back as a card with the exact change, done only by a tap; a card's yes on something waiting is the owner's
+Anything that moves money, and a message to a customer, comes back as a card with the exact change, done only by a tap; approving a card for something that needs approval is the owner's
 own fixed reply (`approve`/`deny`), which keeps working as before. Cancelling or refunding from the chat is not in the first release. A short morning line goes to the owner
 from 08:00. How it works: [modules/Explanation.md](../../../modules/Explanation.md#the-shops-assistant-item-11e-decision-43-12-nov-2026).
 
@@ -124,7 +124,7 @@ A shop is a JSON file ([annapurna-tiffins.example.json](settings/annapurna-tiffi
 | `cancellation.windowHours` | Cancel at least this long before the slot and the advance goes back |
 | `refund.limitInr` | The refund the agent may ask for alone; above it Guard holds it for the owner (Guard's threshold is made from the same number) |
 | `payment` | `{"module": "upi", "upi": {"id", "payee"}}` (the default) or `{"module": "razorpay"}` |
-| `owner` | WhatsApp number, language, `approveOverInr` (an order above it waits for the owner; 0 is never) |
+| `owner` | WhatsApp number, language, `approveOverInr` (an order above it needs the owner's approval; 0 is never) |
 | `discounts` | Optional (E1, the discount authority, 24 Nov 2026): `{"capPercent": 10, "capInr": 100, "floors": {"veg-thali": 100}}`. The price a customer names is for one of the order's first item; the discount is on that line (quantity included), never below the item's floor; the agent agrees alone within the cap (the percentage of the line rounded down to a whole rupee, or the rupees, the lower wins); above it the owner gets a card with the item, quantity, prices and total and answers `approve o-3 K7M2QX` (the order AND the card's code); a changed order is decided again with a new card. The order's total, its advance and its payment link follow the agreed total. **Left out: every price below the menu is refused, as before.** The caps are limits the owner can tighten from the assistant and loosen only behind the passkey page |
 | `batchSheet` | Optional evening production sheet digest: `{"sendAtHour": 20}` (whole hour `0`–`23` in the shop's timezone; optional `"enabled": true|false`). Sends tomorrow's production sheet once per date when there is at least one order, surviving restarts. Manual owner commands (`tomorrow`, `kal`, `batch`, `today`, `aaj`, `batch YYYY-MM-DD`) work even when left out |
 
@@ -150,7 +150,7 @@ Hindi, English, Malayalam and Kannada, and the Hindi, Malayalam and Kannada peop
 | Path | What |
 | --- | --- |
 | `src/agent.ts`, `src/order.ts` | The agent (one event in, done, back) and the order as a state machine with the stock worked out from the orders |
-| `src/channel.ts` | Item 11h: what the shop's page, the API, MCP and the owner's page read (the menu and days, an order by its handle, what waits for the owner) |
+| `src/channel.ts` | Item 11h: what the shop's page, the API, MCP and the owner's page read (the menu and days, an order by its handle, what needs the owner's approval) |
 | `src/limits.ts`, `src/guard-limits.ts`, `src/settings.ts` | The pure limits, the Guard spec numbers, the settings and their checks |
 | `src/language/` | The messages in four languages, the buttons and lists, the Meta template list, the outgoing check's facts |
 | `src/adapters/` | The rule parser (items, quantities, day, slot, way), the intents, the reading steps |

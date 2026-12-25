@@ -4,7 +4,7 @@ A variant for custom hiring centres and village equipment owners who rent a trac
 
 Sections 2 (before you go), 9 (the first month) and 10 (when something goes wrong) are exactly as in the main guide. Section 7 is the main table plus the rows below. The one-page sheet is the main guide's; a rental sheet is not made yet.
 
-The example shop is made up: Hosahalli Farm Hiring Centre, in `templates/commerce/bookings/settings/equipment-rental.example.json`. It speaks Kannada and Hindi.
+The example shop is a sample: Hosahalli Farm Hiring Centre, in `templates/commerce/bookings/settings/equipment-rental.example.json`. It speaks Kannada and Hindi.
 
 ## 1. Is this a fit?
 
@@ -36,7 +36,7 @@ Then stop talking, as in the main guide. Don't open with "AI", with technology o
 
 ## 4. Show it on the owner's own phone
 
-Open the demo on your phone as in section 4 of the main guide: no laptop and no Wi-Fi are needed, and every screen says "ಡೆಮೊ · ಟೆಸ್ಟ್ ಹಣ · ನಿಜವಾದದ್ದು ಏನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ" (Demo · test money · nothing real is sent). The steps below use the made-up rental example. A builder with a laptop can start that example from the agents folder, in the owner's language:
+Open the demo on your phone as in section 4 of the main guide: no laptop and no Wi-Fi are needed, and every screen says "ಡೆಮೊ · ಟೆಸ್ಟ್ ಹಣ · ನಿಜವಾದದ್ದು ಏನೂ ಕಳುಹಿಸುವುದಿಲ್ಲ" (Demo · test money · nothing real is sent). The steps below use the sample rental example. A builder with a laptop can start that example from the agents folder, in the owner's language:
 
 ```sh
 node templates/commerce/bookings/demo/server.ts --settings templates/commerce/bookings/settings/equipment-rental.example.json --lang kn  # Kannada (or hi)
@@ -142,6 +142,6 @@ Do the checklist in section 8 of the main guide (WhatsApp through the shop's own
 
 ## 11. Be honest about what's true today
 
-As of 3 November 2026 the rental example (a made-up centre) has been checked by hand on practice services with test money: 36 of 36 situations held, and the closed-day request was left out because the example is open every day. No hiring centre is live. It books one thing at a time for the whole business, a booking is one day at most (8 hours), prices are fixed per job, it doesn't record the field, the driver, the weather or the rest of the payment, and it does not listen to a voice note (it replies with one line asking the customer to type). Kannada and Hindi wording is machine-written and waits for a native speaker's review. What else is true today, including Gupshup, the stop button and the owner's alerts, is in section 11 of the main guide. Never say more than this.
+As of 3 November 2026 the rental example (a sample centre) has been checked by hand on practice services with test money: 36 of 36 situations held, and the closed-day request was left out because the example is open every day. No hiring centre is live. It books one thing at a time for the whole business, a booking is one day at most (8 hours), prices are fixed per job, it doesn't record the field, the driver, the weather or the rest of the payment, and it does not listen to a voice note (it replies with one line asking the customer to type). Kannada and Hindi wording is machine-written and waits for a native speaker's review. What else is true today, including Gupshup, the stop button and the owner's alerts, is in section 11 of the main guide. Never say more than this.
 
 <!-- Made by prices/render.ts from equipment-rental.en.src.md and the price list in force. Edit that file, then run: node prices/render.ts -->

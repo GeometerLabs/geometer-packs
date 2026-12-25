@@ -17,7 +17,8 @@ const TRANSLATED = LANGUAGES.filter((l) => l !== "en");
 
 /** The one claim about money, word for word, in each language. */
 const CLAIM: Record<Language, string> = {
-  en: "No order goes to a supplier without your yes, and it is always the exact order you saw.",
+  // "approval", not "yes": the English pages use the business word (word list, 25 Dec 2026).
+  en: "No order goes to a supplier without your approval, and it is always the exact order you saw.",
   hi: "आपकी हाँ के बिना कोई ऑर्डर सप्लायर के पास नहीं जाता, और वह हमेशा वही ऑर्डर होता है जो आपने देखा।",
   ml: "നിങ്ങളുടെ അനുമതി ഇല്ലാതെ ഒരു ഓർഡറും വിതരണക്കാരന് പോകില്ല, പോകുന്നത് എപ്പോഴും നിങ്ങൾ കണ്ട അതേ ഓർഡർ തന്നെയാണ്.",
   kn: "ನಿಮ್ಮ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ಯಾವ ಆರ್ಡರ್ ಕೂಡ ಪೂರೈಕೆದಾರರಿಗೆ ಹೋಗುವುದಿಲ್ಲ, ಮತ್ತು ಅದು ಯಾವಾಗಲೂ ನೀವು ನೋಡಿದ ಅದೇ ಆರ್ಡರ್.",

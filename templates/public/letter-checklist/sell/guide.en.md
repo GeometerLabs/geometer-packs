@@ -95,7 +95,7 @@ Setup is only the first step; keeping the local checklists verified each quarter
 | "Government certified" or "official government portal" | This is an independent preparation helper, not a government portal | "Uses checklists linked to official public notices with the date last verified." |
 | "100% safe / tamper-proof" | Overstates technical claims | "Document photos are wiped from disk and SQLite immediately after checking, and you can verify `stored_photos_count: 0`." |
 | "It submits your form automatically" | Auto-submission is hard-blocked in code and Guard | "It drafts and prints your letter; you sign and submit it at the office or portal." |
-| "You will earn ₹X per month" | Never make earnings promises | "Operators charge their normal local print or assistance fee." |
+| "You will earn ₹X per month" | Never promise money | "Operators charge their normal local print or assistance fee." |
 
 ---
 

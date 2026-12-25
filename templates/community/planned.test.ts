@@ -79,10 +79,11 @@ test("planned: no banned word in any spec, and none of the phrases the say/don't
   }
 });
 
-test("planned: the numbers in the example statements are made up and say so, and no spec says what anyone will make", () => {
+test("planned: the numbers in the example statements are samples and say so, and no spec says what anyone will make", () => {
   for (const name of specs) {
     const text = spec(name);
-    assert.ok(/made-up numbers|made up/i.test(text) || name === "meeting-follow-through", `${name}: example statements say they are made up`);
+    // The word is "sample" (word list, 25 Dec 2026); "made up" still counts.
+    assert.ok(/sample numbers|made-up numbers|made up/i.test(text) || name === "meeting-follow-through", `${name}: example statements say they are samples`);
     assert.ok(!/\b(you|they|members?|partners?|builders?) (will|can) (make|get paid|receive) ₹/i.test(text), `${name}: no earnings claim`);
     assert.ok(/Code [0-9A-Z]{6} /.test(text), `${name}: the example statement carries a verify code`);
   }

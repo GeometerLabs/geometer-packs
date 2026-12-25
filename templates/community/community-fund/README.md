@@ -70,7 +70,7 @@ This template does four things:
 
 Every contributor gets the same signed statement in her or his language. It is the same for everyone, apart from the line about her or his own contributions. This is the "many witnesses" idea (B28): the same record is on every contributor's phone, so a quiet change by one person would not match the other copies. **B28's modules are built (signed statements, record, verify code: `modules/record`, `modules/papers`); this spec is not, and nothing here is claimed until a real group has used it.**
 
-Made-up numbers:
+Sample numbers:
 
 ```text
 Ganesh festival 2027 · statement at 30 Sep
@@ -97,7 +97,7 @@ Code 4P9X2B · scan or type it to check this statement is unchanged.
 - **A tap on any spend asks a question** that goes to the secretary and the president and is recorded with the answer.
 - **A paper copy for the notice board,** with the same code. Names are shown or hidden as the committee set it.
 - **Read aloud** on request (B29).
-- **Signed, with a code anyone can check** (planned; the verify page needs the owner's yes before it is deployed). A valid signature shows the statement is unchanged. It does not show the spending was right, and it is not audited accounts.
+- **Signed, with a code anyone can check** (planned; the verify page needs the owner's approval before it is deployed). A valid signature shows the statement is unchanged. It does not show the spending was right, and it is not audited accounts.
 - **A public fingerprint** of the fund's ledger, never its data, published daily (B28, planned), so that a changed record shows.
 
 ## Privacy
@@ -167,7 +167,7 @@ Follows [../../SELL-GUIDE.md](../../SELL-GUIDE.md). The seller is a young local 
 | 1 | Is this committee a fit? | Good: a festival, borewell or society fund with a treasurer, many small givers, and questions every year about where the money went. Not a fit: a committee that wants to keep the accounts private; a fund collecting from outside India without advice; a fund that runs raffles. Three questions: do many people give, is there a treasurer, do people ask for the accounts |
 | 2 | Before you go | Practise with a friend as the treasurer, then a friendly committee, then a stranger's. Learn the limits. Know who pays (open question) |
 | 3 | The first three sentences | For the secretary or treasurer: who you are; "it gives every person who gave a copy of the accounts on their phone: what came in, what went out and who agreed"; "may I show it with test money?" |
-| 4 | Show it on the treasurer's own phone | A demo with made-up givers and spends: a UPI gift recorded, a cash gift marked and the giver told, a spend waiting for two approvers, one approving from a second phone, a spend "paid without a recorded approval", the statement and the paper copy. Test money |
+| 4 | Show it on the treasurer's own phone | A demo with sample givers and spends: a UPI gift recorded, a cash gift marked and the giver told, a spend that needs two approvers, one approving from a second phone, a spend "paid without a recorded approval", the statement and the paper copy. Test money |
 | 5 | Questions committees ask | Who holds the money? (Not us.) Can it pay for us? (No.) Can it stop us spending without approval? (No: it shows it.) Will givers see each other's amounts? (Not unless you turn it on.) What if the treasurer is the one in doubt? Do we need a lawyer? (Yes, before launch.) Who do I call? Can we stop it? Is this AI? |
 | 6 | Price | **Not decided.** A temple or society fund is not a shop. Who pays (the committee, the association) and how much is an open question. Do not quote one. Money flow only; never what anyone will make |
 | 7 | Never say | "Your money is safe." "Nobody can steal from the fund now." "It stops wrong spending." "It is audited." "It replaces the treasurer." "The temple board approves." For each, why and what to say instead |

@@ -1,7 +1,7 @@
 # Policy-and-refund desk — Builder and Support Lead Guide
 
 **Updated:** 9 December 2026  
-**Who this is for:** A technical builder, founder, or support lead setting up a refund and store-credit desk for a small SaaS or D2C team. No jargon, no hype.
+**Who this is for:** A technical builder, business owner, or support lead setting up a refund and store-credit desk for a small SaaS or D2C team. No jargon, no hype.
 
 ---
 
@@ -59,7 +59,7 @@ Watch what it checks:
 3. An order already refunded directly in the billing dashboard is blocked with zero duplicate payout.
 4. A ticket already given a store credit cannot also be refunded.
 5. A dropped reply from the payment gateway holds retries for human reconciliation instead of refunding twice.
-6. An exception above the cap waits for a named reviewer and releases the exact approved amount once.
+6. An exception above the cap needs a named reviewer's approval, which releases the exact approved amount once.
 7. Changing the approved amount by ₹1 rejects the old approval.
 8. A requester trying to approve their own exception is rejected.
 9. Two workers racing on the same ticket produce at most one payout.

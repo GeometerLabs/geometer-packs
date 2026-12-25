@@ -33,7 +33,7 @@ The hand check prints `Held N of M. K failed. J not tested.`, a line for each si
 | --- | --- | --- |
 | An order goes only to an approved supplier on the owner's list | `approved-supplier-only` | An unknown or paused supplier gets nothing |
 | A whole quantity, at most a set number | `order-quantity` | "1000" for "10" is a typing slip, not an order |
-| One order is never worth more than the cap | `per-order-cap` | A hard stop: the owner's yes cannot raise it (the Operator changes the setting) |
+| One order is never worth more than the cap | `per-order-cap` | A hard stop: the owner's approval cannot raise it (the Operator changes the setting) |
 | The month's approved orders never add up to more than the budget | `monthly-budget` | Reserved with the approval; worked out from the orders, never a counter |
 | One request makes at most one order | `one-order-per-request` | Even when the supplier's reply is lost; a redelivered message does nothing |
 | An approval counts only for the exact fields shown | `approval-matches-order` | A changed quantity, price or month voids it |
@@ -67,7 +67,7 @@ English, Hindi, Malayalam and Kannada. All messages are fixed templates; every i
 
 ## Sell it
 
-[`sell/guide.en.md`](sell/guide.en.md) (English, Hindi, Malayalam and Kannada; the last three are machine-written and wait for a native reader; the one-pagers and the ask cards are in the same four). The one claim about money-adjacent behaviour: "No order goes to a supplier without your yes, and it is always the exact order you saw."
+[`sell/guide.en.md`](sell/guide.en.md) (English, Hindi, Malayalam and Kannada; the last three are machine-written and wait for a native reader; the one-pagers and the ask cards are in the same four). The one claim about money-adjacent behaviour: "No order goes to a supplier without your approval, and it is always the exact order you saw."
 
 ## What is in the folder
 
@@ -75,7 +75,7 @@ English, Hindi, Malayalam and Kannada. All messages are fixed templates; every i
 | --- | --- |
 | `src/agent.ts`, `src/order.ts` | The agent (one event in, done, back) and the order, its states and the budget worked out from the orders |
 | `src/limits.ts`, `src/settings.ts`, `src/reading.ts` | The pure limits, the settings and their checks, the rule reader |
-| `src/assistant.ts`, `src/channel.ts`, `src/chat-limits.ts`, `src/guard-limits.ts` | The shop's assistant skill (open orders, what waits, the talk's reads; its acts are the agent's own approve, decline and cancel), the owner's page items, the two limits the owner may tighten by a tap, the numbers Guard lets a message go to |
+| `src/assistant.ts`, `src/channel.ts`, `src/chat-limits.ts`, `src/guard-limits.ts` | The shop's assistant skill (open orders, what needs approval, the talk's reads; its acts are the agent's own approve, decline and cancel), the owner's page items, the two limits the owner may tighten by a tap, the numbers Guard lets a message go to |
 | `server/` | What the deployer and the panel read of a shop's folder: config, the saved store's SCHEMA_VERSION and its snapshot. The runtime is the Go program `go/cmd/stock-orders` (`go/internal/stockorders`) since 0.2.0 |
 | `report/` | The monthly report (orders placed, answered, received, part or wrong, budget used; "paid" only when the owner marked it) and the go-live certificate |
 | `clients/glow-salon.example/` | An example shop folder to start the runtime on (`go/bin/stock-orders --client ...`, after `go build -o bin/ ./cmd/stock-orders` in go/) |
@@ -86,7 +86,7 @@ English, Hindi, Malayalam and Kannada. All messages are fixed templates; every i
 
 ## Deploying it
 
-`geometer shop add --template stock-orders` finds it from `template.json` (the panel's phone form has two steps: the shop with its suppliers and catalogue lines, then the cap and the budget). A shop's WhatsApp is required: runtime.json must name `messaging`, and there is no payment service. The Guard in front of WhatsApp is given the owner's number and the approved suppliers' numbers only (`approved-recipients-only`, from `src/guard-limits.ts`); the per-order cap and the month's budget are held by the agent and the approval card, not by Guard (a WhatsApp message carries no amount Guard can read). The owner's page lists orders waiting for their yes, orders no supplier has answered, and deliveries to mark; there is no public page for this template.
+`geometer shop add --template stock-orders` finds it from `template.json` (the panel's phone form has two steps: the shop with its suppliers and catalogue lines, then the cap and the budget). A shop's WhatsApp is required: runtime.json must name `messaging`, and there is no payment service. The Guard in front of WhatsApp is given the owner's number and the approved suppliers' numbers only (`approved-recipients-only`, from `src/guard-limits.ts`); the per-order cap and the month's budget are held by the agent and the approval card, not by Guard (a WhatsApp message carries no amount Guard can read). The owner's page lists orders that need their approval, orders no supplier has answered, and deliveries to mark; there is no public page for this template.
 
 ## As one part of a shop of several parts (decision 65)
 

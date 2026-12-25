@@ -25,7 +25,7 @@ practise with a friend → a friendly centre → a stranger's centre → letter 
 | Tuition and coaching centres | A centre that collects only cash or only bank transfer: Fees does not see those payments. UPI works: the owner marks each fee paid |
 | Music, dance, drawing and sports classes | A centre that charges annual or per-term fees only |
 | Hobby schools | A centre with no WhatsApp number |
-| Small private schools with monthly fees collected from parents by a payment link | An owner who wants a bot that grants discounts: the agent will not grant what the owner has not allowed |
+| Small private schools with monthly fees collected from parents by a payment link | An owner who wants an AI that grants discounts: the agent will not grant what the owner has not allowed |
 
 Salons, studios and shops that take bookings: use the Bookings guide.
 
@@ -103,7 +103,7 @@ This is the hosted demo shop. At the shop, open it on the owner's phone, or send
 
 The page also has a language choice at the top. All the demos are listed at `https://streetlist.in/demo`. It runs on test money, and nothing real is sent to anyone. It starts fresh each time it is opened, so nothing the owner types stays.
 
-**Before you go in.** Read the five steps below, out loud, twice: once in English and once in the owner's language, until you can tell them without reading. At the centre, tell them as a story, with your phone in your hand. You can also show the made-up example shop pages at `https://streetlist.in/examples/`: they are pictures of what a page looks like, not the demo, and their buttons do nothing. Each step is what the parent, the agent and the owner really wrote in a run on stand-in services; none of it was typed in advance.
+**Before you go in.** Read the five steps below, out loud, twice: once in English and once in the owner's language, until you can tell them without reading. At the centre, tell them as a story, with your phone in your hand. You can also show the sample shop pages at `https://streetlist.in/examples/`: they are pictures of what a page looks like, not the demo, and their buttons do nothing. Each step is what the parent, the agent and the owner really wrote in a run on stand-in services; none of it was typed in advance.
 
 **Say first:** "This is a practice run. It uses test money. Nothing real is sent to anyone." The run says the same on its first line: "Stand-in services and test money: nothing real is sent."
 
@@ -166,7 +166,7 @@ Answer in your own words, but keep to what is true. Where the answer is "it depe
 
 ### "What if it makes a mistake?"
 
-> "It can make mistakes. That is why it works inside your limits, and why every month you see what it did, including its mistakes. If it gets something wrong, call me. We look at the record together and fix it."
+> "It can make mistakes. That is why it works inside your limits, and why every month you see what it did, including its mistakes. If it gets something wrong, call me. We review the record together and fix it."
 
 Never say it won't make mistakes.
 
@@ -203,7 +203,7 @@ Section 6 has the numbers.
 
 > "Your own WhatsApp keeps working as always, and you can message parents yourself. The helper just stops until it is fixed. If the AI that reads parents' messages is down, it answers with buttons instead, every limit still holds, and you are told. In the first week I check it myself every day, and you can call me any time."
 
-The owner's own app can send an alert to their phone when something needs them, once they turn alerts on when they first sign in. That has not been tried on a real phone yet (section 11). You do not get alerts yourself yet, so look at the record, as in the first week (section 9).
+The owner's own app can send an alert to their phone when something needs them, once they turn alerts on when they first sign in. That has not been tried on a real phone yet (section 11). You do not get alerts yourself yet, so review the record, as in the first week (section 9).
 
 ### "Can I switch it off?"
 
@@ -276,7 +276,7 @@ Three payments, three different people. Keep them apart. The amounts are from Ge
 
 The monthly amount is the price of your care: the first-month check-in, the tuning, the fixes and the report. Setup is paid once; looking after it is what the centre keeps paying for.
 
-1. **Geometer's fee: {{plan.business.fee}} per live centre per month.** Fees is in the Business plan, with {{plan.business.allowance}} messages a month included. Extra messages are {{overage.extra}} for each 1,000, paid from your prepaid balance, and never charged without your yes. The payment fee when you top up the balance is passed on at cost. WhatsApp's own message fees are the centre's, not yours: see the WhatsApp point below. A builder who runs it on their own server, with their own AI key and WhatsApp account, pays {{licence.builder.fee}} a month for each live client business instead. The first {{innovator.places}} builders and Operators with a shop live get the Innovator badge: a badge, not a discount. A centre counts for a month when it was live on 15 or more days. You pay nothing to join: no joining fee, no kit, no paid training. The fee starts when a centre goes live.
+1. **Geometer's fee: {{plan.business.fee}} per live centre per month.** Fees is in the Business plan, with {{plan.business.allowance}} messages a month included. Extra messages are {{overage.extra}} for each 1,000, paid from your prepaid balance, and never charged without your approval. The payment fee when you top up the balance is passed on at cost. WhatsApp's own message fees are the centre's, not yours: see the WhatsApp point below. A builder who runs it on their own server, with their own AI key and WhatsApp account, pays {{licence.builder.fee}} a month for each live client business instead. The first {{innovator.places}} builders and Operators with a shop live get the Innovator badge: a badge, not a discount. A centre counts for a month when it was live on 15 or more days. You pay nothing to join: no joining fee, no kit, no paid training. The fee starts when a centre goes live.
 2. **Pilot: Geometer's plan fee is free for every pilot shop until 31 March 2027.** If you join before 31 January 2027, Geometer does not charge its plan fee for your pilot shops until 31 March 2027, for up to 3 shops per Operator and 50 shops in all. After 31 March 2027, the list price above applies. This does not change your price to the shop: you still set it, and you keep it. The pilot has a limit of 50 free shops, so if you are unsure whether a shop still counts, write to hello@geometer.dev before you promise it. (Decided 14 November 2026: all free until 31 March 2027; this is not in the price list yet.)
 3. **The centre's price: a starting point; you decide.** The table gives the range. The setup is {{guide.business.setup-min}} to {{guide.business.setup-max}}, and you keep all of it. What you keep each month is your service price minus Geometer's plan (and nothing at all of the plan while the pilot is free, until 31 March 2027).
 4. **Write the price down** in the shop terms (section 8). The terms say: no surprise charges, the centre can cancel with one message, no automatic debit unless the owner clearly agreed.
@@ -361,7 +361,7 @@ When a centre is live:
 
 1. **Week 1: check in.**
    - Be there, or on the phone, when the first reminders go out.
-   - For 7 days, look at the record every day. You are the alert for now.
+   - For 7 days, review the record every day. You are the alert for now.
    - At the end of the week, ask: "Did it say anything to a parent that you would not have said?" A limit gets wider only when the owner says so, and it is written down.
    - With UPI, a parent's screenshot is not proof. The helper tells them the owner will confirm; the owner taps "Received" after seeing the money in their own UPI app.
    - Check that refunds owed are being sent: the owner sends each one from their own UPI app and marks it done.
@@ -373,7 +373,7 @@ When a centre is live:
 
 1. **Stop the agent first.** In the panel, open the centre and press "Stop this shop", then "Yes, stop it". Nothing more goes out once the server has stopped it, which can take a minute, and only the server can say it has stopped. Try it once on a practice centre before your first visit. The owner can also disconnect it from their phone (section 5).
 2. **Call the owner before they find out.** "Something went wrong with [what]. I have stopped the helper. Here is what happened and what I am doing. Your own WhatsApp works as normal."
-3. **Look at the record.** Find the action, what was confirmed, and which limit said what. The monthly report is made from this record.
+3. **Review the record.** Find the action, what was confirmed, and which limit said what. The monthly report is made from this record.
 4. **Fix it, check it again, then switch it on.** If a parent was charged wrongly, sit with the owner while they refund it from their own Razorpay account. If a parent got a reminder they should not have, the owner says sorry to them first. With UPI, the owner sends the refund from their own UPI app, and the helper tells the parent "sent" only after the owner marks it done.
 5. **Put it in the report.** It goes in the month's mistakes, and you tell Geometer's team the same day: write to hello@geometer.dev (10:00 to 19:00, answered the same day).
 

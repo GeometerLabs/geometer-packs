@@ -355,7 +355,7 @@ test("sell guide: the example shop's numbers in section 8 are the ones in annapu
     `At most ${raw.orders.maxPerDay} orders a day and ${raw.orders.maxItemsPerOrder} items in one order.`,
     `Up to ${raw.cancellation.windowHours} hours before the slot. Later, you decide.`,
     `${inr(raw.refund.limitInr)}. A refund is never more than the advance paid.`,
-    `${inr(raw.owner.approveOverInr)}. Above that, the order waits for you before any payment is asked.`,
+    `${inr(raw.owner.approveOverInr)}. Above that, the order needs your approval before any payment is asked.`,
   ]) assert.ok(en.includes(words), `English table: ${words}`);
 
   // every language has all of them as numbers

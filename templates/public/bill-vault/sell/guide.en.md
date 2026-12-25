@@ -20,7 +20,7 @@
 ## 2. Before you go
 
 - Build the Go binary locally (`cd agents/go && go build -o bin/vault ./cmd/vault`) and run `node agents/templates/public/bill-vault/scripts/hand-check.ts`. Confirm it prints `Held 7 of 7. 0 failed.`
-- Practise all four core moments on sample data: photo extraction waiting for Confirm, 15-day/3-day expiry reminder, electricity spike alert (>40%), and warranty claim draft marked `DRAFT ONLY`.
+- Practise all four core moments on sample data: photo extraction that needs Confirm, 15-day/3-day expiry reminder, electricity spike alert (>40%), and warranty claim draft marked `DRAFT ONLY`.
 - **Your part as Operator / Coordinator:** Setup is only step one. Keep the WhatsApp connector healthy, review error logs weekly, and respond quickly if a user asks to export or delete their data.
 
 ## 3. The first three sentences
@@ -44,7 +44,7 @@ Walk through the 7 printed situations: show that nothing enters the vault before
 
 ## 5. Questions people ask
 
-- **"What if it misreads a date or rupee amount from my photo?"** — "It never saves automatically. It shows you the item, amount, and dates first and waits for your Confirm or Edit tap."
+- **"What if it misreads a date or rupee amount from my photo?"** — "It never saves automatically. It shows you the item, amount, and dates first and needs your Confirm or Edit tap."
 - **"Who sees my bills?"** — "Each WhatsApp number has its own isolated records inside the vault database. Another user cannot read, search, or edit your bills."
 - **"Meta gives AI for free, so why use this?"** — "Chatbots forget dates, can guess warranty rules, and don't keep a private SQLite record you can export or wipe in one command. Here the date checks, spike arithmetic, and reminder limits run in Go code outside the AI."
 - **"Will it message the shop or service centre by itself?"** — "No. Claim drafts are always marked `DRAFT ONLY — NOT SENT`. The code refuses any external seller recipient."
@@ -58,7 +58,7 @@ Walk through the 7 printed situations: show that nothing enters the vault before
 
 - **Template software:** Open in this repository for community, NGO, and builder self-hosting.
 - **Pass-through costs paid directly by the host/operator:** Small Linux server (or existing community machine), WhatsApp Business API (Gupshup/Meta) wallet charges for outbound reminder templates, and optional capped vision-extraction API calls.
-- **No earnings or savings claims:** Do not promise how much money a family will save on bills or claims.
+- **No money or savings claims:** Do not promise how much money a family will save on bills or claims.
 
 ## 7. Never say
 
