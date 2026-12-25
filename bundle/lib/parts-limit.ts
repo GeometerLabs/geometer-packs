@@ -1,7 +1,8 @@
-// How many template parts a shop's plan allows (decision 65, owner 24 Nov 2026: "one shop can run several template parts, thats what the higher tier price slab is for"). Which
-// slab allows how many parts is NOT decided (docs product/economics-and-pricing.md is the place): this builds no number in. The limit is ONE setting, read where every other
-// plan number is read, the price list in force: the rate `plan.<plan>.parts` (a `count`). A list with no such rate, a shop with no plan at fleet (a builder's own server), or a
-// plan that is not one: no limit. The deploy (lib/server.ts readShop) and the panel's "add a part" both ask `partsProblem`, the one rule.
+// How many template parts a shop's plan allows (decision 65, owner 24 Nov 2026: "one shop can run several template parts, thats what the higher tier price slab is for").
+// This file builds no number in. The limit is ONE setting, read where every other plan number is read, the price list in force: the rate `plan.<plan>.parts` (a `count`).
+// The list in force says Basic 1 (13 Dec 2026) and no rate for Business (owner, 25 Dec 2026: no hard limit) or Operations. A list with no such rate, a shop with no plan
+// at fleet (a builder's own server), or a plan that is not one: no limit. The deploy (lib/server.ts readShop) and the panel's "add a part" both ask `partsProblem`, the
+// one rule.
 
 /** The part of a price list this needs (bundle/panel/cost.ts PriceList satisfies it). */
 export interface PartsRates { rates: Record<string, { count?: number } | undefined> }

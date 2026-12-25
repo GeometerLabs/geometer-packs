@@ -29,6 +29,7 @@ const PINNED: Record<string, string> = {
   "2026-11-20.json": "a6c76afdac03fa606f2216899fda373cc4ff9df67127debca9cdaee65c123453", // 20 Nov: PROPOSED (decision 62, higher chat caps): per-guest 40 a day, shop caps 120 per 1,000 messages, budgets INR 30/90/300, ai.cap INR 30, listings-only 60; waits for the owner's yes with the fleet and bundle deploys (superseded by the list of 21 Nov, which is the same numbers in force)
   "2026-11-21.json": "e3c63346d64bb0007da8818d711c337d23ed8161ef59137b403e409c195d09e9", // 21 Nov: the 20 Nov proposal, approved by the owner (20 Nov) and in force: per-guest 40 a day, shop caps 120 per 1,000 messages, budgets INR 30/90/300, ai.cap INR 30, listings-only 60
   "2026-12-13.json": "20c93bfd2690c51ef6d7f2595922d273cc79fab8b5ba553ab83048bfa4cb58ee", // 13 Dec: composable Shop Desk pricing (Basic INR 199 / 1 module, Business INR 399 / 3 modules, Operations INR 999 / unlimited, builder licence INR 299)
+  "2026-12-25.json": "275ab3c29e61f454644087fb8dce758b879361347c2bbbdab0d3ee43ab8eef6e", // 25 Dec: no limit on the modules of a Business shop (plan.business.parts taken out); no price moves
 };
 
 test("the panel reads the newest dated list that is not a proposal, and the bytes of every list are pinned: a changed price is a new file", () => {

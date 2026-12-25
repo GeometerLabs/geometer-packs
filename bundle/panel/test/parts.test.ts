@@ -1,5 +1,5 @@
 // The panel's shop parts (decision 65, panel/parts.ts and views-parts.ts): a live single-template shop takes a second part (it becomes a parts shop, its old template first and
-// carried), a parts shop takes a third, the plan's parts limit refuses one too many, a part is taken out only when nothing of it is open (and never the carried or the last
+// carried), a parts shop takes a third, the plan's parts limit refuses one too many (and a plan without the rate, such as Business, has none), a part is taken out only when nothing of it is open (and never the carried or the last
 // one), and the page is in four languages. The deploy's own rule (lib/server.ts readShop) is the same function (lib/parts-limit.ts), tested here on a price list's rate.
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -7,6 +7,7 @@ import { readFileSync } from "node:fs";
 import { addPart, addable, exampleBlock, openCasesOf, partBlockFromForm, partsOf, partVariantsOf, removePart } from "../parts.ts";
 import { partsLinkWord, partsPage } from "../views-parts.ts";
 import { partsLimitFor, partsProblem } from "../../lib/parts-limit.ts";
+import { latestPriceList } from "../cost.ts";
 import { validateSettings } from "../../../templates/commerce/parts/src/settings.ts";
 import { LANGUAGES } from "../../../modules/language/languages.ts";
 
@@ -42,6 +43,13 @@ test("a live credit-book shop takes the pickup hold: it becomes a parts shop, th
   assert.deepEqual(addable(third.settings, third.lock), []);
 });
 
+test("the list in force: Basic allows one part, Business and Operations have no limit (owner, 25 Dec 2026)", () => {
+  const list = latestPriceList();
+  assert.equal(partsLimitFor("basic", list), 1);
+  assert.equal(partsLimitFor("business", list), undefined);
+  assert.equal(partsLimitFor("operations", list), undefined);
+});
+
 test("refused: a part the shop has, a template that cannot be a part, a block that is not one, a part whose settings fail its own check", () => {
   assert.ok(!addPart({ settings: credit, lock: "fees@0.2.0", part: "fees", block: {} }).ok);
   assert.ok(!addPart({ settings: credit, lock: "fees@0.2.0", part: "bookings", block: {} }).ok);
@@ -52,7 +60,7 @@ test("refused: a part the shop has, a template that cannot be a part, a block th
 });
 
 test("the parts limit: one setting in the price list in force, absent is no limit, and one part too many is refused", () => {
-  const list = { rates: { "plan.basic.parts": { count: 1 }, "plan.business.parts": { count: 3 } } };
+  const list = { rates: { "plan.basic.parts": { count: 1 }, "plan.business.parts": { count: 3 } } }; // a sample list: the rule, not today's numbers
   assert.equal(partsLimitFor("basic", list), 1);
   assert.equal(partsLimitFor("operations", list), undefined, "a plan with no such rate has no limit");
   assert.equal(partsLimitFor(null, list), undefined, "a shop with no plan (a builder's own server) has no limit");

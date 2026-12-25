@@ -649,8 +649,6 @@ The service is `bundle/services/speech/` (README there). It was written and test
 What was built is in Explanation.md, "Several template parts in one shop". Left, each with the reason; the ones marked **owner** are product choices taken conservatively
 and listed for the owner to confirm.
 
-- [ ] **The number of parts each slab allows (owner, economics).** The limit is one setting, the rate `plan.<plan>.parts` (a `count`) in the price list in force
-  (lib/parts-limit.ts); no list has it yet, so no shop is limited. Done when economics sets it and a new dated list carries it (never an edit of a list in force).
 - [ ] **A payment gateway in a parts shop (owner).** Refused in the settings check (Go and TypeScript): a shop's one gateway Guard holds one spec of refund limits, and two
   parts' limits in one spec are not designed. UPI (the owner's marks) works in every part. Done when the spec says how two parts' amounts and refund limits share one Guard.
 - [ ] **Stock orders' fixed list of numbers (owner).** A Stock orders shop's WhatsApp Guard lets messages go only to its owner and approved suppliers. In a parts shop with

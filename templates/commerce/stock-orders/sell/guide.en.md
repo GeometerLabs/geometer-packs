@@ -77,7 +77,7 @@ Then show the two things owners remember: if the owner writes "10 hair colour" a
 
 ## 6. Price
 
-Three payments, three different people. Keep them apart. The amounts are from Geometer's price list of 13 December 2026.
+Three payments, three different people. Keep them apart. The amounts are from Geometer's price list of 25 December 2026.
 
 | Who pays | Who gets it | What for | Amount |
 | --- | --- | --- | --- |
