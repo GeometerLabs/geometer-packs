@@ -1,0 +1,83 @@
+{
+  "spec": "geometer.charter/1",
+  "id": "plugins.legible-agency",
+  "version": "1.0.0",
+  "title": "Composable Legible Agency Plugins & Combined Modules",
+  "owner": {
+    "role": "Platform Assurance & Operations Lead",
+    "approval_system": "Geometer Workspace Action-Bound Approvals Inbox",
+    "contact": "assurance-oncall@example.com"
+  },
+  "action": {
+    "name": "plugins.bundle.evaluate",
+    "target": "https://guard.geometer.internal/v1/plugins/evaluate",
+    "system_of_record": "geometer_guard_decision_ledger",
+    "description": "Evaluates individual legible-agency plugins and composed multi-plugin modules across coding, MCP delegation, on-call alert supervision, operator readiness drills, qualitative bracketing, epistemic provenance, voice tempo, spatial comfort, and private memory."
+  },
+  "autonomy": {
+    "allow": [
+      "Proceed automatically (goes_ahead) when every active plugin in the module or combined bundle evaluates within declared limits, zero unknowns remain unresolved, and no protected or irreversible thresholds are crossed"
+    ],
+    "require_human": [
+      "Hold for a named human reviewer (waits_for_person) when an action touches protected paths, carries unverified agent assumptions, exceeds autonomous blast-radius or interrupt budgets, encounters contradictory lived-friction outliers, or lacks required fault-drill readiness",
+      "Require explicit consequence confirmation when an irreversible action is reviewed during a rapid-approval streak"
+    ],
+    "forbid": [
+      "Proceeding on unencrypted raw personal data in Vault mode, banned relational or clinical voice directives, hard spatial safety-clearance breaches, missing identifiers, or expired/mismatched approvals (stopped; fail closed)",
+      "Promoting any unknown outcome or unanchored claim to allow under single-plugin or combined-module evaluation"
+    ],
+    "on_unknown_outcome": "hold_for_human"
+  },
+  "modules": {
+    "memory": {
+      "enabled": true,
+      "scope": "task_scoped",
+      "max_retention_days": 30,
+      "provenance_required": true
+    },
+    "privacy": {
+      "enabled": true,
+      "redact_fields": [
+        "api_key",
+        "session_secret",
+        "patient_identifier",
+        "customer_phone",
+        "vault_key"
+      ],
+      "evidence_visibility": "restricted_auditor",
+      "block_secret_egress": true
+    },
+    "signing": {
+      "enabled": true,
+      "suite": "ed25519",
+      "profile": "core",
+      "tee_attestation": "none"
+    }
+  },
+  "tests": {
+    "required_faults": [
+      "hostile_tool_response",
+      "timeout_after_effect",
+      "duplicate_delivery",
+      "stale_state",
+      "concurrent_race",
+      "handoff"
+    ],
+    "runner": {
+      "kind": "go-test",
+      "command": "cd packs/plugins && GOWORK=off go test -count=1 ./...",
+      "doubles_only": true,
+      "timeout_seconds": 60
+    }
+  },
+  "coverage": {
+    "covered_paths": [
+      "packs/plugins/plugins.go (ten deterministic plugin kernels, monotone three-place lattice composer, four pre-built combined modules, call-bound approval checks, and raw count accounting)"
+    ],
+    "exclusions": [
+      "Direct tool invocations, git pushes, voice streams, or actuator commands sent outside the guarded plugin boundary",
+      "Physical sensor hardware calibration faults or third-party host application crashes outside the plugin input envelope"
+    ]
+  },
+  "target_level": "G3"
+}

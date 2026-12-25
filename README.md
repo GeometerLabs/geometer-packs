@@ -27,6 +27,7 @@ Every pure-Go core kernel in `packs/` is deterministic and offline-testable — 
 | [`packs/payments`](packs/payments/) | `payments.at-most-once-payout` | `G4` | `geometer.charter.json` & `explore/` (`geo/2` DPOR worlds for `refunddesk`, `bookings`, and `orders-jobs` lost-reply & timer races wired directly to `go/`) | `(cd packs/payments/explore && GOWORK=off go test -count=1 ./...)` |
 | [`packs/secops`](packs/secops/) | `secops.alert-triage` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `severity_guard.go` implementing High/Critical human-handoff & disruptive containment gating | `(cd packs/secops && GOWORK=off go test -count=1 ./...)` |
 | [`packs/devfactory`](packs/devfactory/) | `devfactory.release-guard` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `release_guard.go` enforcing bounded PR/test/staging work, hard forbidden blocks, CI/digest checks, protected-path & blast-radius escalation, and call-bound approvals | `(cd packs/devfactory && GOWORK=off go test -count=1 ./...)` |
+| [`packs/plugins`](packs/plugins/) | `plugins.legible-agency` | `G3` | Vendor-neutral `geometer.charter.json` + pure-Go `plugins.go` implementing 10 composable Legible Agency plugins, monotone 3-place lattice composition, and 4 pre-built combined modules (`combo.active-oversight`, `combo.software-factory`, `combo.traceable-truth`, `combo.embodied-service`) | `(cd packs/plugins && GOWORK=off go test -count=1 ./...)` |
 
 ---
 
