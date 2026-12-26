@@ -74,7 +74,7 @@ node --version                                       # v26.x
 
 ```sh
 git clone https://github.com/GeometerLabs/geometer-packs.git ~/geometer/agents && cd ~/geometer/agents
-docker pull ghcr.io/geometerlabs/geo-guard:0.1.0 && docker tag ghcr.io/geometerlabs/geo-guard:0.1.0 geo-guard:0.1.0   # install.sh pulls it by the digest in bundle/release.json
+docker pull ghcr.io/geometerlabs/geo-guard:0.2.3 && docker tag ghcr.io/geometerlabs/geo-guard:0.2.3 geo-guard:0.2.3   # install.sh pulls it by the digest in bundle/release.json
 ```
 
 **4. Make the server folder.** Everything lives in one folder; the bundle's own code is read-only inside the containers.
