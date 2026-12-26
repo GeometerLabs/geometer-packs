@@ -181,7 +181,12 @@ export function buildMcpEntry(o: {
   if (!existsSync(join(cleanDir, "geometer.json"))) {
     throw new Error(`${cleanDir} has no geometer.json. Pass --url https://<domain>/s/<shop>/mcp on your laptop, or --server <folder> pointing at your Geometer server folder.`);
   }
-  const mcpServerPath = resolve(o.appDir, "plugin", "mcp", "server.ts");
+  const mcpCandidates = [
+    resolve(o.appDir, "ide-plugin", "mcp", "server.ts"),
+    resolve(o.appDir, "..", "geometer-sdk", "ide-plugin", "mcp", "server.ts"),
+    resolve(o.appDir, "plugin", "mcp", "server.ts"),
+  ];
+  const mcpServerPath = mcpCandidates.find((p) => existsSync(p)) ?? mcpCandidates[0];
   if (!existsSync(mcpServerPath)) {
     throw new Error(`Cannot find Geometer MCP server at ${mcpServerPath}.`);
   }

@@ -59,16 +59,19 @@ test("the 19 Nov numbers: a budget for each plan, equal to ai.cap for the plan's
 // Decision 62 (owner, 19 Nov: "yeah do higher chat caps"): the 20 Nov list was PROPOSED; the owner's yes came on 20 Nov ("commit, push and deploy"), so the 21 Nov list puts the same
 // numbers in force (and the per-guest turns that used to be a code constant). These numbers are the list's: they changed from the 19 Nov list on purpose.
 const raised = loadPriceList(new URL("2026-11-20.json", PRICES_DIR).pathname);
+const nov21 = loadPriceList(new URL("2026-11-21.json", PRICES_DIR).pathname);
 test("the 20 Nov proposal is in force from 21 Nov with the same numbers: chat caps raised, still equal to ai.cap for the plan's allowance; a proposal alone never gave a shop them", () => {
   assert.equal(raised.status, "proposed", "the 20 Nov file stays what it was");
-  assert.equal(inForce.date, "2026-11-21");
+  assert.equal(nov21.date, "2026-11-21");
+  assert.equal(nov21.status, "in-force");
   assert.equal(inForce.status, "in-force");
+  assert.ok(inForce.date >= "2026-11-21", `latest in-force price list (${inForce.date}) is at or after 2026-11-21`);
   for (const [id, r] of Object.entries(raised.rates)) {
     if (!id.startsWith("ai.")) continue;
     const { note: _a, read: _b, quality: _q1, ...was } = r as unknown as Record<string, unknown>;
-    const { note: _c, read: _d, quality: _q2, ...now } = inForce.rates[id] as unknown as Record<string, unknown>;
+    const { note: _c, read: _d, quality: _q2, ...now } = nov21.rates[id] as unknown as Record<string, unknown>;
     assert.deepEqual(now, was, `${id}: approved as proposed, no number moved`);
-    assert.doesNotMatch(inForce.rates[id].note, /proposed from 20 Nov|Needs the owner's yes|PROPOSED/u, id);
+    assert.doesNotMatch(nov21.rates[id].note, /proposed from 20 Nov|Needs the owner's yes|PROPOSED/u, id);
   }
   assert.equal(raised.rates["ai.cap"].micro, 30 * RUPEE);
   for (const plan of ["basic", "business", "operations"] as const) {

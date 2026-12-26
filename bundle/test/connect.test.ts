@@ -244,7 +244,7 @@ test("connect print works on a server, and --allow-server-write explicitly permi
     assert.equal(res.written, true);
     assert.equal(res.backupPath, `${cfgPath}.bak`);
     const updated = JSON.parse(readFileSync(cfgPath, "utf8"));
-    assert.ok(updated.mcpServers.geometer.args[0].endsWith("plugin/mcp/server.ts"));
+    assert.ok(updated.mcpServers.geometer.args[0].endsWith("mcp/server.ts"));
   } finally {
     rmSync(serverDir, { recursive: true, force: true });
     rmSync(cfgDir, { recursive: true, force: true });
