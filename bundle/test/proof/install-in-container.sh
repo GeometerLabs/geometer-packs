@@ -8,7 +8,7 @@
 # key, makes a pairing code for a builder, builds an ubuntu:24.04 image with curl, git, sudo and the Docker CLI (so Docker counts as installed), and runs
 # install.sh in it as a user with sudo, against this machine's Docker: Node is downloaded from nodejs.org and checked, the Guard image is pulled from the registry by its digest,
 # the server is paired, HTTPS and the panel start on ports 8080 and 8443. Then a second run (it must change nothing and ask for no code), the `geometer`
-# command, the panel through Caddy from the host, and the heartbeat at fleet. It removes only what it made: one compose project, one container, one image,
+# command, the panel through Caddy from the host, and the heartbeat at fleet. It removes only what it made: one compose project, one container, two images,
 # its work folder. Bind mounts are resolved by the Docker daemon, so the work folder must be a path Docker shares (on Docker Desktop: under /Users,
 # /private, /tmp or /var/folders); it is mounted at the same path in the container.
 # Needs: Node 26, python3, and the network (ghcr.io for the Guard image, nodejs.org, Docker Hub for ubuntu:24.04 and docker:27-cli).
@@ -18,7 +18,7 @@ AGENTS=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)
 # always a fresh folder of its own (WORKDIR only says where to make it), because the cleanup removes it
 W=$(mktemp -d "${WORKDIR:-${TMPDIR:-/tmp}}/geo-install-proof.XXXXXX")
 LOG=$W.log
-mkdir -p "$W/home" "$W/fleet"
+mkdir -p "$W/home" "$W/fleet" "$W/tmp"
 : >"$LOG"
 exec > >(tee -a "$LOG") 2>&1
 say() { printf '\n#### %s\n' "$*"; }
@@ -28,7 +28,7 @@ cleanup() {
   if [ -f "$W/home/geometer-server/generated/compose.yaml" ]; then docker compose -f "$W/home/geometer-server/generated/compose.yaml" --project-directory "$W/home/geometer-server/generated" down -v --remove-orphans 2>&1 | tail -n 3; fi
   [ -n "$FLEET_PID" ] && kill "$FLEET_PID" 2>/dev/null
   docker rm -f geo-install-test >/dev/null 2>&1
-  docker rmi geo-install-test:local >/dev/null 2>&1
+  docker rmi geo-install-test:local "geo-go:$(printf %.12s "${COMMIT:-none}")" >/dev/null 2>&1
   rm -rf "$W"
   echo "cleaned"
 }
@@ -67,13 +67,15 @@ sleep 2
 curl -fsS http://127.0.0.1:18790/healthz && echo " fleet up"
 
 say "3. the test image: ubuntu:24.04, curl git sudo xz, the docker CLI and Compose plugin (so Docker counts as installed), a user with sudo"
-docker build -q -t geo-install-test:local - <<'EOF' || exit 1
+# The user has this machine's user id: the Go build cache is a volume that the proof (run.ts) shares, and it belongs to whoever built first.
+docker build -q -t geo-install-test:local --build-arg BUILDER_UID="$(id -u)" - <<'EOF' || exit 1
 FROM docker:27-cli AS cli
 FROM ubuntu:24.04
 RUN apt-get update -qq && DEBIAN_FRONTEND=noninteractive apt-get install -y -qq --no-install-recommends ca-certificates curl git sudo xz-utils iproute2 >/dev/null && rm -rf /var/lib/apt/lists/*
 COPY --from=cli /usr/local/bin/docker /usr/local/bin/docker
 COPY --from=cli /usr/local/libexec/docker/cli-plugins/docker-compose /usr/local/libexec/docker/cli-plugins/docker-compose
-RUN useradd -m -s /bin/bash builder && echo 'builder ALL=(ALL) NOPASSWD:ALL' >/etc/sudoers.d/builder && chmod 440 /etc/sudoers.d/builder && git config --system --add safe.directory '*'
+ARG BUILDER_UID
+RUN useradd -m -o -u "$BUILDER_UID" -s /bin/bash builder && echo 'builder ALL=(ALL) NOPASSWD:ALL' >/etc/sudoers.d/builder && chmod 440 /etc/sudoers.d/builder && git config --system --add safe.directory '*'
 EOF
 SOCK_GID=$(docker run --rm -v /var/run/docker.sock:/var/run/docker.sock geo-install-test:local stat -c %g /var/run/docker.sock)
 echo "docker socket group: $SOCK_GID"
@@ -82,10 +84,12 @@ INSTALL="bash $W/home/geometer/agents/install.sh --yes --domain localhost --flee
 # one long-lived container, like a server: what the first run installs (Node, the geometer command) is still there for the second
 docker rm -f geo-install-test >/dev/null 2>&1
 docker run -d --name geo-install-test --add-host host.docker.internal:host-gateway -v /var/run/docker.sock:/var/run/docker.sock -v "$W:$W" --group-add "$SOCK_GID" geo-install-test:local sleep infinity >/dev/null || exit 1
-run_in() { docker exec -u builder -e HOME="$W/home" -e USER=builder -w "$W/home" geo-install-test bash -c "$1"; }
+# TMPDIR: the install mounts temporary folders into containers of this machine's Docker, which cannot see the /tmp of this one
+run_in() { docker exec -u builder -e HOME="$W/home" -e TMPDIR="$W/tmp" -e USER=builder -w "$W/home" geo-install-test bash -c "$1"; }
 
 say "4. the first run: paired, the Guard image pulled by digest, Node downloaded and checked"
 run_in "$INSTALL --pairing-code-file $W/home/pairing-code --expect-commit $COMMIT; echo FIRST_RC=\$?"
+grep -q '^FIRST_RC=0$' "$LOG" || { echo "PROOF FAILED: the first run"; exit 1; }
 
 say "5. the server folder, as the first run left it"
 ls -la "$W/home/geometer-server" | sed -n '1,40p'
@@ -114,4 +118,5 @@ sleep 80
 cd "$FLEET" && node main.ts deployment list --config "$W/fleet/fleet.json"
 node main.ts pairing list --config "$W/fleet/fleet.json"
 grep -E "paired|refused|heartbeat" "$W/fleet/serve.log" | tail -n 5
-echo "PROOF DONE"
+# the second run must end well too, and fleet must know the server
+if grep -q '^SECOND_RC=0$' "$LOG" && node main.ts pairing list --config "$W/fleet/fleet.json" | grep -q '^Servers paired:'; then echo "PROOF PASSED"; else echo "PROOF FAILED"; exit 1; fi
