@@ -1,24 +1,23 @@
 #!/bin/bash
 # bundle/test/proof/install-in-container.sh: install.sh run for real (plan item 14b), for the owner's test pass. Not part of `npm test`; it needs Docker.
 #
-#   bash bundle/test/proof/install-in-container.sh <monorepo>/apps/fleet
+#   bash bundle/test/proof/install-in-container.sh <geometer-enterprise>/control-plane/fleet
 #
-# What it does: clones this repository (its committed HEAD) into a work folder, adds a test release commit and tag there (never pushed: release.json filled in
-# with that tag and the sha256 of the local Guard image saved as a file), starts fleet from the monorepo on 127.0.0.1:18790 with pairing and a test licence
+# What it does: clones this repository (its committed HEAD) into a work folder, adds a test release commit and tag there (never pushed: release.json with that
+# tag and the id of the test licence key; the rest of it, the Guard image's digest too, is what a real server gets), starts fleet on 127.0.0.1:18790 with pairing and a test licence
 # key, makes a pairing code for a builder, builds an ubuntu:24.04 image with curl, git, sudo and the Docker CLI (so Docker counts as installed), and runs
-# install.sh in it as a user with sudo, against this machine's Docker: Node is downloaded from nodejs.org and checked, the Guard file is checked and loaded,
+# install.sh in it as a user with sudo, against this machine's Docker: Node is downloaded from nodejs.org and checked, the Guard image is pulled from the registry by its digest,
 # the server is paired, HTTPS and the panel start on ports 8080 and 8443. Then a second run (it must change nothing and ask for no code), the `geometer`
 # command, the panel through Caddy from the host, and the heartbeat at fleet. It removes only what it made: one compose project, one container, one image,
 # its work folder. Bind mounts are resolved by the Docker daemon, so the work folder must be a path Docker shares (on Docker Desktop: under /Users,
 # /private, /tmp or /var/folders); it is mounted at the same path in the container.
-# Needs: the Guard image geo-guard:0.1.0 on this machine, Node 26, python3, and the network (nodejs.org, Docker Hub for ubuntu:24.04 and docker:27-cli).
+# Needs: Node 26, python3, and the network (ghcr.io for the Guard image, nodejs.org, Docker Hub for ubuntu:24.04 and docker:27-cli).
 set -uo pipefail
-FLEET=${1:?say where fleet is: <monorepo>/apps/fleet}
+FLEET=${1:?say where fleet is: <geometer-enterprise>/control-plane/fleet}
 AGENTS=$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)
 # always a fresh folder of its own (WORKDIR only says where to make it), because the cleanup removes it
 W=$(mktemp -d "${WORKDIR:-${TMPDIR:-/tmp}}/geo-install-proof.XXXXXX")
 LOG=$W.log
-sha() { if command -v sha256sum >/dev/null; then sha256sum "$1" | cut -d' ' -f1; else shasum -a 256 "$1" | cut -d' ' -f1; fi; }
 mkdir -p "$W/home" "$W/fleet"
 : >"$LOG"
 exec > >(tee -a "$LOG") 2>&1
@@ -35,29 +34,29 @@ cleanup() {
 }
 trap cleanup EXIT
 
-say "1. a clone of the branch, with a test release commit and tag (in the clone only)"
-git clone -q "$AGENTS" "$W/home/geometer/agents" || exit 1
-docker save geo-guard:0.1.0 -o "$W/guard.tar" || exit 1
-GSHA=$(sha "$W/guard.tar")
-python3 -I - "$W/home/geometer/agents/bundle/release.json" "$GSHA" <<'EOF'
-import json, sys
-p, sha = sys.argv[1], sys.argv[2]
-r = json.load(open(p))
-r.update({"release": "0.0.0-installtest", "agents_tag": "v0.0.0-installtest", "guard_file_sha256_arm64": sha, "guard_file_sha256_amd64": sha})
-open(p, "w").write("{\n" + ",\n".join(f"  {json.dumps(k)}: {json.dumps(v)}" for k, v in r.items()) + "\n}\n")
-EOF
-git -C "$W/home/geometer/agents" -c user.name=test -c user.email=test@example.com commit -qam "test release for the install proof (never merged)"
-git -C "$W/home/geometer/agents" tag v0.0.0-installtest
-COMMIT=$(git -C "$W/home/geometer/agents" rev-parse HEAD)
-echo "clone at $COMMIT, guard.tar sha256 $GSHA"
-
-say "2. fleet on this machine, with pairing and a test licence key"
+say "1. a test licence key for fleet, and a clone of the branch with a test release commit and tag (in the clone only)"
 cat >"$W/fleet/fleet.json" <<EOF
 { "data_dir": "$W/fleet/data", "listen": { "host": "127.0.0.1", "port": 18790 }, "timezone": "Asia/Kolkata", "notifiers": [{ "type": "log" }],
   "licence": { "key_file": "$W/fleet/licence.pem" }, "pairing": { "public_url": null } }
 EOF
 cd "$FLEET" || exit 1
-node main.ts licence key new "$W/fleet/licence.pem" --config "$W/fleet/fleet.json"
+KID=$(node main.ts licence key new "$W/fleet/licence.pem" --config "$W/fleet/fleet.json" | sed -n 's/.*Its id is \([0-9a-f]*\)\..*/\1/p')
+[ -n "$KID" ] || { echo "no licence key"; exit 1; }
+git clone -q "$AGENTS" "$W/home/geometer/agents" || exit 1
+# guard_licence_kid: the installer refuses a fleet whose licence key is not the one in the Guard image. This fleet has a key of its own, so its id goes in.
+python3 -I - "$W/home/geometer/agents/bundle/release.json" "$KID" <<'EOF'
+import json, sys
+p, kid = sys.argv[1], sys.argv[2]
+r = json.load(open(p))
+r.update({"release": "0.0.0-installtest", "agents_tag": "v0.0.0-installtest", "guard_licence_kid": kid})
+open(p, "w").write("{\n" + ",\n".join(f"  {json.dumps(k)}: {json.dumps(v)}" for k, v in r.items()) + "\n}\n")
+EOF
+git -C "$W/home/geometer/agents" -c user.name=test -c user.email=test@example.com commit -qam "test release for the install proof (never merged)"
+git -C "$W/home/geometer/agents" tag v0.0.0-installtest
+COMMIT=$(git -C "$W/home/geometer/agents" rev-parse HEAD)
+echo "clone at $COMMIT, licence key $KID"
+
+say "2. fleet on this machine, with pairing"
 node main.ts partner add ravi --name "Ravi Builds" --contact ravi@example.com --kind builder --config "$W/fleet/fleet.json"
 CODE=$(node main.ts pairing code ravi --config "$W/fleet/fleet.json" | grep -o 'gfp_[a-z0-9-]*')
 [ -n "$CODE" ] || { echo "no code"; exit 1; }
@@ -85,8 +84,8 @@ docker rm -f geo-install-test >/dev/null 2>&1
 docker run -d --name geo-install-test --add-host host.docker.internal:host-gateway -v /var/run/docker.sock:/var/run/docker.sock -v "$W:$W" --group-add "$SOCK_GID" geo-install-test:local sleep infinity >/dev/null || exit 1
 run_in() { docker exec -u builder -e HOME="$W/home" -e USER=builder -w "$W/home" geo-install-test bash -c "$1"; }
 
-say "4. the first run: paired, the Guard file checked, Node downloaded and checked"
-run_in "$INSTALL --pairing-code-file $W/home/pairing-code --guard-image-file $W/guard.tar --expect-commit $COMMIT; echo FIRST_RC=\$?"
+say "4. the first run: paired, the Guard image pulled by digest, Node downloaded and checked"
+run_in "$INSTALL --pairing-code-file $W/home/pairing-code --expect-commit $COMMIT; echo FIRST_RC=\$?"
 
 say "5. the server folder, as the first run left it"
 ls -la "$W/home/geometer-server" | sed -n '1,40p'
